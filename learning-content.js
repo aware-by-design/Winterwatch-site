@@ -53,4 +53,74 @@ e":"nistIR","why":"Connect technical signals with facilities, safe containment a
 nd monitored recovery."},{"code":"ENISA · supply-chain and incident handling","\
 source":"enisaGuide","why":"A customer and its maintenance supplier need shared \
 operational evidence."}],"habit":["Do: know who can reach connected equipment.",
-"Do not: expose management just to make support convenient."]}};
+"Do not: expose management just to make support convenient."]},"2":{"role":"Cust\
+omer · procurement and privacy","contexts":["customer","supplier","work"],"setu\
+p":"You are buying an AI support service that will read customer tickets. The su\
+pplier presents a certificate and says it will handle all cyber, AI and privacy \
+obligations for you.","steps":[{"kind":"choice","title":"Choose the strongest bu\
+ying decision","body":"What should you ask for before connecting real customer d\
+ata?","hint":"Start with the processing and the service boundary.","options":[{"\
+text":"Accept the certificate as a complete risk assessment."},{"text":"Approve \
+the service when the supplier names a data-protection officer, without mapping t\
+he actual processing."},{"text":"Map data, roles, sub-processors, access, incide\
+nt support and exit arrangements."}],"sealed":{"salt":"iAR2/3aa0ixMaz9mm7oQlQ==",
+"boxes":["OfY6g9mnInBQUQLuZOEsL78hcuN1UYe5p7wbKDcU5loM4JFp/t/bhLtAUbzzkul7Shs9/U\
+I/k4FZ+crTHdLqfzmmpuBSoFC9l47vVkzRi6Q/+19LtSc/6B3QTqwUSIbO0CB/T4RX1JotH9xtIXMgED\
+co7odYwZRonjt8fTs+v6VsHjbCQ0ZdVG+EMpBRKZgj2uhIcskjlwZw+9xa/mGV82bjLw0gQIbpDyt9",
+"bUD1++/dLd+87G02g9j8J2vNOwcKO9Yufn+IDMigJFyqVMlWSi3fN/I5aQuCdNHLoAqTaHIMQSdj/vZ\
+Gt8jdNCgQ90EIG9aFZZRiI6Hm85Kf2Q9kVciKei6uq2SZDtETSx4fhSMDM52/BNU9vyLozlRSWJaxGIg\
+GynJcJs98lj4+qgnxSlWtCPeV3prRlMML4Dvo5tPtrGT/M/qK1LG1GUF9evglOJXyFpSE","kyVG4wEA\
+eCzMNqye/licp07ePvn11Clo9beJ4XOlose5R313tm43A0JLAxOVpVS/VFLr0jTgajwJd4ERwshe8+no\
+xkeU4Nj2zMQqLBV6Y8xt1bGmhaAZmV7psDUf1JCACiaIkZ8Nw8Fa1aK3Ejzw9AkgYSqhZsgbfn21YT7S\
+tRdyMHk7dMK5+vj2KQQnUbvJguZ5ViZu0J/jxWJ/dDC9mTrtwTq5Nl/XoStf"]}},{"kind":"select",
+"title":"Build the processor terms","body":"Assume the supplier is your processo\
+r under GDPR. Select the relevant terms.","hint":"Look at GDPR Article 28(3), no\
+t only the vendor brochure.","options":[{"text":"Allow sub-processors to change \
+without the agreed authorisation and notice conditions."},{"text":"Documented in\
+structions and appropriate security commitments."},{"text":"Return or deletion, \
+and information / audit support."},{"text":"Sub-processor conditions and assista\
+nce with breaches and rights."},{"text":"Unlimited reuse of customer tickets for\
+ any new purpose."}],"sealed":{"salt":"FTis1k6g6ZQpUjTTtjRyiw==","boxes":["B/KCU\
+gQhR58Eafh0IrsGPpApBgIIdyRBvEV6nSVGVGDQcOxpdnluNKd2o9gq+jyXturk525IWN00tNq2AKj4Q\
+MFPpjwgpH0WIugYUHW81zDFPMaf+gXYbQCz82T0v3BfEE0DZaIbSK+vubuX31JsEpLbBdQ9utP/+9RZY\
+On8eoomjkwsTmCTXwrQ4s9aIB2Pyxxd9vQeW93Mh5lXX/JyidCGg5m+nwT+ff1zpA=="]}},{"kind":"\
+choice","title":"Who remains accountable?","body":"A financial customer outsourc\
+es a critical ICT service.","hint":"Do not merge AI, cyber and privacy roles int\
+o one label.","options":[{"text":"Outsourcing transfers every duty to the suppli\
+er."},{"text":"The AI model provider is always the data controller."},{"text":"T\
+he customer must manage its own applicable duties; the supplier has its duties t\
+oo."}],"sealed":{"salt":"3UHeaHNMrOEajTygG7goRA==","boxes":["91PhYuX56WjLzuv/SCM\
+kNx8qpivOIDQxt+yRcgWdHyQ2BZ6OrdbJ8M4ffcZ+wGNAB8gQKwvI/2Xojfhd5Rc7vhtPd7xsyFQ7tqZ\
+rahhxandZNp7prKwupnak6ZH7Xb6ndWaNlGAsO54us7N88NPeKaoUT3T+Gyrm8zZ41kyXrI8c5dlgrqT\
+oppssBH3NH4D0MUjRd8KjfUavwQ==","g9TSJu/f5OVpIRJortrfCOmu7sn7YK7JlYw7dp2BdI4eRbzw\
+ltxgIJEAvTPpYcP6uR+92TJhI0c1GjqOlb0fo07RrjFJQc6iGXmFHYtaGcOtoQAg3Gu0OR6k6hu4FbYl\
+y6IDAigheypzVxpgWGro57S/Vcr5KgVDqsU3lMVB5xDeoJUPRrAigxm6AMgls+gG1QgIphN7wfxnKw==",
+"Cq3eg0bKl4G5qWeId/XGgWa1+ErJ4E/XT+5o9p9JAreZj8TS3dzGR7IHb1HB5MENCpgAD1krKViw9Z8\
+RKT7yIsAJKBsaJoIViWHIlRcmCm0Db9YAvs8N1sRE6yyRFlczsBeQMr0FwEy0i0LIZc+YXSz9HGGnni3\
+qll2kuQSkFzeNDbaHHadz8rBawRYVvUUgDfMX6DqpYpsLIw=="]}}],"reading":{"question":"A \
+processor discovers a personal-data breach. Which handoff matters?","source":"gd\
+pr","locator":"Articles 33(2) and 28(3)(f)","options":[{"text":"Inform the contr\
+oller without undue delay and assist its assessment."},{"text":"Only tell the pr\
+ocessor’s sales manager."},{"text":"Wait 72 hours before telling the customer."}],
+"sealed":{"salt":"l4HVb3BjY6b86FsRv7Wcyw==","boxes":["o1mxtu7Aet8b+IDa8+peSVux/w\
+FiLMJknDwZotc/cL1JHcib2z9YSwmsEIfLVBksenJLnYTrhNcH7LlmPgcbvnIPJsBMHqXPET6r01J23V\
+vg6E10gStHg3JolG/KWt89V/dGM8HFyMvVpowhfMoUTCVDA4KnyIHLPrcsjjo781V1vQQ=","SbPmYFR\
+voaz0rIATSOW7Y7vWxGrJlLwtzIKPTKCi+FOmpfOhNznW+y0EyBHOkju9T3fNcIfg4IqljeHsRs69oyD\
+3usyYLxPRLeRPpNMRJ80BhBRd96dTOABpLsNMbDs1GL1PvAvETw2Vb+imfo5Orxf6c9LMQF+33rs4ihi\
+164MblzU=","+/RrKDObtQ+siNUv+89RM/084tJ/vs8Km7y1fMbqQItMI05Ozr7ZSCO4MdC5l94aG69R\
+4/lCwpV6I9BviNSQyYp+JPvrtiWAa04SP523KcffLpGu6nmDwiHbrK+dOmNM080vhVNOpkHAVgUDQzK2\
+mshex7LRKstL38Z2f5qHlyQGt8E="]}},"frameworks":[{"code":"GDPR · Articles 28, 32 a\
+nd 33(2)","source":"gdpr","why":"Allocate processing instructions, security and \
+breach assistance."},{"code":"NIS2 · Article 21(2)(d)","source":"nis","why":"Re\
+view direct supplier and service-provider security."},{"code":"DORA · Articles 2\
+8–30","source":"dora","why":"Covered financial entities retain responsibility \
+and need appropriate supplier terms."}],"habit":["Do: ask who can access, reuse \
+and delete your data.","Do not: treat a badge or certificate as a blanket guaran\
+tee."],"legal":[{"source":"gdpr","article":"GDPR Article 28(3)(a)","excerpt":"on\
+ly on documented instructions from the controller","meaning":"The processor cont\
+ract must define the processing and the controller’s instructions."},{"source":"\
+nis","article":"NIS2 Article 21(2)(d)","excerpt":"supply chain security","meanin\
+g":"Where in scope, the entity’s risk management includes its direct suppliers a\
+nd service providers."},{"source":"dora","article":"DORA Article 28(1)(a)","exce\
+rpt":"remain fully responsible","meaning":"A covered financial entity retains re\
+sponsibility for its obligations when using ICT third-party services."}]}};

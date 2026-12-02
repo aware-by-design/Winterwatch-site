@@ -1,8 +1,15 @@
 window.WINTERWATCH_ARTWORK={"cold-chain":{"src":"assets/lessons/cold-chain.webp",
 "alt":"A miniature commercial refrigerator, remote controller, gated access devi\
-ce and independent temperature probe on a festive workbench."}};window.WINTERWATCH_LESSON_VISUALS=
-{"1":{"artwork":"cold-chain","caption":"A remote setting can affect real stock. \
-Protect management access and check temperatures independently.","risk":"Exposed\
- control changes physical operations.","signal":"Unexpected setpoints, defrost c\
-ycles or disabled alarms.","action":"Coordinate safe isolation and verify the ba\
-seline."}};
+ce and independent temperature probe on a festive workbench."},"supply-chain":{"\
+src":"assets/lessons/supply-chain.webp","alt":"A supplier workshop, distribution\
+ desk and customer archive joined by a brass chain, with a red thread reaching f\
+rom an unexpected parcel toward a key."}};window.WINTERWATCH_LESSON_VISUALS={"1":{
+"artwork":"cold-chain","caption":"A remote setting can affect real stock. Protec\
+t management access and check temperatures independently.","risk":"Exposed contr\
+ol changes physical operations.","signal":"Unexpected setpoints, defrost cycles \
+or disabled alarms.","action":"Coordinate safe isolation and verify the baseline\
+."},"2":{"artwork":"supply-chain","caption":"Buying a service creates a chain of\
+ data and authority. Map customer and supplier responsibilities before connectin\
+g it.","risk":"A purchased service creates unreviewed data and access dependenci\
+es.","signal":"Unclear processing roles, sub-suppliers or changed AI use.","acti\
+on":"Agree responsibilities, evidence, incident assistance and exit."}};

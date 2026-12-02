@@ -1,4 +1,4 @@
-window.WINTERWATCH_PUBLISHED_THROUGH=1;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
+window.WINTERWATCH_PUBLISHED_THROUGH=2;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
 e":"Even the fridge needs a firewall","short":"The fridge attack","category":"ot",
 "icon":"snowflake","kind":"Observed incidents","minutes":6,"summary":"ENISA repo\
 rts refrigeration incidents in EU countries from 11 October 2026, with a renewed\
@@ -38,63 +38,101 @@ etect / Respond / Recover","source":"nistIR","why":"Connect technical signals wi
 th facilities, safe containment and monitored recovery."},{"code":"ENISA · suppl\
 y-chain and incident handling","source":"enisaGuide","why":"A customer and its m\
 aintenance supplier need shared operational evidence."}],"contexts":["customer",
-"work"]},{"id":2,"short":"Choose your supplier","category":"governance","context\
-s":["customer","supplier","work"],"title":"Open Winterwatch door 2","takeaway":"\
-Join NESTOR for the daily learning activity."},{"id":3,"short":"One token, many \
-doors","category":"cyber","contexts":["supplier","customer","work"],"title":"Ope\
-n Winterwatch door 3","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":4,"short":"Supply-chain surprise","category":"cyber","contexts":["supplier",
-"work"],"title":"Open Winterwatch door 4","takeaway":"Join NESTOR for the daily \
-learning activity."},{"id":5,"short":"Beyond the patch","category":"cyber","cont\
-exts":["work","supplier"],"title":"Open Winterwatch door 5","takeaway":"Join NES\
-TOR for the daily learning activity."},{"id":6,"short":"The familiar login","cat\
-egory":"privacy","contexts":["home","customer","work"],"title":"Open Winterwatch\
- door 6","takeaway":"Join NESTOR for the daily learning activity."},{"id":7,"sho\
-rt":"Break the heist chain","category":"ai","contexts":["finance","work","suppli\
-er","customer"],"title":"Open Winterwatch door 7","takeaway":"Join NESTOR for th\
-e daily learning activity."},{"id":8,"short":"Was that really the boss?","catego\
-ry":"ai","contexts":["finance","work","customer","home"],"title":"Open Winterwat\
-ch door 8","takeaway":"Join NESTOR for the daily learning activity."},{"id":9,"s\
-hort":"An unusually fast intruder","category":"ai","contexts":["finance","work"],
-"title":"Open Winterwatch door 9","takeaway":"Join NESTOR for the daily learning\
- activity."},{"id":10,"short":"The assistant with a key","category":"ai","contex\
-ts":["work","supplier","customer"],"title":"Open Winterwatch door 10","takeaway":"\
-Join NESTOR for the daily learning activity."},{"id":11,"short":"The stranger in\
- the photo","category":"ai","contexts":["finance","customer","work"],"title":"Op\
-en Winterwatch door 11","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":12,"short":"Before you press paste","category":"privacy","contexts":["home",
-"work","customer"],"title":"Open Winterwatch door 12","takeaway":"Join NESTOR fo\
-r the daily learning activity."},{"id":13,"short":"When does the clock start?","\
-category":"privacy","contexts":["customer","supplier","work"],"title":"Open Wint\
-erwatch door 13","takeaway":"Join NESTOR for the daily learning activity."},{"id":14,
-"short":"The first warning","category":"governance","contexts":["customer","supp\
-lier","work"],"title":"Open Winterwatch door 14","takeaway":"Join NESTOR for the\
- daily learning activity."},{"id":15,"short":"When a supplier goes quiet","categ\
-ory":"governance","contexts":["finance","customer","supplier","work"],"title":"O\
-pen Winterwatch door 15","takeaway":"Join NESTOR for the daily learning activity\
-."},{"id":16,"short":"How long will it last?","category":"ot","contexts":["custo\
-mer","supplier","home","work"],"title":"Open Winterwatch door 16","takeaway":"Jo\
-in NESTOR for the daily learning activity."},{"id":17,"short":"A date for your d\
-iary","category":"governance","contexts":["customer","supplier","work"],"title":"\
-Open Winterwatch door 17","takeaway":"Join NESTOR for the daily learning activit\
-y."},{"id":18,"short":"Who gets the final say?","category":"ai","contexts":["wor\
-k","home","customer"],"title":"Open Winterwatch door 18","takeaway":"Join NESTOR\
- for the daily learning activity."},{"id":19,"short":"The invoice next door","ca\
-tegory":"cyber","contexts":["customer","supplier","work","home"],"title":"Open W\
-interwatch door 19","takeaway":"Join NESTOR for the daily learning activity."},{
-"id":20,"short":"A note for the assistant","category":"ai","contexts":["finance",
-"supplier","customer","work"],"title":"Open Winterwatch door 20","takeaway":"Joi\
-n NESTOR for the daily learning activity."},{"id":21,"short":"The missed alarm",
-"category":"privacy","contexts":["customer","supplier","work","home"],"title":"O\
-pen Winterwatch door 21","takeaway":"Join NESTOR for the daily learning activity\
-."},{"id":22,"short":"Who gets the call?","category":"governance","contexts":["c\
-ustomer","supplier","work","finance"],"title":"Open Winterwatch door 22","takeaw\
-ay":"Join NESTOR for the daily learning activity."},{"id":23,"short":"A warning \
-lands","category":"cyber","contexts":["customer","supplier","work"],"title":"Ope\
-n Winterwatch door 23","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":24,"short":"One last winter challenge","category":"cyber","contexts":["hom\
-e","work","customer","supplier","finance"],"title":"Open Winterwatch door 24","t\
-akeaway":"Join NESTOR for the daily learning activity."}];window.WINTERWATCH_DATES=
+"work"]},{"id":2,"title":"Before you trust an AI supplier","short":"Choose your \
+supplier","category":"governance","icon":"key","kind":"Customer–supplier learnin\
+g case","minutes":5,"summary":"A customer buying AI support needs to assess the \
+actual service: processing purpose, controller / processor roles, access, sub-pr\
+ocessors, security evidence and exit. NIS2, GDPR, DORA and the AI Act have diffe\
+rent scopes and responsibilities. Outsourcing does not erase the customer’s own \
+applicable duties.","failure":"A supplier certificate or sales promise is treate\
+d as a substitute for service-specific evidence and allocated responsibilities.",
+"takeaway":"Buy evidence and a usable handoff, not a blanket promise.","timeline":[
+["Before buying","Map processing purpose, controller / processor roles, AI use a\
+nd service dependencies."],["Before connecting","Agree security, sub-processor, \
+incident-assistance, audit and exit arrangements."],["During the service","Revie\
+w changes to data use, supplier chain and access."],["At incident or exit","Use \
+the agreed handoff, revoke access and verify return or deletion."]],"lenses":{"t\
+echnical":"Review service-specific access, data flows, sub-processors, logs and \
+tested revocation. Confirm that security evidence covers your service.","busines\
+s":"Allocate applicable customer and supplier duties. Agree usable incident assi\
+stance, evidence, continuity and exit terms before buying.","operations":"Know t\
+he service owner, approved data uses, security contact and escalation route. Rev\
+iew changes rather than relying on the original sales promise."},"steps":["Docum\
+ent customer / supplier roles, processing purpose, data locations, sub-processor\
+s, access and AI use before onboarding.","Agree applicable security, incident-as\
+sistance, evidence / audit, data-return and exit terms; validate against the act\
+ual service and applicable law.","Test revocation and data export with synthetic\
+ records and an agreed scope."],"logic":"WHEN supplier_service_or_data_use_chang\
+es\nTHEN reassess roles + permissions + sub_suppliers\nREQUIRE owned review + upda\
+ted contract / control evidence","test":"Use a fictional service proposal and sy\
+nthetic records. Evaluate the contract and revoke a test integration in an autho\
+rised test environment.","noise":"A certificate’s scope may differ from your pur\
+chased service. GDPR, NIS2, DORA and AI Act roles must be assessed separately.",
+"response":["Service owner · Record affected functions, data and dependencies.",
+"Supplier manager · Use the agreed security contact and obtain facts, containmen\
+t actions and update times.","Privacy / regulatory owner · Assess controller / p\
+rocessor roles and applicable notifications.","Operations · Activate continuity \
+or exit options and validate restored service."],"sources":["gdpr","nis","dora",
+"aiLaw"],"frameworks":[{"code":"GDPR · Articles 28, 32 and 33(2)","source":"gdp\
+r","why":"Allocate processing instructions, security and breach assistance."},{"\
+code":"NIS2 · Article 21(2)(d)","source":"nis","why":"Review direct supplier an\
+d service-provider security."},{"code":"DORA · Articles 28–30","source":"dora",
+"why":"Covered financial entities retain responsibility and need appropriate sup\
+plier terms."}],"contexts":["customer","supplier","work"]},{"id":3,"short":"One \
+token, many doors","category":"cyber","contexts":["supplier","customer","work"],
+"title":"Open Winterwatch door 3","takeaway":"Join NESTOR for the daily learning\
+ activity."},{"id":4,"short":"Supply-chain surprise","category":"cyber","context\
+s":["supplier","work"],"title":"Open Winterwatch door 4","takeaway":"Join NESTOR\
+ for the daily learning activity."},{"id":5,"short":"Beyond the patch","category":"\
+cyber","contexts":["work","supplier"],"title":"Open Winterwatch door 5","takeawa\
+y":"Join NESTOR for the daily learning activity."},{"id":6,"short":"The familiar\
+ login","category":"privacy","contexts":["home","customer","work"],"title":"Open\
+ Winterwatch door 6","takeaway":"Join NESTOR for the daily learning activity."},
+{"id":7,"short":"Break the heist chain","category":"ai","contexts":["finance","w\
+ork","supplier","customer"],"title":"Open Winterwatch door 7","takeaway":"Join N\
+ESTOR for the daily learning activity."},{"id":8,"short":"Was that really the bo\
+ss?","category":"ai","contexts":["finance","work","customer","home"],"title":"Op\
+en Winterwatch door 8","takeaway":"Join NESTOR for the daily learning activity."},
+{"id":9,"short":"An unusually fast intruder","category":"ai","contexts":["financ\
+e","work"],"title":"Open Winterwatch door 9","takeaway":"Join NESTOR for the dai\
+ly learning activity."},{"id":10,"short":"The assistant with a key","category":"\
+ai","contexts":["work","supplier","customer"],"title":"Open Winterwatch door 10",
+"takeaway":"Join NESTOR for the daily learning activity."},{"id":11,"short":"The\
+ stranger in the photo","category":"ai","contexts":["finance","customer","work"],
+"title":"Open Winterwatch door 11","takeaway":"Join NESTOR for the daily learnin\
+g activity."},{"id":12,"short":"Before you press paste","category":"privacy","co\
+ntexts":["home","work","customer"],"title":"Open Winterwatch door 12","takeaway":"\
+Join NESTOR for the daily learning activity."},{"id":13,"short":"When does the c\
+lock start?","category":"privacy","contexts":["customer","supplier","work"],"tit\
+le":"Open Winterwatch door 13","takeaway":"Join NESTOR for the daily learning ac\
+tivity."},{"id":14,"short":"The first warning","category":"governance","contexts":[
+"customer","supplier","work"],"title":"Open Winterwatch door 14","takeaway":"Joi\
+n NESTOR for the daily learning activity."},{"id":15,"short":"When a supplier go\
+es quiet","category":"governance","contexts":["finance","customer","supplier","w\
+ork"],"title":"Open Winterwatch door 15","takeaway":"Join NESTOR for the daily l\
+earning activity."},{"id":16,"short":"How long will it last?","category":"ot","c\
+ontexts":["customer","supplier","home","work"],"title":"Open Winterwatch door 16",
+"takeaway":"Join NESTOR for the daily learning activity."},{"id":17,"short":"A d\
+ate for your diary","category":"governance","contexts":["customer","supplier","w\
+ork"],"title":"Open Winterwatch door 17","takeaway":"Join NESTOR for the daily l\
+earning activity."},{"id":18,"short":"Who gets the final say?","category":"ai","\
+contexts":["work","home","customer"],"title":"Open Winterwatch door 18","takeawa\
+y":"Join NESTOR for the daily learning activity."},{"id":19,"short":"The invoice\
+ next door","category":"cyber","contexts":["customer","supplier","work","home"],
+"title":"Open Winterwatch door 19","takeaway":"Join NESTOR for the daily learnin\
+g activity."},{"id":20,"short":"A note for the assistant","category":"ai","conte\
+xts":["finance","supplier","customer","work"],"title":"Open Winterwatch door 20",
+"takeaway":"Join NESTOR for the daily learning activity."},{"id":21,"short":"The\
+ missed alarm","category":"privacy","contexts":["customer","supplier","work","ho\
+me"],"title":"Open Winterwatch door 21","takeaway":"Join NESTOR for the daily le\
+arning activity."},{"id":22,"short":"Who gets the call?","category":"governance",
+"contexts":["customer","supplier","work","finance"],"title":"Open Winterwatch do\
+or 22","takeaway":"Join NESTOR for the daily learning activity."},{"id":23,"shor\
+t":"A warning lands","category":"cyber","contexts":["customer","supplier","work"],
+"title":"Open Winterwatch door 23","takeaway":"Join NESTOR for the daily learnin\
+g activity."},{"id":24,"short":"One last winter challenge","category":"cyber","c\
+ontexts":["home","work","customer","supplier","finance"],"title":"Open Winterwat\
+ch door 24","takeaway":"Join NESTOR for the daily learning activity."}];window.WINTERWATCH_DATES=
 [{"date":"2026-12-02","name":"AI Act: specified synthetic-content transition and\
  new prohibitions","detail":"Scope-specific Article 50(2) transition for certain\
  pre-existing systems; check amended rules.","source":"aiDates"},{"date":"2027-0\
