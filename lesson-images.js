@@ -12,4 +12,8 @@ or disabled alarms.","action":"Coordinate safe isolation and verify the baseline
  data and authority. Map customer and supplier responsibilities before connectin\
 g it.","risk":"A purchased service creates unreviewed data and access dependenci\
 es.","signal":"Unclear processing roles, sub-suppliers or changed AI use.","acti\
-on":"Agree responsibilities, evidence, incident assistance and exit."}};
+on":"Agree responsibilities, evidence, incident assistance and exit."},"3":{"art\
+work":"supply-chain","caption":"A trusted integration can extend one stolen toke\
+n across several services. Trace the whole dependency.","risk":"Connector access\
+ reaches beyond one application.","signal":"Unusual exports by an integration id\
+entity.","action":"Revoke affected grants and rotate exposed secrets."}};

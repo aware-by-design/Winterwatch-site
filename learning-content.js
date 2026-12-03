@@ -123,4 +123,57 @@ nis","article":"NIS2 Article 21(2)(d)","excerpt":"supply chain security","meanin
 g":"Where in scope, the entity’s risk management includes its direct suppliers a\
 nd service providers."},{"source":"dora","article":"DORA Article 28(1)(a)","exce\
 rpt":"remain fully responsible","meaning":"A covered financial entity retains re\
-sponsibility for its obligations when using ICT third-party services."}]}};
+sponsibility for its obligations when using ICT third-party services."}]},"3":{"\
+role":"Supplier · SaaS service owner","contexts":["supplier","customer","work"],
+"setup":"An integration identity exports far more CRM data than usual. A supplie\
+r investigation warns that its connected OAuth tokens may have been compromised.",
+"steps":[{"kind":"order","title":"Trace the OAuth domino","body":"Put this simpl\
+ified attack path in order.","hint":"Start with the access grant, then follow th\
+e data.","items":[{"text":"An integration token is compromised."},{"text":"Expos\
+ed downstream credentials create another access risk."},{"text":"The integration\
+ queries and exports business records."},{"text":"The stolen records are searche\
+d for other secrets."}],"sealed":{"salt":"/XE5Rqc9kGcIMzvT/+pZ6w==","boxes":["bY\
++udO6cD3kXo1M8LlIkgZN5Z71SZw8UfnNXmuWFpkQPHfigGAVAgsnc+mSYexQWAnYqbkiw9+qiIB8ceT\
+yEDEp4ZDxpmZ2WTlf2LbuFJRE9FOj/vjt5AFt1q9WRbleqymEeNWzT3AUJR/PPPYZLy5tZ8sIJ45Pn7A\
+yU3+Hjjd5KNy+DTYafWAQ2gfCvqLjg6K87vBSoVkTaVzU="]}},{"kind":"choice","title":"Con\
+tain the right identity","body":"Which action addresses the integration route?",
+"hint":"Identify the credential the API actually accepts.","options":[{"text":"C\
+lose the export alert after resetting the administrator’s password, without revo\
+king integration grants."},{"text":"Only reset the CRM administrator’s password."},
+{"text":"Revoke affected grants / tokens, then investigate connected services."}],
+"sealed":{"salt":"JuuqJ+Hc0DbcVfMSCMYqLg==","boxes":["U6TFiHzcz3/HeWYx4NiVhYbVYW\
+hsLnBCCtHMQ/RZa2gd1HnG56RKLWBnlcqyrbh7Ky+Smx3G1JDj/ZAeOZtmvfreleXv/2whj6JM3cGejz\
+6TRGsnDCK/KsOynA3NWVTx3Wn610uvZ54fTG93p2k1B863v2tJ4GTQLRUr1A+e9vCr92QA+r2sz0z+kN\
+gx+jAedSiC3i/7BpVagaxV5g==","YRv8YBKeYQSKhWK3ICKobXzOhTYuIjkT2X4woPtsI1TXHVNqN2c\
+z2SUjbchUN6Nh834WhJngh+fGTnIBp4H0Joa7BvB8Gq82MGgE0QMlw4Vb6aUX5aA8pTrIASXdMFDHwsS\
+ddRuZH1SbuBJUKrBzsCJtfkxYftQ2daG8wlvQjzR87cpeJoNaAi15kgd20ynlnLp5l1b7/hanYSCHKg=\
+=","8iFyePT+Pkw+UDN6W0pLY8uNa+MzYL7yZiMovH/bEjfzhKA7A/YTenplcQ+K7YmykD9gVR48QDwr\
+ATi+THAWs6E3OAmJPf8mi+jMC1ukSa+uwaJ2E8W7P4gCUqYxzRqTKuI4fSzF+2OsQDxMRPPbUUexyM2U\
+1c8CBMy8LMFu8jFYbu+ptcUS70yerVmPanjShrolAdMp9l3RhzMYBA=="]}},{"kind":"select","t\
+itle":"Choose a useful supplier update","body":"What should the supplier share t\
+hrough agreed secure channels?","hint":"Be actionable, timely and proportionate.",
+"options":[{"text":"Affected integration, time window and known data scope."},{"\
+text":"Containment actions, remaining unknowns and the next update."},{"text":"D\
+elay the customer update until attribution is final."},{"text":"Identify the aff\
+ected integration grants and the actions customers should take."},{"text":"Use a\
+ public service-status page as the only channel for customer-specific data expos\
+ure."}],"sealed":{"salt":"EtPmxsMqwX7oxPFYJwi8Mg==","boxes":["a/RpnkUFo2rw6HyxkC\
+VhIhemd5SHB40UMSJg3ac5uT3RNTmDUVkkal+GGiD9Ph1GMXx8ky/zsvDogsSuxUCFpzAbQxTppK3+Wi\
+YRk1r7ocaoEIjcuH1l3YWOSzm1zJMVz4NdZmxszoa/TMMxuQIjydyMsx4Clkh2J70u1P/9O695hrDpa8\
+KShL1hUcHmRWnq3g2cs087kOC/Km5aNmzZCXDu5bzTnnivr8rgmg=="]}}],"reading":{"question":"\
+Why did the guidance expand beyond Salesforce?","source":"drift","locator":"28 A\
+ugust update and recommendations","options":[{"text":"All customer passwords aut\
+omatically expired."},{"text":"Every SaaS provider was confirmed breached."},{"t\
+ext":"Other tokens and connected integrations could also be affected."}],"sealed":{
+"salt":"IfKzfWBqQ2DeAZDgpXTUyQ==","boxes":["CW4+IPYBuZD3LKNm/B89xRyBeQ8thgXZsuN8\
+ZRIXttAVmesF+/0LoM5He5pDMM7+YRwiVsZQV50Hsxy+HTAyl3p0rwwWMNX2wwj/Ri3x/hSlDYR5DtLy\
+a0DIfqXfMSTfhPSo8KlRMyilA0kPCEZMStIG5qQ=","TLF1/Dx/1vSf98Q6TBjb/5Wg4CfRmAwrkQ5Xs\
+lWYeDc9GpdJl/oiPQb7mhhGRmoitNMFpbdJiByYwriTrw6Kk7wFm2jdzyw+y4zf8JAsMQFZwsv8firC7\
+e181oHpz95AzL+KjjaD2McPEgLiN5Vk/IVOsEU=","rLg2+P7/AJ5J4ip2zggTphJJqKTjK65zfrjLcy\
+4CD2xCQtz50OnpBaEwR+3zqZkC2DzNdSI37Ny1QSPKn5F1utCv/Gc00aX9hNxDgnx2gWWWEmnQmlpLTf\
+lLbzUX6QZ5HtFDw10mVqlnJXm24N6la7hrYjU="]}},"frameworks":[{"code":"NIST · Detect \
+/ Respond","source":"nistIR","why":"Correlate integration activity and contain t\
+he identity actually used."},{"code":"GDPR · processor assistance","source":"gd\
+pr","why":"Assess data exposure and notify the correct controller where applicab\
+le."}],"habit":["Do: maintain an integration owner and revocation route.","Do no\
+t: store reusable secrets in support tickets."]}};
