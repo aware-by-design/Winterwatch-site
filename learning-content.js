@@ -176,4 +176,55 @@ lLbzUX6QZ5HtFDw10mVqlnJXm24N6la7hrYjU="]}},"frameworks":[{"code":"NIST · Detect
 he identity actually used."},{"code":"GDPR · processor assistance","source":"gd\
 pr","why":"Assess data exposure and notify the correct controller where applicab\
 le."}],"habit":["Do: maintain an integration owner and revocation route.","Do no\
-t: store reusable secrets in support tickets."]}};
+t: store reusable secrets in support tickets."]},"4":{"role":"Developer · softwa\
+re supplier","contexts":["supplier","work"],"setup":"A routine dependency update\
+ reaches your build pipeline. The install step can currently read publishing tok\
+ens and production credentials.","steps":[{"kind":"select","title":"Remove the e\
+asy blast radius","body":"Choose controls that reduce the installation risk.","h\
+int":"Ask what the process can access if the package is hostile.","options":[{"t\
+ext":"Install in an isolated job without production secrets."},{"text":"Permit i\
+nstall scripts to inherit production secrets when the package is in the lockfile\
+."},{"text":"Reuse a broad build token across dependency-installation and produc\
+tion-deployment jobs."},{"text":"Review dependency changes and constrain install\
+ scripts where compatible."}],"sealed":{"salt":"GRsi30cP/jNbh56eq0eziw==","boxes":[
+"hej94NKgWlqnQvMsbiPnyDvuKfQh/mwtAW60WNVQAVcS6Yl0ZWrDBNXYv94f+KbyWz44HZgStXHk+1w\
+FetdEPnnBCgepFubadeYgusJo2+JwqmAzr7dErcsBPA6tVxP9/D/OUtmzSGWOWy5VLQeCwreMCfIZcQT\
+8vbAsjCv+oKKlcdNw1PqIZKtrzt2VSKGzDb+z/lBrODks+M5X6Ezr8Aimk2Yw1dVgmOkrMw=="]}},{"\
+kind":"order","title":"Rebuild the supply-chain story","body":"Order the simplif\
+ied worm sequence.","hint":"Publishing precedes installation; installation prece\
+des local secret access.","items":[{"text":"A maintainer or publishing identity \
+is compromised."},{"text":"A malicious package version reaches consumers."},{"te\
+xt":"Accessible secrets are stolen and can support further propagation."},{"text":"\
+An installation hook executes in a build environment."}],"sealed":{"salt":"ur2bv\
+GXwL2NU6OpLOAK/XA==","boxes":["zUfTRlq8eDIMSpmwrcnF+GwOiHJ/U5Itml5Ug++bN0tY6Gyg/\
+T1wqAILGzBQAnEr2Hl9g9S6YN0QcQzN9ww4n/DPfkn7M1sDAn+2aRmPf2nUM/Dhwi/j2tMrV7lK2WhyT\
+HurhZice+P/MuCTbQUq7gL8Z7cxdbzf5P+IjG78Mlu5skUuO4QqP0EIQlC8N5qYjuPYmxCRwbMJBHQ="]}},
+{"kind":"choice","title":"Your release used the package","body":"What is a sound\
+ recovery decision?","hint":"A build can be reproducibly compromised.","options":[
+{"text":"Assume a lockfile proves the version was safe."},{"text":"Remove the pa\
+ckage name and reuse the same runner and secrets."},{"text":"Scope execution, re\
+voke exposed credentials and rebuild on trusted runners."}],"sealed":{"salt":"z8\
+cqRXwH7I7/DSnCmxQ0Wg==","boxes":["ru7G4AGBw8fOm90kR4KfJVl14gXT5wTw47Ut52Haf3HXRH\
+yHbjoumfjqbcOji46gzqbRe7pjpOQo1bLdCdQ5+b4won/0re5KyXY3sOLCfResJ7DFFKHWoReRq+g+LM\
+UH6uNP4UPLQfm68KJZnjoM6FWtmMEA9zJet78EAH3HCl8V","WcCJnI63P0vSZxqEx9gOCBYnZuwf2cN\
+IYmk7nFfxKRn5QNMAEMedGlCYWGjNCdZ8wpg3Ks+wHt5C+KJtJ2AaLVQUAcfzvsAPU+2BxuuzQlcD8R8\
+6e23gug/FYvIHSlC8EVRM1IjjlZ11NIyaQZQtKb/8fMivq1PEAnt7xqxqAGNR","qlrGz3vSVZNzZh6Q\
+t9mZNhD1bXUz9A79OvlVYs2BGz+Di2fyi6UrEbAMgSywNbFxYARUIWl1fn1lhdr+B20WiK8vx+s6oaq2\
+l+Efm1uPSm5KyEevDnSPR3S6WUva4ANrmbSDe+s5QPeaKOA42cAeBKFP2H2ays7JRWjf/IShPS5U"]}}],
+"reading":{"question":"Why is dependency installation part of the security bound\
+ary?","source":"npm","locator":"Shai-Hulud post-install discussion","options":[{
+"text":"Only compiled production binaries can steal secrets."},{"text":"Package \
+hooks can execute with the installing process’s access."},{"text":"Package nam\
+es alone prove provenance."}],"sealed":{"salt":"T4LZDaTwtTUHOw0BsWB4Sw==","boxes":[
+"T832Vd72Pfi0oFEstpW3E6oGoEOLbJr9hwhaUOQUgSw6P7UNXld35Pq8ruVsrJRlqk6qrh6kvQoKEFe\
+cvfnnYqn71leOd0EkPezs0b3cbUVLicFzshjxIfHebYBHqAdVQRFxbDW/7Y55OQ7HMInWzjvIayF4xx6\
+G0fhyNQ0=","6dJX2cCl9P+hghTSaFUEO8rNr//+TaFHTXtgF2OYf6Yem/MHQdFFPTvQsXlhYgcOBmTq\
+GZvLYWmzIBc4qihsU+YV5yrpJO9hf2wynuFQ1v63nFJM2F6g6q47MGt6zKwv1EsVvyToCDTYisE88puH\
+8Nzg7zvJ+d7r20C8qq8=","ZaK4eAsieyXAyEkQk7+Dugbv3zQj/ioQ0En3UuSZ3HBhYmH5lOEaJXs8/\
+ItMMTqnfxVaEcUxw1KkKCjI1/TJrJQmevKwObVxeqXRDsr7cljr8BatwC1F1Nu3N+f+IyGm/uuYYpdKd\
+SHmOtJfJ3mtH1LK/YnDZplWrTMPirE="]}},"frameworks":[{"code":"NIST CSF · supply-cha\
+in risk","source":"csf","why":"Know dependencies and validate supplier and build\
+ controls."},{"code":"OWASP · supply-chain risk","source":"owaspAgency","why":"\
+Minimise functionality and authority inherited by automation."}],"habit":["Do: s\
+eparate install, publish and deploy identities.","Do not: expose production secr\
+ets to untrusted build hooks."]}};

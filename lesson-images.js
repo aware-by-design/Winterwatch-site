@@ -16,4 +16,8 @@ on":"Agree responsibilities, evidence, incident assistance and exit."},"3":{"art
 work":"supply-chain","caption":"A trusted integration can extend one stolen toke\
 n across several services. Trace the whole dependency.","risk":"Connector access\
  reaches beyond one application.","signal":"Unusual exports by an integration id\
-entity.","action":"Revoke affected grants and rotate exposed secrets."}};
+entity.","action":"Revoke affected grants and rotate exposed secrets."},"4":{"ar\
+twork":"supply-chain","caption":"A dependency is code entering your build. Keep \
+production secrets outside its reach.","risk":"Install scripts inherit valuable \
+credentials.","signal":"Unexpected credential reads or outbound activity.","acti\
+on":"Isolate installation and rebuild on trusted runners."}};
