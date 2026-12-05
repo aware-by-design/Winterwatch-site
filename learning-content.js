@@ -227,4 +227,54 @@ in risk","source":"csf","why":"Know dependencies and validate supplier and build
  controls."},{"code":"OWASP · supply-chain risk","source":"owaspAgency","why":"\
 Minimise functionality and authority inherited by automation."}],"habit":["Do: s\
 eparate install, publish and deploy identities.","Do not: expose production secr\
-ets to untrusted build hooks."]}};
+ets to untrusted build hooks."]},"5":{"role":"Technical responder · service owne\
+r","contexts":["work","supplier"],"setup":"An internet-facing on-premises ShareP\
+oint server is patched after an exploitation warning. The team asks whether it c\
+an immediately declare recovery.","steps":[{"kind":"choice","title":"What does a\
+ patch establish?","body":"You have no completed compromise assessment yet.","hi\
+nt":"Separate vulnerability status from compromise status.","options":[{"text":"\
+Complete recovery after the update if the vulnerability scanner no longer report\
+s the CVE."},{"text":"It closes addressed vulnerabilities; persistence and expos\
+ed keys need investigation."},{"text":"It proves every attacker foothold has dis\
+appeared."}],"sealed":{"salt":"+C55WvJiqwsMJ5634qoJSA==","boxes":["fnfSwW2w8RzSi\
+ZMiRVUJXQOlH1wEj2JVXOP6b5IPhhE4g4GDSr/ZEEJfv9nyuMOVsnWRJKpXN+9lFfkIuHc5MBlmpmuJ7\
+bWlGZXL34nviqtDssoJ1JjhoXC2ptYoXrFq9XVvrw4V6jjWk3pb9QHcAyAAmzRsbmmVgBU2KWnLyyNYb\
+SRLnd/AUq4ZYzOlKhmj1zS9MHy94mT9sVQz2twdY+FG","5XWxb1VNza15btEtf0c+jmPsa/L/J61l1u\
+zpKPrzUPJg6/MrP+ZkYv4trzW0Qn02H6u9NFgG9g0aJs6wom4WmKqCt4eA2Yh80VrJ1armF0ESr3HfSJ\
+4kUnUmo9Dy2vGrgECjYegO1Ur8650Jfj6a9sYH0unnd6A5GiaSQVI5kelWozg+toZF5hQ/ppV7W20C0y\
+7sgS5l5JEGr82YHttxuldK","//ElLmNPNmWnHMvisLPVZ7pjV9bx0mhNGBlvHKUJYlZnyic82GTqEe5\
+FLx1WpKHzLJzWh70dnTo5bsvJZ3z9PB9grdR8DpyhmiUButnh4Mj2y4DIHe+/ugo57eSlsWs0lUWBS3G\
+Xr1iS62SnDwljJ+RVPJm/dEx3hN1GO/JfRPpWRaczs6EP3g8NcGL2fc4YV+PSeigUwGVBN31TZYteNq1\
+l"]}},{"kind":"select","title":"Choose behaviour worth hunting","body":"Select r\
+elevant observations.","hint":"Use host and application evidence together.","opt\
+ions":[{"text":"A web worker launches an unexpected shell."},{"text":"Only the p\
+atch-install success message."},{"text":"Server-side code or suspicious key acce\
+ss reappears after the patch window."},{"text":"Unexpected ASPX writes and acces\
+s to signing material."}],"sealed":{"salt":"r0ctUn3EhA0rjwIZAjtRNw==","boxes":["\
+pruYLjTBAuRcRKIGfdTJsvRH5/Xh6mDpRy/VumRZoz6zNGKenOQv8JBFE9vVnF1dQ2gf6AUMQWN9qeRn\
++MW9jfPROxDBGNHFkBhw3JTBV+xwCFB9JV/F7LEo1EYaZc9kfjR7MxRsve48vJWTs/1zptRskg5pCjRg\
+WUh2KkAX/S9uq5w6biiV21SslwVrIzvUowejP/TdU3aLvyWFTeeUEPagH0X8t7ErFO5kQQ=="]}},{"k\
+ind":"order","title":"Complete a controlled recovery","body":"Order this trainin\
+g recovery sequence; vendor instructions and safety still govern execution.","hi\
+nt":"Preserve and assess before declaring a clean service.","items":[{"text":"Ap\
+ply current recovery guidance, eradicate and rotate exposed keys."},{"text":"Ass\
+ess persistence and scope affected trust material."},{"text":"Contain and preser\
+ve relevant host, web and identity evidence."},{"text":"Validate function, monit\
+oring and recovery before reopening access."}],"sealed":{"salt":"4PC+uAVyinCTuDu\
+LXMvGng==","boxes":["AuyvDGbPBbzGh7GJjY9Jig1xsqZoo/IWkh6d0t3VyIMGFiKXxPLq/zA8T1i\
+XZuyAoMTVrw5whBYbJhx+5v8+AylgQXBKRMriJ6gGDWscut7AwDUfro3xN6uhyLayQxcMX5B2fGBYRhK\
+p8zrbXUlYsuZsJjBntB3tx3sxBYT2rBxFAn8WDeSo5RDknKeL38LTekMWvgZnHnMip2M="]}}],"read\
+ing":{"question":"Which step goes beyond installing an update?","source":"shell",
+"locator":"Mitigation and protection guidance","options":[{"text":"Change the si\
+te wallpaper."},{"text":"Disable endpoint visibility permanently."},{"text":"Rot\
+ate exposed ASP.NET machine keys and follow restart guidance."}],"sealed":{"salt":"\
+xEeCVFmKgD/zX8sADe59ag==","boxes":["lISWzUojTxA1A6DD4t5f6WW+auGq53awP1R8TXbD7vAS\
+cgBIX9oxc0tY0zUrsxLkmDNx20Xoexdi8eEZzM5oY7Q/OWI7idzCr4/bpmZ4NZ/7qppDEK0nBF28Gqwh\
+uVd8hS0RuYBHpII8v+6f5+zM","MiXS2Dsp/93uDxgtvnEA+f+kc5cACMe26AOP9IhYq14XRRrZIcjp2\
+ouApsbzGiBOGEKCBTS3bl7ck8TReDHHCkiI/zIxIfM87dOvmldiR2DUuuG8FFsIeZx5iz5loZyDaxiYg\
+8qZc/9eUD9a3JPi","MLpb5/OxRzFEQirJKbBbya3MVg+IxW+Bc5Iu+c2ZqpZgRaIjiW1eQoJPzCJjkT\
+uvEy0BMsE4Hy2DMF12GUcol5bcDa6M2rod902TeYVqysGjiLLCyQgDLov4lQl8LYNzo6tKXcrrUgy/+/\
+teXeH7"]}},"frameworks":[{"code":"NIST · Detect / Respond / Recover","source":"\
+nistIR","why":"Use evidence to distinguish containment, eradication and recovery\
+."}],"habit":["Do: validate recovery separately from patch coverage.","Do not: e\
+rase logs to make a rebuild look clean."]}};

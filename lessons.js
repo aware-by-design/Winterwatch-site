@@ -1,4 +1,4 @@
-window.WINTERWATCH_PUBLISHED_THROUGH=4;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
+window.WINTERWATCH_PUBLISHED_THROUGH=5;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
 e":"Even the fridge needs a firewall","short":"The fridge attack","category":"ot",
 "icon":"snowflake","kind":"Observed incidents","minutes":6,"summary":"ENISA repo\
 rts refrigeration incidents in EU countries from 11 October 2026, with a renewed\
@@ -141,244 +141,289 @@ ance before release."],"sources":["npm"],"frameworks":[{"code":"NIST CSF · supp
 y-chain risk","source":"csf","why":"Know dependencies and validate supplier and \
 build controls."},{"code":"OWASP · supply-chain risk","source":"owaspAgency","w\
 hy":"Minimise functionality and authority inherited by automation."}],"contexts":[
-"supplier","work"]},{"id":5,"short":"Beyond the patch","category":"cyber","conte\
-xts":["work","supplier"],"title":"Open Winterwatch door 5","takeaway":"Join NEST\
-OR for the daily learning activity."},{"id":6,"short":"The familiar login","cate\
-gory":"privacy","contexts":["home","customer","work"],"title":"Open Winterwatch \
-door 6","takeaway":"Join NESTOR for the daily learning activity."},{"id":7,"shor\
-t":"Break the heist chain","category":"ai","contexts":["finance","work","supplie\
-r","customer"],"title":"Open Winterwatch door 7","takeaway":"Join NESTOR for the\
- daily learning activity."},{"id":8,"short":"Was that really the boss?","categor\
-y":"ai","contexts":["finance","work","customer","home"],"title":"Open Winterwatc\
-h door 8","takeaway":"Join NESTOR for the daily learning activity."},{"id":9,"sh\
-ort":"An unusually fast intruder","category":"ai","contexts":["finance","work"],
-"title":"Open Winterwatch door 9","takeaway":"Join NESTOR for the daily learning\
- activity."},{"id":10,"short":"The assistant with a key","category":"ai","contex\
-ts":["work","supplier","customer"],"title":"Open Winterwatch door 10","takeaway":"\
-Join NESTOR for the daily learning activity."},{"id":11,"short":"The stranger in\
- the photo","category":"ai","contexts":["finance","customer","work"],"title":"Op\
-en Winterwatch door 11","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":12,"short":"Before you press paste","category":"privacy","contexts":["home",
-"work","customer"],"title":"Open Winterwatch door 12","takeaway":"Join NESTOR fo\
-r the daily learning activity."},{"id":13,"short":"When does the clock start?","\
-category":"privacy","contexts":["customer","supplier","work"],"title":"Open Wint\
-erwatch door 13","takeaway":"Join NESTOR for the daily learning activity."},{"id":14,
-"short":"The first warning","category":"governance","contexts":["customer","supp\
-lier","work"],"title":"Open Winterwatch door 14","takeaway":"Join NESTOR for the\
- daily learning activity."},{"id":15,"short":"When a supplier goes quiet","categ\
-ory":"governance","contexts":["finance","customer","supplier","work"],"title":"O\
-pen Winterwatch door 15","takeaway":"Join NESTOR for the daily learning activity\
-."},{"id":16,"short":"How long will it last?","category":"ot","contexts":["custo\
-mer","supplier","home","work"],"title":"Open Winterwatch door 16","takeaway":"Jo\
-in NESTOR for the daily learning activity."},{"id":17,"short":"A date for your d\
-iary","category":"governance","contexts":["customer","supplier","work"],"title":"\
-Open Winterwatch door 17","takeaway":"Join NESTOR for the daily learning activit\
-y."},{"id":18,"short":"Who gets the final say?","category":"ai","contexts":["wor\
-k","home","customer"],"title":"Open Winterwatch door 18","takeaway":"Join NESTOR\
- for the daily learning activity."},{"id":19,"short":"The invoice next door","ca\
-tegory":"cyber","contexts":["customer","supplier","work","home"],"title":"Open W\
-interwatch door 19","takeaway":"Join NESTOR for the daily learning activity."},{
-"id":20,"short":"A note for the assistant","category":"ai","contexts":["finance",
-"supplier","customer","work"],"title":"Open Winterwatch door 20","takeaway":"Joi\
-n NESTOR for the daily learning activity."},{"id":21,"short":"The missed alarm",
-"category":"privacy","contexts":["customer","supplier","work","home"],"title":"O\
-pen Winterwatch door 21","takeaway":"Join NESTOR for the daily learning activity\
-."},{"id":22,"short":"Who gets the call?","category":"governance","contexts":["c\
-ustomer","supplier","work","finance"],"title":"Open Winterwatch door 22","takeaw\
-ay":"Join NESTOR for the daily learning activity."},{"id":23,"short":"A warning \
-lands","category":"cyber","contexts":["customer","supplier","work"],"title":"Ope\
-n Winterwatch door 23","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":24,"short":"One last winter challenge","category":"cyber","contexts":["hom\
-e","work","customer","supplier","finance"],"title":"Open Winterwatch door 24","t\
-akeaway":"Join NESTOR for the daily learning activity."}];window.WINTERWATCH_DATES=
-[{"date":"2026-12-02","name":"AI Act: specified synthetic-content transition and\
- new prohibitions","detail":"Scope-specific Article 50(2) transition for certain\
- pre-existing systems; check amended rules.","source":"aiDates"},{"date":"2027-0\
-8-02","name":"AI Act: pre-August 2025 GPAI models","detail":"Article 111(3): pro\
-viders of general-purpose AI models placed on the market before 2 August 2025 mu\
-st comply with applicable model obligations by this date.","source":"aiLaw"},{"d\
-ate":"2027-08-02","name":"AI regulatory sandboxes: national milestone","detail":"\
-Amended Article 57(1) sets this deadline. Each Member State must have at least o\
-ne operational national sandbox. Competent authorities may establish one jointly\
-.","source":"aiSandboxLaw"},{"date":"2027-12-02","name":"AI Act: Annex III high-\
-risk rules","detail":"Amended timeline following AI Omnibus.","source":"aiDates"},
-{"date":"2027-12-11","name":"CRA: main application and relevant steward reportin\
-g","detail":"Product scope and organisation role must be assessed.","source":"cr\
-aDates"},{"date":"2028-08-02","name":"AI Act: Annex I product-embedded high-risk\
- rules","detail":"Amended timeline for relevant regulated products.","source":"a\
-iDates"}];window.WINTERWATCH_SOURCES={"csirts":{"title":"CSIRTs Network · member\
-s","org":"EU CSIRTs Network","url":"https://csirtsnetwork.eu/","kind":"National \
-CSIRT routing directory","activity":"Find the CSIRT for a fictional entity’s cou\
-ntry and verify its current secure reporting channel."},"dpas":{"title":"Our mem\
-bers · supervisory authorities","org":"European Data Protection Board","url":"h\
-ttps://www.edpb.europa.eu/about-edpb/our-members_en","kind":"EU / EEA data-prote\
-ction authority directory","activity":"Find the competent supervisory authority,\
- then confirm its breach-reporting form and out-of-hours process."},"cra":{"titl\
-e":"Cyber Resilience Act reporting obligations","org":"European Commission · cur\
-rent guidance","url":"https://digital-strategy.ec.europa.eu/en/policies/cra-repo\
-rting","kind":"Official implementation guidance","activity":"Compare final-repor\
-t timing for an actively exploited vulnerability with timing for a severe incide\
-nt."},"aiNational":{"title":"AI Act national resources and authorities","org":"E\
-uropean Commission · AI Act Service Desk","url":"https://ai-act-service-desk.ec\
-.europa.eu/en/national-resources","kind":"National resource directory; identify \
-the competent authority","activity":"Find the authority for the country and issu\
-e. A helpdesk, market-surveillance authority, DPA and CSIRT have different roles\
-."},"police":{"title":"National online cybercrime reporting routes","org":"Europ\
-ol","url":"https://www.europol.europa.eu/report-a-crime/report-cybercrime-online",
-"kind":"National law-enforcement routing directory","activity":"Identify the app\
-ropriate national police route. Criminal reporting does not automatically replac\
-e regulatory notification."},"nistIR":{"title":"NIST SP 800-61 Rev. 3: incident \
-response","org":"NIST · final 3 Apr 2025","url":"https://csrc.nist.gov/pubs/sp/\
-800/61/r3/final","kind":"CSF 2.0 incident-response recommendations","activity":"\
-Read how Detect, Respond and Recover are supported by preparation and continuous\
- improvement; the six functions are not a mandatory linear checklist."},"gdpr":{
-"title":"GDPR · Articles 5, 28, 32–34","org":"EU · Regulation 2016/679","url":"\
-https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng","kind":"Regulation · scope-de\
-pendent duties","excerpt":"not later than 72 hours","excerptAt":"Article 33(1), \
-within a longer conditional reporting duty","activity":"Read Article 33(1)–(5) a\
-nd Article 34. Distinguish risk, high risk, awareness, and processor escalation."},
-"nis":{"title":"NIS2 · Articles 21 and 23","org":"EU · Directive 2022/2555","u\
-rl":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555","kind":"\
-Directive · national implementation matters","excerpt":"basic cyber hygiene pra\
-ctices and cybersecurity training","excerptAt":"Article 21(2)(g)","activity":"Re\
-ad the significant-incident threshold and reporting sequence. Find the national \
-rules and authority for your actual entity."},"dora":{"title":"DORA · Articles 2\
-8–30","org":"EU · Regulation 2022/2554","url":"https://eur-lex.europa.eu/lega\
-l-content/EN/TXT/?uri=CELEX:32022R2554","kind":"Regulation · covered financial e\
-ntities","excerpt":"shall be clearly allocated and set out in writing","excerptA\
-t":"Article 30(1), rights and obligations","activity":"Read the contract provisi\
-ons. Find the evidence needed for an exit rehearsal with a critical ICT supplier\
-."},"craLaw":{"title":"Cyber Resilience Act · Annex I","org":"EU · Regulation 2\
-024/2847","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024\
-R2847","kind":"Regulation · phased application","excerpt":"a secure by default \
-configuration","excerptAt":"Annex I, Part I, point 2(b)","activity":"Read Annex \
-I’s vulnerability-handling requirements. Identify evidence a customer should req\
-uest from a product supplier."},"aiLaw":{"title":"AI Act · current consolidated \
-text","org":"EU · Regulation 2024/1689; consolidated 27 Jul 2026","url":"https:\
-//eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng","kind":"Regulation · amend\
-ed implementation","excerpt":"machine-readable format","excerptAt":"Article 50(2\
-), marking synthetic outputs","activity":"Identify whether a fictional workflow \
-is a provider or deployer activity, and whether Article 50 applies."},"csf":{"ti\
-tle":"The NIST Cybersecurity Framework (CSF) 2.0","org":"NIST · Feb 2024","url":"\
-https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf","kind":"Voluntary outco\
-me-based framework","excerpt":"GOVERN","activity":"Compare a current and target \
-profile. Choose an outcome, an owner, and a measurable evidence gap."},"rmf":{"t\
-itle":"AI Risk Management Framework 1.0","org":"NIST · Jan 2023","url":"https:/\
-/nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf","kind":"Voluntary framework","e\
-xcerpt":"GOVERN, MAP, MEASURE, and MANAGE","activity":"Map a support chatbot to \
-the four core functions. Include human escalation and model-change testing."},"o\
-waspApi":{"title":"OWASP API Security Top 10 · 2023","org":"OWASP · API1, API8 \
-and API10","url":"https://owasp.org/projects/api-security-project","kind":"Appli\
-cation-security risk reference · CC BY-SA 4.0","excerpt":"Broken Object Level A\
-uthorization","activity":"Read API1:2023. Explain why signing in does not author\
-ise access to every record identifier."},"owaspPrompt":{"title":"OWASP LLM01:202\
-5 Prompt Injection","org":"OWASP GenAI Security Project","url":"https://genai.ow\
-asp.org/llmrisk/llm01-prompt-injection/","kind":"Risk / mitigation reference · C\
-C BY-SA 4.0","excerpt":"Require human approval for high-risk actions","activity":"\
-Read indirect prompt injection and mitigation. Explain what enforces the boundar\
-y when a retrieved document contains instructions."},"enisaGuide":{"title":"NIS2\
- technical implementation guidance","org":"ENISA · 26 Jun 2025","url":"https://\
-www.enisa.europa.eu/publications/nis2-technical-implementation-guidance","kind":"\
-Guidance for specified digital sectors under Implementing Regulation 2024/2690",
-"activity":"Read supply-chain security and incident handling examples. Check sec\
-tor scope before treating an example as an applicable requirement."},"doraClock":{
-"title":"DORA incident-reporting time limits","org":"EU · Delegated Regulation 2\
-025/301, Article 5","url":"https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng",
-"kind":"Binding delegated regulation","activity":"Read Article 5(1)–(2) for the \
-standard clocks and late classification. Check Article 5(4)–(6) for weekend and \
-bank holiday rules, exclusions and authority decisions."},"aiDates":{"title":"AI\
- Act implementation timeline, including AI Omnibus","org":"European Commission ·\
- current service desk","url":"https://ai-act-service-desk.ec.europa.eu/en/ai-act\
-/eu-ai-act-implementation-timeline","kind":"Official amended implementation time\
-line","activity":"Compare the December 2027 Annex III milestone with the August \
-2028 Annex I milestone. Classify one fictional use case."},"aiSandboxLaw":{"titl\
-e":"AI Act · amended Article 57(1)","org":"EU · Regulation 2026/1744, Article 1\
-(22)(a)","url":"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf","kind":"\
-Binding amendment · national AI regulatory sandboxes","activity":"Read Article \
-1(22)(a). Find the 2 August 2027 operational deadline and the option for compete\
-nt authorities to establish a sandbox jointly."},"craDates":{"title":"CRA implem\
-entation timeline","org":"European Commission","url":"https://digital-strategy.e\
-c.europa.eu/en/factpages/cyber-resilience-act-implementation","kind":"Official m\
-ilestones","activity":"Mark already-applicable reporting duties separately from \
-the December 2027 main requirements."},"countryDe":{"title":"Germany: current BS\
-IG and NIS2 commencement","org":"Federal German statute · amended 22 Oct 2026",
-"url":"https://www.gesetze-im-internet.de/bsig_2025/BSIG.pdf","kind":"National e\
-nacted law · sections 32–33","activity":"Read registration and reporting trig\
-gers, scope exclusions and the current BSI route."},"countryBe":{"title":"Belgiu\
-m: NIS2 assessment and certification milestones","org":"CCB · official FAQ","ur\
-l":"https://atwork.safeonweb.be/frequently-asked-questions-faq-nis2-and-cyberfun\
-damentals","kind":"National authority guidance · pathway-specific milestones","\
-activity":"Compare CyFun, ISO and direct-inspection pathways. Do not confuse an \
-assessment milestone with a reporting grace period."},"countryIt":{"title":"Ital\
-y: NIS2 implementation decree","org":"Gazzetta Ufficiale · Legislative Decree 13\
-8/2024","url":"https://www.gazzettaufficiale.it/eli/id/2024/10/01/24G00155/SG","\
-kind":"National enacted law","activity":"Identify the entity’s listing year and \
-its applicable ACN communications."},"italyCohort":{"title":"ACN Determination 1\
-27434/2026 · official document","org":"ACN · 13 Apr 2026 · published by MUR",
-"url":"https://trasparenza.mur.gov.it/archiviofile/mur/Altri%20contenuti/Avvisi%\
-20e%20News/DetACN_MisureSicurezza.v4_post.pdf","kind":"National authority determ\
-ination · first-listed 2026 cohort","activity":"Read Article 1 for first-listed\
- 2026 entities. Confirm applicability and later determinations with ACN."},"coun\
-tryNl":{"title":"Netherlands: Cyberbeveiligingswet commencement","org":"NCSC Net\
-herlands · official guidance","url":"https://www.ncsc.nl/cyberbeveiligingswet-n\
-is2","kind":"National authority guidance · enacted 15 Aug 2026","activity":"Che\
-ck scope, registration, sector reporting and the central MijnNCSC route."},"fran\
-ceStatus":{"title":"France: first-reading adoption, 17 Nov 2026","org":"Assemblé\
-e nationale · official legislative update","url":"https://www.assemblee-nationa\
-le.fr/dyn/actualites-accueil-hub/adoption-du-projet-de-loi-relatif-a-la-resilien\
-ce-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite","kind":"\
-Bill adopted at first reading; not proof of commencement","activity":"Distinguis\
-h parliamentary adoption from promulgation and commencement. Check the final law\
- and implementing texts before assigning deadlines."},"countryIe":{"title":"Irel\
-and: official NIS2 implementation guidance","org":"NCSC Ireland · national imple\
-mentation guidance","url":"https://ncsc.gov.ie/nis2/","kind":"Official implement\
-ation guidance; confirm final national enactment","activity":"Check current tran\
-sposition, scope and reporting guidance; preparation guidance is not an enacted \
-commencement date."},"countryEs":{"title":"Spain: draft cybersecurity coordinati\
-on law","org":"Ministry of the Interior · 14 Jan 2025","url":"https://www.inter\
-ior.gob.es/opencms/es/detalle/articulo/El-Consejo-de-Ministros-aprueba-el-antepr\
-oyecto-de-Ley-de-Coordinacion-y-Gobernanza-de-la-Ciberseguridad/","kind":"Draft \
-announcement; final NIS2 enactment not verified in this review","activity":"Chec\
-k BOE for the latest enacted position and retain applicable existing reporting d\
-uties."},"countryFi":{"title":"Finland: NIS2 and Cybersecurity Act","org":"Trafi\
-com / NCSC-FI · national guidance","url":"https://www.kyberturvallisuuskeskus.f\
-i/en/our-activities/regulation-and-supervision/nis2-european-union-cybersecurity\
--directive","kind":"National authority guidance · effective 8 Apr 2025","activi\
-ty":"Find the relevant sector supervisor and significant-incident reporting serv\
-ice."},"snowflake":{"title":"UNC5537 customer-instance data theft","org":"Mandia\
-nt · 10 Jun 2024","url":"https://cloud.google.com/blog/topics/threat-intelligen\
-ce/unc5537-snowflake-data-theft-extortion","kind":"Incident investigation","acti\
-vity":"Separate the customer identity compromise from a breach of the provider’s\
- enterprise environment. Identify two controls at the customer boundary."},"enis\
-a":{"title":"EU refrigeration incidents: joint statement","org":"ENISA · 4 Nov 2\
-026","url":"https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-\
-in-refrigeration-systems-across-the-eu","kind":"Authority statement","activity":"\
-Compare the dates of the first incidents and the renewed wave. Which assets in y\
-our organisation need an owner today?"},"fridge":{"title":"Refrigeration control\
-ler incident alert","org":"CERT-FR · updated 16 Oct 2026","url":"https://cert.c\
-yber.gouv.fr/alerte/CERTFR-2026-ALE-012/","kind":"National CSIRT alert","activit\
-y":"Read the uncompromised and compromised equipment paths. Explain why a factor\
-y reset alone can leave the original exposure in place."},"cold":{"title":"Secur\
-ity incidents targeting remote refrigeration controllers","org":"NCSC Ireland · \
-3 Nov 2026","url":"https://www.ncsc.gov.ie/pdfs/2611020249_Danfoss-Advisory.pdf",
-"kind":"National advisory","activity":"Check the four configuration groups on pa\
-ge 3 against a fictional cold-store inventory."},"fridgeAttribution":{"title":"F\
-rench attribution of refrigeration-controller attacks","org":"French interminist\
-erial C4 / CERT-FR · 9 Nov 2026","url":"https://cert.cyber.gouv.fr/cti/CERTFR-2\
-026-CTI-009/","kind":"National authority threat report and attribution","activit\
-y":"Distinguish the attribution of the French activity from evidence about the e\
-ntry route at each affected EU installation."},"drift":{"title":"Data theft via \
-Salesloft Drift","org":"Google Threat Intelligence Group · 26–28 Aug 2025","u\
-rl":"https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesfo\
-rce-instances-via-salesloft-drift","kind":"Incident investigation","activity":"R\
-ead the 28 August update. Draw how one integration can reach more than one servi\
-ce."},"npm":{"title":"A more secure npm supply chain","org":"GitHub · Sep 2025",
-"url":"https://github.blog/security/supply-chain-security/our-plan-for-a-more-se\
-cure-npm-supply-chain/","kind":"Platform incident response","activity":"Find the\
- post-install script discussion. List which secrets an ordinary dependency insta\
-llation can see."},"owaspAgency":{"title":"OWASP LLM06:2025 Excessive Agency","o\
-rg":"OWASP GenAI Security Project","url":"https://genai.owasp.org/llmrisk/llm062\
-025-excessive-agency/","kind":"Risk / mitigation reference · CC BY-SA 4.0","exc\
-erpt":"excessive permissions","activity":"Read the email-assistant example. Deci\
-de why reading a document should not automatically grant sending or payment auth\
-ority."}};
+"supplier","work"]},{"id":5,"title":"Patched does not always mean clean","short":"\
+Beyond the patch","category":"cyber","icon":"shield","kind":"Observed exploitati\
+on","minutes":7,"summary":"Microsoft’s July 2025 ToolShell analysis describes ex\
+ploitation of on-premises SharePoint, web-shell deployment and theft of ASP.NET \
+machine keys. SharePoint Online was not affected by these vulnerabilities. Recov\
+ery guidance includes comprehensive updates, machine-key rotation and restarting\
+ IIS.","failure":"Exploitation could create persistence and expose signing mater\
+ial that survives a simple patch.","takeaway":"Close the entry point and remove \
+the foothold.","timeline":[["7 Jul 2025","Microsoft assesses attempted exploitat\
+ion as early as this date."],["19 Jul","Microsoft publishes active-attack guidan\
+ce."],["22–23 Jul","Technical analysis and recovery guidance expand."]],"lense\
+s":{"technical":"Use current vendor recovery instructions, EDR hunting and key r\
+otation alongside patching.","business":"Track exposure, investigation and recov\
+ery confidence separately from patch completion.","operations":"Plan a recovery \
+window, business fallback and evidence preservation before restart."},"steps":["\
+Ingest IIS logs, ASPX file writes, EDR process trees and security-control health\
+.","Alert on SharePoint worker processes creating suspicious script files or lau\
+nching command shells.","Apply current supported updates and vendor recovery gui\
+dance; rotate keys and restart IIS as instructed."],"logic":'WHEN parent_process\
+ == "w3wp.exe"\nAND (child_is_unexpected_shell OR unexpected_ASPX_write)\nTHEN inv\
+estigate on-premises SharePoint host',"test":"Replay an authorised synthetic pro\
+cess-tree fixture; do not deploy a web shell.","noise":"Administrative activity \
+can spawn tools. Restrict exceptions to documented maintenance.","response":["SO\
+C · Preserve host, web and identity evidence.","Platform owner · Contain the af\
+fected host and assess lateral movement.","Recovery lead · Patch, eradicate pers\
+istence, rotate exposed keys and follow current restart guidance.","Service owne\
+r · Validate functionality and monitored recovery before reopening access."],"s\
+ources":["shell","mde"],"hunt":{"title":"Microsoft Defender XDR · read-only hunt\
+ing example","setup":"Relevant hosts must be onboarded to Defender for Endpoint,\
+ and DeviceProcessEvents must contain data. Run in Advanced Hunting, limit to yo\
+ur SharePoint asset group, review legitimate IIS activity, then tune. This query\
+ has not been executed against a live tenant.","code":'DeviceProcessEvents\n| whe\
+re Timestamp > ago(1d)\n| where InitiatingProcessFileName =~ "w3wp.exe"\n| where F\
+ileName in~ ("cmd.exe", "powershell.exe", "pwsh.exe")\n| project Timestamp, Devic\
+eName, InitiatingProcessFileName, FileName, ProcessCommandLine\n| order by Timest\
+amp desc'},"frameworks":[{"code":"NIST · Detect / Respond / Recover","source":"\
+nistIR","why":"Use evidence to distinguish containment, eradication and recovery\
+."}],"contexts":["work","supplier"]},{"id":6,"short":"The familiar login","categ\
+ory":"privacy","contexts":["home","customer","work"],"title":"Open Winterwatch d\
+oor 6","takeaway":"Join NESTOR for the daily learning activity."},{"id":7,"short":"\
+Break the heist chain","category":"ai","contexts":["finance","work","supplier","\
+customer"],"title":"Open Winterwatch door 7","takeaway":"Join NESTOR for the dai\
+ly learning activity."},{"id":8,"short":"Was that really the boss?","category":"\
+ai","contexts":["finance","work","customer","home"],"title":"Open Winterwatch do\
+or 8","takeaway":"Join NESTOR for the daily learning activity."},{"id":9,"short":"\
+An unusually fast intruder","category":"ai","contexts":["finance","work"],"title":"\
+Open Winterwatch door 9","takeaway":"Join NESTOR for the daily learning activity\
+."},{"id":10,"short":"The assistant with a key","category":"ai","contexts":["wor\
+k","supplier","customer"],"title":"Open Winterwatch door 10","takeaway":"Join NE\
+STOR for the daily learning activity."},{"id":11,"short":"The stranger in the ph\
+oto","category":"ai","contexts":["finance","customer","work"],"title":"Open Wint\
+erwatch door 11","takeaway":"Join NESTOR for the daily learning activity."},{"id":12,
+"short":"Before you press paste","category":"privacy","contexts":["home","work",
+"customer"],"title":"Open Winterwatch door 12","takeaway":"Join NESTOR for the d\
+aily learning activity."},{"id":13,"short":"When does the clock start?","categor\
+y":"privacy","contexts":["customer","supplier","work"],"title":"Open Winterwatch\
+ door 13","takeaway":"Join NESTOR for the daily learning activity."},{"id":14,"s\
+hort":"The first warning","category":"governance","contexts":["customer","suppli\
+er","work"],"title":"Open Winterwatch door 14","takeaway":"Join NESTOR for the d\
+aily learning activity."},{"id":15,"short":"When a supplier goes quiet","categor\
+y":"governance","contexts":["finance","customer","supplier","work"],"title":"Ope\
+n Winterwatch door 15","takeaway":"Join NESTOR for the daily learning activity."},
+{"id":16,"short":"How long will it last?","category":"ot","contexts":["customer",
+"supplier","home","work"],"title":"Open Winterwatch door 16","takeaway":"Join NE\
+STOR for the daily learning activity."},{"id":17,"short":"A date for your diary",
+"category":"governance","contexts":["customer","supplier","work"],"title":"Open \
+Winterwatch door 17","takeaway":"Join NESTOR for the daily learning activity."},
+{"id":18,"short":"Who gets the final say?","category":"ai","contexts":["work","h\
+ome","customer"],"title":"Open Winterwatch door 18","takeaway":"Join NESTOR for \
+the daily learning activity."},{"id":19,"short":"The invoice next door","categor\
+y":"cyber","contexts":["customer","supplier","work","home"],"title":"Open Winter\
+watch door 19","takeaway":"Join NESTOR for the daily learning activity."},{"id":20,
+"short":"A note for the assistant","category":"ai","contexts":["finance","suppli\
+er","customer","work"],"title":"Open Winterwatch door 20","takeaway":"Join NESTO\
+R for the daily learning activity."},{"id":21,"short":"The missed alarm","catego\
+ry":"privacy","contexts":["customer","supplier","work","home"],"title":"Open Win\
+terwatch door 21","takeaway":"Join NESTOR for the daily learning activity."},{"i\
+d":22,"short":"Who gets the call?","category":"governance","contexts":["customer",
+"supplier","work","finance"],"title":"Open Winterwatch door 22","takeaway":"Join\
+ NESTOR for the daily learning activity."},{"id":23,"short":"A warning lands","c\
+ategory":"cyber","contexts":["customer","supplier","work"],"title":"Open Winterw\
+atch door 23","takeaway":"Join NESTOR for the daily learning activity."},{"id":24,
+"short":"One last winter challenge","category":"cyber","contexts":["home","work",
+"customer","supplier","finance"],"title":"Open Winterwatch door 24","takeaway":"\
+Join NESTOR for the daily learning activity."}];window.WINTERWATCH_DATES=[{"date":"\
+2026-12-02","name":"AI Act: specified synthetic-content transition and new prohi\
+bitions","detail":"Scope-specific Article 50(2) transition for certain pre-exist\
+ing systems; check amended rules.","source":"aiDates"},{"date":"2027-08-02","nam\
+e":"AI Act: pre-August 2025 GPAI models","detail":"Article 111(3): providers of \
+general-purpose AI models placed on the market before 2 August 2025 must comply \
+with applicable model obligations by this date.","source":"aiLaw"},{"date":"2027\
+-08-02","name":"AI regulatory sandboxes: national milestone","detail":"Amended A\
+rticle 57(1) sets this deadline. Each Member State must have at least one operat\
+ional national sandbox. Competent authorities may establish one jointly.","sourc\
+e":"aiSandboxLaw"},{"date":"2027-12-02","name":"AI Act: Annex III high-risk rule\
+s","detail":"Amended timeline following AI Omnibus.","source":"aiDates"},{"date":"\
+2027-12-11","name":"CRA: main application and relevant steward reporting","detai\
+l":"Product scope and organisation role must be assessed.","source":"craDates"},
+{"date":"2028-08-02","name":"AI Act: Annex I product-embedded high-risk rules","\
+detail":"Amended timeline for relevant regulated products.","source":"aiDates"}];
+window.WINTERWATCH_SOURCES={"csirts":{"title":"CSIRTs Network · members","org":"\
+EU CSIRTs Network","url":"https://csirtsnetwork.eu/","kind":"National CSIRT rout\
+ing directory","activity":"Find the CSIRT for a fictional entity’s country and v\
+erify its current secure reporting channel."},"dpas":{"title":"Our members · sup\
+ervisory authorities","org":"European Data Protection Board","url":"https://www.\
+edpb.europa.eu/about-edpb/our-members_en","kind":"EU / EEA data-protection autho\
+rity directory","activity":"Find the competent supervisory authority, then confi\
+rm its breach-reporting form and out-of-hours process."},"cra":{"title":"Cyber R\
+esilience Act reporting obligations","org":"European Commission · current guidan\
+ce","url":"https://digital-strategy.ec.europa.eu/en/policies/cra-reporting","kin\
+d":"Official implementation guidance","activity":"Compare final-report timing fo\
+r an actively exploited vulnerability with timing for a severe incident."},"aiNa\
+tional":{"title":"AI Act national resources and authorities","org":"European Com\
+mission · AI Act Service Desk","url":"https://ai-act-service-desk.ec.europa.eu/\
+en/national-resources","kind":"National resource directory; identify the compete\
+nt authority","activity":"Find the authority for the country and issue. A helpde\
+sk, market-surveillance authority, DPA and CSIRT have different roles."},"police":{
+"title":"National online cybercrime reporting routes","org":"Europol","url":"htt\
+ps://www.europol.europa.eu/report-a-crime/report-cybercrime-online","kind":"Nati\
+onal law-enforcement routing directory","activity":"Identify the appropriate nat\
+ional police route. Criminal reporting does not automatically replace regulatory\
+ notification."},"nistIR":{"title":"NIST SP 800-61 Rev. 3: incident response","o\
+rg":"NIST · final 3 Apr 2025","url":"https://csrc.nist.gov/pubs/sp/800/61/r3/fi\
+nal","kind":"CSF 2.0 incident-response recommendations","activity":"Read how Det\
+ect, Respond and Recover are supported by preparation and continuous improvement\
+; the six functions are not a mandatory linear checklist."},"gdpr":{"title":"GDP\
+R · Articles 5, 28, 32–34","org":"EU · Regulation 2016/679","url":"https://e\
+ur-lex.europa.eu/eli/reg/2016/679/oj/eng","kind":"Regulation · scope-dependent d\
+uties","excerpt":"not later than 72 hours","excerptAt":"Article 33(1), within a \
+longer conditional reporting duty","activity":"Read Article 33(1)–(5) and Articl\
+e 34. Distinguish risk, high risk, awareness, and processor escalation."},"nis":{
+"title":"NIS2 · Articles 21 and 23","org":"EU · Directive 2022/2555","url":"ht\
+tps://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555","kind":"Dire\
+ctive · national implementation matters","excerpt":"basic cyber hygiene practic\
+es and cybersecurity training","excerptAt":"Article 21(2)(g)","activity":"Read t\
+he significant-incident threshold and reporting sequence. Find the national rule\
+s and authority for your actual entity."},"dora":{"title":"DORA · Articles 28–30",
+"org":"EU · Regulation 2022/2554","url":"https://eur-lex.europa.eu/legal-conten\
+t/EN/TXT/?uri=CELEX:32022R2554","kind":"Regulation · covered financial entities",
+"excerpt":"shall be clearly allocated and set out in writing","excerptAt":"Artic\
+le 30(1), rights and obligations","activity":"Read the contract provisions. Find\
+ the evidence needed for an exit rehearsal with a critical ICT supplier."},"craL\
+aw":{"title":"Cyber Resilience Act · Annex I","org":"EU · Regulation 2024/2847",
+"url":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847","ki\
+nd":"Regulation · phased application","excerpt":"a secure by default configurat\
+ion","excerptAt":"Annex I, Part I, point 2(b)","activity":"Read Annex I’s vulner\
+ability-handling requirements. Identify evidence a customer should request from \
+a product supplier."},"aiLaw":{"title":"AI Act · current consolidated text","or\
+g":"EU · Regulation 2024/1689; consolidated 27 Jul 2026","url":"https://eur-lex\
+.europa.eu/eli/reg/2024/1689/2026-07-27/eng","kind":"Regulation · amended implem\
+entation","excerpt":"machine-readable format","excerptAt":"Article 50(2), markin\
+g synthetic outputs","activity":"Identify whether a fictional workflow is a prov\
+ider or deployer activity, and whether Article 50 applies."},"csf":{"title":"The\
+ NIST Cybersecurity Framework (CSF) 2.0","org":"NIST · Feb 2024","url":"https:/\
+/nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf","kind":"Voluntary outcome-base\
+d framework","excerpt":"GOVERN","activity":"Compare a current and target profile\
+. Choose an outcome, an owner, and a measurable evidence gap."},"rmf":{"title":"\
+AI Risk Management Framework 1.0","org":"NIST · Jan 2023","url":"https://nvlpub\
+s.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf","kind":"Voluntary framework","excerpt":"\
+GOVERN, MAP, MEASURE, and MANAGE","activity":"Map a support chatbot to the four \
+core functions. Include human escalation and model-change testing."},"owaspApi":{
+"title":"OWASP API Security Top 10 · 2023","org":"OWASP · API1, API8 and API10",
+"url":"https://owasp.org/projects/api-security-project","kind":"Application-secu\
+rity risk reference · CC BY-SA 4.0","excerpt":"Broken Object Level Authorizatio\
+n","activity":"Read API1:2023. Explain why signing in does not authorise access \
+to every record identifier."},"owaspPrompt":{"title":"OWASP LLM01:2025 Prompt In\
+jection","org":"OWASP GenAI Security Project","url":"https://genai.owasp.org/llm\
+risk/llm01-prompt-injection/","kind":"Risk / mitigation reference · CC BY-SA 4.0",
+"excerpt":"Require human approval for high-risk actions","activity":"Read indire\
+ct prompt injection and mitigation. Explain what enforces the boundary when a re\
+trieved document contains instructions."},"enisaGuide":{"title":"NIS2 technical \
+implementation guidance","org":"ENISA · 26 Jun 2025","url":"https://www.enisa.e\
+uropa.eu/publications/nis2-technical-implementation-guidance","kind":"Guidance f\
+or specified digital sectors under Implementing Regulation 2024/2690","activity":"\
+Read supply-chain security and incident handling examples. Check sector scope be\
+fore treating an example as an applicable requirement."},"doraClock":{"title":"D\
+ORA incident-reporting time limits","org":"EU · Delegated Regulation 2025/301, A\
+rticle 5","url":"https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng","kind":"\
+Binding delegated regulation","activity":"Read Article 5(1)–(2) for the standard\
+ clocks and late classification. Check Article 5(4)–(6) for weekend and bank hol\
+iday rules, exclusions and authority decisions."},"aiDates":{"title":"AI Act imp\
+lementation timeline, including AI Omnibus","org":"European Commission · current\
+ service desk","url":"https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-a\
+ct-implementation-timeline","kind":"Official amended implementation timeline","a\
+ctivity":"Compare the December 2027 Annex III milestone with the August 2028 Ann\
+ex I milestone. Classify one fictional use case."},"aiSandboxLaw":{"title":"AI A\
+ct · amended Article 57(1)","org":"EU · Regulation 2026/1744, Article 1(22)(a)",
+"url":"https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf","kind":"Binding a\
+mendment · national AI regulatory sandboxes","activity":"Read Article 1(22)(a).\
+ Find the 2 August 2027 operational deadline and the option for competent author\
+ities to establish a sandbox jointly."},"craDates":{"title":"CRA implementation \
+timeline","org":"European Commission","url":"https://digital-strategy.ec.europa.\
+eu/en/factpages/cyber-resilience-act-implementation","kind":"Official milestones",
+"activity":"Mark already-applicable reporting duties separately from the Decembe\
+r 2027 main requirements."},"countryDe":{"title":"Germany: current BSIG and NIS2\
+ commencement","org":"Federal German statute · amended 22 Oct 2026","url":"http\
+s://www.gesetze-im-internet.de/bsig_2025/BSIG.pdf","kind":"National enacted law \
+· sections 32–33","activity":"Read registration and reporting triggers, scope\
+ exclusions and the current BSI route."},"countryBe":{"title":"Belgium: NIS2 ass\
+essment and certification milestones","org":"CCB · official FAQ","url":"https:/\
+/atwork.safeonweb.be/frequently-asked-questions-faq-nis2-and-cyberfundamentals",
+"kind":"National authority guidance · pathway-specific milestones","activity":"\
+Compare CyFun, ISO and direct-inspection pathways. Do not confuse an assessment \
+milestone with a reporting grace period."},"countryIt":{"title":"Italy: NIS2 imp\
+lementation decree","org":"Gazzetta Ufficiale · Legislative Decree 138/2024","u\
+rl":"https://www.gazzettaufficiale.it/eli/id/2024/10/01/24G00155/SG","kind":"Nat\
+ional enacted law","activity":"Identify the entity’s listing year and its applic\
+able ACN communications."},"italyCohort":{"title":"ACN Determination 127434/2026\
+ · official document","org":"ACN · 13 Apr 2026 · published by MUR","url":"htt\
+ps://trasparenza.mur.gov.it/archiviofile/mur/Altri%20contenuti/Avvisi%20e%20News\
+/DetACN_MisureSicurezza.v4_post.pdf","kind":"National authority determination · \
+first-listed 2026 cohort","activity":"Read Article 1 for first-listed 2026 entit\
+ies. Confirm applicability and later determinations with ACN."},"countryNl":{"ti\
+tle":"Netherlands: Cyberbeveiligingswet commencement","org":"NCSC Netherlands · \
+official guidance","url":"https://www.ncsc.nl/cyberbeveiligingswet-nis2","kind":"\
+National authority guidance · enacted 15 Aug 2026","activity":"Check scope, reg\
+istration, sector reporting and the central MijnNCSC route."},"franceStatus":{"t\
+itle":"France: first-reading adoption, 17 Nov 2026","org":"Assemblée nationale ·\
+ official legislative update","url":"https://www.assemblee-nationale.fr/dyn/actu\
+alites-accueil-hub/adoption-du-projet-de-loi-relatif-a-la-resilience-des-infrast\
+ructures-critiques-et-au-renforcement-de-la-cybersecurite","kind":"Bill adopted \
+at first reading; not proof of commencement","activity":"Distinguish parliamenta\
+ry adoption from promulgation and commencement. Check the final law and implemen\
+ting texts before assigning deadlines."},"countryIe":{"title":"Ireland: official\
+ NIS2 implementation guidance","org":"NCSC Ireland · national implementation gui\
+dance","url":"https://ncsc.gov.ie/nis2/","kind":"Official implementation guidanc\
+e; confirm final national enactment","activity":"Check current transposition, sc\
+ope and reporting guidance; preparation guidance is not an enacted commencement \
+date."},"countryEs":{"title":"Spain: draft cybersecurity coordination law","org":"\
+Ministry of the Interior · 14 Jan 2025","url":"https://www.interior.gob.es/open\
+cms/es/detalle/articulo/El-Consejo-de-Ministros-aprueba-el-anteproyecto-de-Ley-d\
+e-Coordinacion-y-Gobernanza-de-la-Ciberseguridad/","kind":"Draft announcement; f\
+inal NIS2 enactment not verified in this review","activity":"Check BOE for the l\
+atest enacted position and retain applicable existing reporting duties."},"count\
+ryFi":{"title":"Finland: NIS2 and Cybersecurity Act","org":"Traficom / NCSC-FI ·\
+ national guidance","url":"https://www.kyberturvallisuuskeskus.fi/en/our-activit\
+ies/regulation-and-supervision/nis2-european-union-cybersecurity-directive","kin\
+d":"National authority guidance · effective 8 Apr 2025","activity":"Find the re\
+levant sector supervisor and significant-incident reporting service."},"snowflak\
+e":{"title":"UNC5537 customer-instance data theft","org":"Mandiant · 10 Jun 2024",
+"url":"https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflak\
+e-data-theft-extortion","kind":"Incident investigation","activity":"Separate the\
+ customer identity compromise from a breach of the provider’s enterprise environ\
+ment. Identify two controls at the customer boundary."},"enisa":{"title":"EU ref\
+rigeration incidents: joint statement","org":"ENISA · 4 Nov 2026","url":"https:\
+//www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-s\
+ystems-across-the-eu","kind":"Authority statement","activity":"Compare the dates\
+ of the first incidents and the renewed wave. Which assets in your organisation \
+need an owner today?"},"fridge":{"title":"Refrigeration controller incident aler\
+t","org":"CERT-FR · updated 16 Oct 2026","url":"https://cert.cyber.gouv.fr/aler\
+te/CERTFR-2026-ALE-012/","kind":"National CSIRT alert","activity":"Read the unco\
+mpromised and compromised equipment paths. Explain why a factory reset alone can\
+ leave the original exposure in place."},"cold":{"title":"Security incidents tar\
+geting remote refrigeration controllers","org":"NCSC Ireland · 3 Nov 2026","url":"\
+https://www.ncsc.gov.ie/pdfs/2611020249_Danfoss-Advisory.pdf","kind":"National a\
+dvisory","activity":"Check the four configuration groups on page 3 against a fic\
+tional cold-store inventory."},"fridgeAttribution":{"title":"French attribution \
+of refrigeration-controller attacks","org":"French interministerial C4 / CERT-FR\
+ · 9 Nov 2026","url":"https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/","kin\
+d":"National authority threat report and attribution","activity":"Distinguish th\
+e attribution of the French activity from evidence about the entry route at each\
+ affected EU installation."},"drift":{"title":"Data theft via Salesloft Drift","\
+org":"Google Threat Intelligence Group · 26–28 Aug 2025","url":"https://cloud\
+.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-\
+salesloft-drift","kind":"Incident investigation","activity":"Read the 28 August \
+update. Draw how one integration can reach more than one service."},"npm":{"titl\
+e":"A more secure npm supply chain","org":"GitHub · Sep 2025","url":"https://gi\
+thub.blog/security/supply-chain-security/our-plan-for-a-more-secure-npm-supply-c\
+hain/","kind":"Platform incident response","activity":"Find the post-install scr\
+ipt discussion. List which secrets an ordinary dependency installation can see."},
+"owaspAgency":{"title":"OWASP LLM06:2025 Excessive Agency","org":"OWASP GenAI Se\
+curity Project","url":"https://genai.owasp.org/llmrisk/llm062025-excessive-agenc\
+y/","kind":"Risk / mitigation reference · CC BY-SA 4.0","excerpt":"excessive pe\
+rmissions","activity":"Read the email-assistant example. Decide why reading a do\
+cument should not automatically grant sending or payment authority."},"shell":{"\
+title":"Active exploitation of on-premises SharePoint","org":"Microsoft Threat I\
+ntelligence · 22–23 Jul 2025","url":"https://www.microsoft.com/en-us/security\
+/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulner\
+abilities/","kind":"Vendor investigation and hunting guide","activity":"Read the\
+ mitigation sequence, especially machine keys and IIS restart. Why is patch stat\
+us only one recovery signal?"},"mde":{"title":"Defender XDR DeviceProcessEvents \
+schema","org":"Microsoft Learn · current schema reference","url":"https://learn\
+.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table","k\
+ind":"Official product documentation","activity":"Confirm host onboarding and th\
+e schema, run the read-only example, then scope and tune it before considering a\
+n alert."}};

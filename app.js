@@ -101,28 +101,30 @@ t data, security evidence, responsibilities, incident support and a usable exit.
 3:"Follow a stolen integration token across connected services. Decide what to r\
 evoke, what to investigate and what to ask a supplier.",4:"Discover how a depend\
 ency can expose build secrets. Practise reducing access, reconstructing the chai\
-n and responding to an affected release."};function Ea(e=new Date){const t=Ie(e),
-a=t.phase==="during"?k.find(n=>n.id===t.day):null;return{...t,lesson:a,host:a?Mt[(a.
-id-1)%Mt.length]:Da,brief:a?Ta[a.id]||a.takeaway:""}}function Sa(e=new Date){const t=Ea(
-e),a=t.lesson,n=(r,c)=>{const u=o(r);u&&u.textContent!==c&&(u.textContent=c)};n(
-"#adventReminderKicker",a?`DAY ${a.id} · LEARN WITH NESTOR`:t.phase==="after"?"\
-KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),n("#adventTitleMain",a?a.
-title:t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o(
-"#adventTitleAccent");s&&(s.hidden=!!a),n("#adventTitleAccent",t.phase==="after"?
-"A wiser year ahead.":"A wiser December."),n("#adventReminderBrief",a?t.brief:t.
-phase==="after"?"NESTOR is here for a refresher. Revisit any day or finish misse\
-d lessons at your own pace.":"Meet NESTOR in different forms. One guide, one use\
-ful habit and ten minutes of festive learning each day."),n("#nestorRibbonKicker",
-a?`DAY ${a.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),n("#nestorRibbonDate",a?`${a.
-id} December 2026`:"1–24 December 2026");const i=o("#adventHostImage");i&&i.getAttribute(
-"src")!==t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),i.setAttribute(
-"src",t.host.src),i.setAttribute("alt",t.host.alt))}function fe(e=new Date){Sa(e);
-const t=Nt(e),a=Math.max(0,24-d.completed.length),n=at(e),s=(u,p)=>{const h=o(u),
-f=String(p);h&&h.textContent!==f&&(h.textContent=f)},i=t.phase==="before"?"Start\
-s 1 December":t.phase==="after"?"Advent complete":`Day ${t.day} of 24`,r=t.phase===
-"before"?"Advent days ahead":t.phase==="during"?"Days remaining after today":"Ad\
-vent days remaining";s("#adventCurrentDay",i),s("#adventDaysRemaining",t.remaining),
-s("#adventRemainingLabel",r),s("#adventQuestsRemaining",a),s("#adventTiming",t.phase===
+n and responding to an affected release.",5:"Learn why a patch is only part of r\
+ecovery. Look for persistence and choose the steps needed before returning a ser\
+vice to use."};function Ea(e=new Date){const t=Ie(e),a=t.phase==="during"?k.find(
+n=>n.id===t.day):null;return{...t,lesson:a,host:a?Mt[(a.id-1)%Mt.length]:Da,brief:a?
+Ta[a.id]||a.takeaway:""}}function Sa(e=new Date){const t=Ea(e),a=t.lesson,n=(r,c)=>{
+const u=o(r);u&&u.textContent!==c&&(u.textContent=c)};n("#adventReminderKicker",
+a?`DAY ${a.id} · LEARN WITH NESTOR`:t.phase==="after"?"KEEP LEARNING WITH NESTO\
+R":"A DAILY HELLO FROM NESTOR"),n("#adventTitleMain",a?a.title:t.phase==="after"?
+"Keep your good habits.":"A little reminder.");const s=o("#adventTitleAccent");s&&
+(s.hidden=!!a),n("#adventTitleAccent",t.phase==="after"?"A wiser year ahead.":"A\
+ wiser December."),n("#adventReminderBrief",a?t.brief:t.phase==="after"?"NESTOR \
+is here for a refresher. Revisit any day or finish missed lessons at your own pa\
+ce.":"Meet NESTOR in different forms. One guide, one useful habit and ten minute\
+s of festive learning each day."),n("#nestorRibbonKicker",a?`DAY ${a.id} WITH NE\
+STOR`:"ONE NESTOR. MANY FORMS."),n("#nestorRibbonDate",a?`${a.id} December 2026`:
+"1–24 December 2026");const i=o("#adventHostImage");i&&i.getAttribute("src")!==
+t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),i.setAttribute("src",
+t.host.src),i.setAttribute("alt",t.host.alt))}function fe(e=new Date){Sa(e);const t=Nt(
+e),a=Math.max(0,24-d.completed.length),n=at(e),s=(u,p)=>{const h=o(u),f=String(p);
+h&&h.textContent!==f&&(h.textContent=f)},i=t.phase==="before"?"Starts 1 December":
+t.phase==="after"?"Advent complete":`Day ${t.day} of 24`,r=t.phase==="before"?"A\
+dvent days ahead":t.phase==="during"?"Days remaining after today":"Advent days r\
+emaining";s("#adventCurrentDay",i),s("#adventDaysRemaining",t.remaining),s("#adv\
+entRemainingLabel",r),s("#adventQuestsRemaining",a),s("#adventTiming",t.phase===
 "before"?`${t.untilStart} ${t.untilStart===1?"day":"days"} until Day 1 · 1–24 De\
 cember 2026 · CET.`:t.phase==="after"?Ie(e).phase==="during"?"The final Advent \
 door is released. All 24 lessons are available.":"All 24 lessons are available. \
