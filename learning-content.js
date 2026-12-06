@@ -277,4 +277,52 @@ uvEy0BMsE4Hy2DMF12GUcol5bcDa6M2rod902TeYVqysGjiLLCyQgDLov4lQl8LYNzo6tKXcrrUgy/+/
 teXeH7"]}},"frameworks":[{"code":"NIST · Detect / Respond / Recover","source":"\
 nistIR","why":"Use evidence to distinguish containment, eradication and recovery\
 ."}],"habit":["Do: validate recovery separately from patch coverage.","Do not: e\
-rase logs to make a rebuild look clean."]}};
+rase logs to make a rebuild look clean."]},"6":{"role":"Everyday customer · home\
+ and work","contexts":["home","customer","work"],"setup":"You receive a message \
+claiming that your bank or cloud account is locked. It asks for a one-time code \
+and links to a familiar-looking sign-in page.","steps":[{"kind":"habits","title":"\
+Do or do not?","body":"Classify the habits before following the message.","hint":"\
+A familiar logo is not independent proof.","cards":[{"text":"Open the known app \
+or type the established address yourself."},{"text":"Send a one-time sign-in cod\
+e to the caller."},{"text":"Use unique passwords and strong MFA / passkeys where\
+ supported."}],"sealed":{"salt":"fvy6kamTzsNljA7LQc2CIQ==","boxes":["NH1uI0nTNPB\
+eIrBBHwa3ijJJ9kU1Y5KCDPPjoNZmcIkmMcYjXBAU5Gf0ZxYBBEpNFQeaYRLb7X+F/K9naB4t4UXxKOO\
+7WvCjjoBb36fdpWgcQrnImlk7O+qwtnlcHrL2cYZ7Izd+sp7Ud0+J6tJQSUJ5dc7Z23kRgV2pHzV6K5z\
+DxD0W"]}},{"kind":"choice","title":"A successful login looks unusual","body":"Th\
+e data owner also sees an unexpected bulk export.","hint":"Follow the identity t\
+o what it did.","options":[{"text":"Assume the provider’s entire infrastructure \
+was breached."},{"text":"Connect identity and data-access evidence and restrict \
+the affected account."},{"text":"Ignore the event because sign-in succeeded."}],
+"sealed":{"salt":"7Iu2FjXA/nmQ9BPWs+tlww==","boxes":["nGFF0yGzwl4Mhjs3MJBXxbZKSw\
+d8CtWm/YU6agoNS6ks5DCkL5b/kStMm7mLgeJhHn5A0sqmKbkQbQJDlpxfNoAEkNHK8A25U6O0frf5LJ\
+/ToGT1T+ZTV6XWQu+w/Q5zoDat/Xp33dQjs2T1M2kZSTCn3fWy3bYrdDCr1g44dnq/Urvp8YHYFP89WZ\
+Zw0RIwzm/T","Lugc48oU+Wid3bxrsfxhjxXjQxaFzvbvb22id/XLW4qEOe1ZwWYOI8ZgssFofjq97eO\
+dmLUG0rWQ0SMO5K0+7NhTFJXP+c3krYs8bHDWbW7G5ETbtB9aCI2T2MtHI19QW2h/bcSbV+JD+i7SSQq\
+j1uqTmNl197CbMHq13NF1BUYyqCSeIcfvWzvwq6TS14fpJPUH","Kov/IYfLmO6RcfotokDvjvrgd8PU\
+EMh5pStAf/v71sppjJDU+pR4UHQ5I8EEdy6oA9QtxpBZ33LCCJ2P9c0Sel5ZGuqmGoQ71WcZkR+wIcty\
+1vITUHZlH4RM6pxzY7XhDG/nZjMp9kIcNkLKZHnsyKrtlIQ3JtRY4VNxnbEqciqsphveANXIGgjeAM3n\
+XwmRpLzD"]}},{"kind":"select","title":"Ask your service provider useful question\
+s","body":"Pick questions that help a customer judge the service.","hint":"Look \
+for usable controls and assistance.","options":[{"text":"Can you guarantee that \
+no incident will ever happen?"},{"text":"How do I secure and recover my account \
+safely?"},{"text":"How do you notify me of suspicious access and help contain it\
+?"}],"sealed":{"salt":"rUoa1tRJFpxBWe+m0DpGrQ==","boxes":["bbIHn9sBvW26+L9lORpN0\
+XBxXHpaBgKRdAK7QN8MhKryGTWo//+lQHD5sXBHE2jM/QynS6f/HQoiV7YPGPPDXmNN+RkZNrg+1m8jM\
+AgVwUA5nKXd3MPEfs+xIKudJxiTMmjJ1rLU2i+toLFH13gucVuk7nOfDDcCamJpowzByHNjQT9xlFQk/\
+4jSahAAJfMbzeI2HNd6BESW/6LobhIRvmiZ5lcGrC36fwzz0A=="]}}],"reading":{"question":"\
+What route did Mandiant identify in the investigated cases?","source":"snowflake",
+"locator":"Investigation introduction","options":[{"text":"A confirmed breach of\
+ every provider system."},{"text":"A phishing-resistant MFA bypass in every case\
+."},{"text":"Compromised customer credentials."}],"sealed":{"salt":"HsnADlSNfKzv\
+8BbHEqs8+w==","boxes":["E1u+WVs86SPPJRFgv29rTK1XpanoETfjg4MbeJ6pkFCygvtoRK4nLABR\
+CLCDU4vLwlnYLtYjpGrdOduQxFnO5G3ZXMzXhVgCa1WD7PVJ9IBmkWrSjtXnWO5Hu+5fQzhjOYz8CEak\
+5LPG7ECcRdFP6ZGIb2bRw1p1cAz0rI7lcOiZLlj0yNWCUJBrL/BUwx19rkJewQYapu7t","mlPAo8g4X\
+XRHvgDXJohabOXAIu7PlEG65k1k80nilxhh+kjoZwxauSJuOPhh7wLN2V3JpHoB+UcR0YKQ4ZrhAgvTH\
+ze37lxdx1lRhvdXc+LZvSpdm2XmWXe6xMxBzeU99VlvICOrZHpUs9JjezmjoBFiRMw84h70yYQk8y1l7\
+L5NMoqMDVH4B7JHYgybgcWGdXH1hI94ieZW","PTOxz+mf2x75HIJagXv3BcG2FkKP6WrXTKWZjes/ND\
+PY0reyOzjii0b7ZjocOWmsgOoX3d5HNl4nSyPzyJIoHqinG2TqCdSmQqgB7BNZkSdBjrgvAl9bJehZXk\
+L7XdJXTRHluSiX+lff8WPsYh5gJL0GHVnUsgxqCFKGIO/CEX5Aj2Lg/MAQNajaLJJbzw3v7zZIb97xKo\
+N2"]}},"frameworks":[{"code":"NIST · Protect / Detect","source":"csf","why":"St\
+rong identity and access monitoring protect everyday customers."}],"habit":["Do:\
+ use an independent route to your provider.","Do not: share sign-in codes, recov\
+ery codes or keys."]}};
