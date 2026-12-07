@@ -1,4 +1,4 @@
-window.WINTERWATCH_PUBLISHED_THROUGH=6;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
+window.WINTERWATCH_PUBLISHED_THROUGH=7;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
 e":"Even the fridge needs a firewall","short":"The fridge attack","category":"ot",
 "icon":"snowflake","kind":"Observed incidents","minutes":6,"summary":"ENISA repo\
 rts refrigeration incidents in EU countries from 11 October 2026, with a renewed\
@@ -208,20 +208,69 @@ ssed datasets and recipients.","Privacy lead · Assess people’s risk and recor
 he notification decision."],"sources":["snowflake","hygiene"],"frameworks":[{"co\
 de":"NIST · Protect / Detect","source":"csf","why":"Strong identity and access \
 monitoring protect everyday customers."}],"contexts":["home","customer","work"]},
-{"id":7,"short":"Break the heist chain","category":"ai","contexts":["finance","w\
-ork","supplier","customer"],"title":"Open Winterwatch door 7","takeaway":"Join N\
-ESTOR for the daily learning activity."},{"id":8,"short":"Was that really the bo\
-ss?","category":"ai","contexts":["finance","work","customer","home"],"title":"Op\
-en Winterwatch door 8","takeaway":"Join NESTOR for the daily learning activity."},
-{"id":9,"short":"An unusually fast intruder","category":"ai","contexts":["financ\
-e","work"],"title":"Open Winterwatch door 9","takeaway":"Join NESTOR for the dai\
-ly learning activity."},{"id":10,"short":"The assistant with a key","category":"\
-ai","contexts":["work","supplier","customer"],"title":"Open Winterwatch door 10",
-"takeaway":"Join NESTOR for the daily learning activity."},{"id":11,"short":"The\
- stranger in the photo","category":"ai","contexts":["finance","customer","work"],
-"title":"Open Winterwatch door 11","takeaway":"Join NESTOR for the daily learnin\
-g activity."},{"id":12,"short":"Before you press paste","category":"privacy","co\
-ntexts":["home","work","customer"],"title":"Open Winterwatch door 12","takeaway":"\
+{"id":7,"title":"The Binance heist: break the chain","short":"Break the heist ch\
+ain","category":"ai","icon":"star","kind":"Preliminary incident report","minutes":8,
+"summary":"Binance’s 3 November 2026 initial report links tampered tooling, a fa\
+ke recruitment assignment, an internal AI tool used as a springboard, deployment\
+ credentials and wallet-signing abuse. The investigation is ongoing. The choices\
+ here are proposed defensive interruption points, not claims that one specific c\
+ontrol would have prevented the incident.","failure":"Trust and authority crosse\
+d developer devices, internal AI tooling, deployment and signing boundaries. Exi\
+sting on-chain authorisations complicated containment.","takeaway":"Follow the a\
+uthority across every handoff.","timeline":[["June 2026","Tampered developer too\
+ling reaches a wallet engineer; the detected incident also exposes team context."],
+["September 2026","A fake recruitment assignment compromises another work device\
+."],["20 Oct 2026","An internal AI tool becomes a springboard; a deployment toke\
+n is found."],["29 Oct · before transfers","Stolen authority reaches deployment\
+ and wallet-signing operations."],["29 Oct · 21:05–21:09 CET","First reported\
+ XRP outflows; source times are 20:05–20:09 UTC."],["29–30 Oct","Multiple as\
+sets and on-chain delegations extend the incident; withdrawal suspension alone i\
+s insufficient."],["30 Oct · 00:56 CET","The last unauthorised transfer finalis\
+es, according to the report."],["30 Oct · 01:10 CET","A new authorisation clear\
+s the cited wallet delegation."],["3 Nov 2026","Binance publishes preliminary fi\
+ndings. Times above are CET; UTC is retained where shown."]],"lenses":{"technica\
+l":"Correlate endpoint integrity, AI-tool identity, deployment grants, signing r\
+equests and delegated permissions. Use scoped, short-lived authority.","business":"\
+Treat developer tooling, AI services and custody suppliers as connected dependen\
+cies. Agree who can contain each authority.","operations":"Verify interview task\
+s, tool distribution and escalation routes. Rehearse how containment works when \
+a service pause does not revoke delegated rights."},"steps":["Collect endpoint, \
+developer-tool integrity, internal AI access, deployment and signing events with\
+ common identity and time context.","Constrain developer evaluation, internal AI\
+ grants and deployment credentials; keep high-impact signing policy independentl\
+y enforced.","Alert on unusual cross-boundary sequences and prepare approved cus\
+tody / delegated-authorisation containment procedures."],"logic":"WHEN unusual_e\
+ndpoint_or_tool_change\nFOLLOWED BY unexpected_AI_identity_use\nAND privileged_dep\
+loyment_or_signing\nTHEN correlate incident + validate authority + escalate","te\
+st":"Replay synthetic endpoint, AI-access, deployment and signing events. Use an\
+ authorised isolated environment; never test on real custody assets.","noise":"L\
+egitimate releases and engineering work need context. The report does not establ\
+ish a particular prompt-injection payload or prove every proposed control was ab\
+sent.","response":["SOC · Preserve and correlate endpoint, AI, deployment and si\
+gning evidence.","Identity / platform owners · Restrict affected credentials and\
+ deployment authority.","Custody / operations · Follow approved containment for \
+signing and delegated permissions; coordinate asset-freezing partners.","Inciden\
+t lead · Assess customer, supplier, legal, regulatory and law-enforcement handof\
+fs; validate monitored recovery."],"sources":["binance","binanceFbi","nistIR","o\
+waspAgency"],"frameworks":[{"code":"NIST · preparation through recovery","sourc\
+e":"nistIR","why":"Link developer, AI, deployment and custody boundaries; improv\
+e after the incident."},{"code":"OWASP LLM06 · excessive agency","source":"owas\
+pAgency","why":"Review the authority of internal AI tooling without claiming a p\
+articular unreported prompt-injection mechanism."},{"code":"Law enforcement and \
+tracing","source":"binanceFbi","why":"Use appropriate criminal-reporting and ass\
+et-tracing partners alongside applicable regulatory duties."}],"contexts":["fina\
+nce","work","supplier","customer"]},{"id":8,"short":"Was that really the boss?",
+"category":"ai","contexts":["finance","work","customer","home"],"title":"Open Wi\
+nterwatch door 8","takeaway":"Join NESTOR for the daily learning activity."},{"i\
+d":9,"short":"An unusually fast intruder","category":"ai","contexts":["finance",
+"work"],"title":"Open Winterwatch door 9","takeaway":"Join NESTOR for the daily \
+learning activity."},{"id":10,"short":"The assistant with a key","category":"ai",
+"contexts":["work","supplier","customer"],"title":"Open Winterwatch door 10","ta\
+keaway":"Join NESTOR for the daily learning activity."},{"id":11,"short":"The st\
+ranger in the photo","category":"ai","contexts":["finance","customer","work"],"t\
+itle":"Open Winterwatch door 11","takeaway":"Join NESTOR for the daily learning \
+activity."},{"id":12,"short":"Before you press paste","category":"privacy","cont\
+exts":["home","work","customer"],"title":"Open Winterwatch door 12","takeaway":"\
 Join NESTOR for the daily learning activity."},{"id":13,"short":"When does the c\
 lock start?","category":"privacy","contexts":["customer","supplier","work"],"tit\
 le":"Open Winterwatch door 13","takeaway":"Join NESTOR for the daily learning ac\
@@ -457,4 +506,13 @@ fore considering an alert."},"hygiene":{"title":"Cybersecurity basics for small 
 businesses","org":"NIST · current guidance","url":"https://www.nist.gov/itl/sma\
 llbusinesscyber/cybersecurity-basics","kind":"Everyday security guidance","activ\
 ity":"Choose one account, one device, and one recovery method. Check MFA, patchi\
-ng, and a usable recovery path."}};
+ng, and a usable recovery path."},"binance":{"title":"Binance: 29 October 2026 i\
+ncident, initial findings","org":"Binance · 3 Nov 2026 · preliminary affected-pa\
+rty report","url":"https://www.binance.com/en/blog/community/3229153443759566763",
+"kind":"Ongoing investigation; findings may change","activity":"Follow the prepa\
+ration and containment sections. Identify which permissions remained effective a\
+fter withdrawals stopped."},"binanceFbi":{"title":"FBI: Binance theft attributio\
+n and reporting","org":"FBI · Oct 2026","url":"https://www.fbi.gov/investigate/\
+cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack","kind":"\
+Law-enforcement attribution / assistance","activity":"Read the reporting section\
+. Distinguish tracing and freezing stolen assets from legal notification duties."}};

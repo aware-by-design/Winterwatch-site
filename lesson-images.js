@@ -32,4 +32,9 @@ ker-process children.","action":"Investigate, eradicate and validate recovery."}
 "6":{"artwork":"identity","caption":"A valid password can be stolen. Protect the\
  identity and watch how it accesses data.","risk":"Compromised credentials reach\
  sensitive datasets.","signal":"A new-source login followed by unusual export.",
-"action":"Enforce strong authentication and scoped access."}};
+"action":"Enforce strong authentication and scoped access."},"7":{"artwork":"sup\
+ply-chain","caption":"The Binance case connects tooling, recruitment, internal A\
+I, deployment and signing. Each handoff is a learning decision.","risk":"Authori\
+ty crosses several trusted systems.","signal":"Linked endpoint, AI, deployment a\
+nd signing events.","action":"Constrain and monitor each consequential authority\
+."}};

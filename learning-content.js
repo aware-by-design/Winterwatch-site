@@ -325,4 +325,68 @@ L7XdJXTRHluSiX+lff8WPsYh5gJL0GHVnUsgxqCFKGIO/CEX5Aj2Lg/MAQNajaLJJbzw3v7zZIb97xKo
 N2"]}},"frameworks":[{"code":"NIST · Protect / Detect","source":"csf","why":"St\
 rong identity and access monitoring protect everyday customers."}],"habit":["Do:\
  use an independent route to your provider.","Do not: share sign-in codes, recov\
-ery codes or keys."]}};
+ery codes or keys."]},"7":{"role":"Financial-services team · customer and suppli\
+er boundaries","contexts":["finance","work","supplier","customer"],"setup":"Foll\
+ow Binance’s preliminary account of the October 2026 heist. Your decisions are l\
+earning counterfactuals: choose where to interrupt the reported chain without as\
+suming one control guarantees prevention.","steps":[{"kind":"order","title":"Rec\
+onstruct the multi-month attack","body":"Put the reported handoffs in order.","h\
+int":"Follow tooling → recruitment → internal trust → deployment → signing.",
+"items":[{"text":"A fake recruitment assignment compromises another work device."},
+{"text":"A wallet engineer downloads tampered developer tooling."},{"text":"An i\
+nternal AI tool is used as a springboard to other engineers."},{"text":"Stolen d\
+eployment authority reaches signing operations."},{"text":"Transfers and malicio\
+us on-chain authorisations extend the outflow."}],"sealed":{"salt":"3R6ZShn5rKIi\
+ZJUHFX3b/w==","boxes":["eqDhy8RpGkU7D2XrhXkapON5WXxdiR0Hc1WqBC4goL2yubtGr8FcStNZ\
+wq+c/L4aSm0ojnfte7L7U/+JANIAQn2IpK94U6mk5S+Oml3CT17sVNa07B8RgTHrZ+4M/7zrHpBKspMZ\
+LcczpjpF9hXtJW0ZDAIp/hhblLxuGy7tFWj9ZecGgoJF2nAe8clpKZFPsl9sAnKRO/GSPKo="]}},{"k\
+ind":"select","title":"Choose the interruption points","body":"Which controls co\
+uld reduce risk in a similar chain? These are proposed defences, not claims that\
+ Binance lacked each one.","hint":"Look for several boundaries, not one magic de\
+tector.","options":[{"text":"Approved tool distribution, isolated evaluation and\
+ developer-tool integrity monitoring."},{"text":"Correlate endpoint, AI-tool, de\
+ployment and signing activity."},{"text":"Keep a developer workstation permanent\
+ly trusted after its original onboarding check."},{"text":"Rely only on a malwar\
+e signature matching the interview task."},{"text":"Scoped AI identities, short-\
+lived deployment authority and independent signing policy."}],"sealed":{"salt":"\
+kqaN0kvpm+I4AvuNxqv3/Q==","boxes":["54YdapsFICqtv5cbpi5bRIe6jZFjetHTh0Mlyj2iYLNG\
+xiwYPqsiqEerIS8y2KBJszc8aayuiZXWxb7z6eoeMfBAWcRLa0I6j0QyNdjbgtaJE35/1c3nychAy6g9\
+RDzwGLXmW6ObBoQC6EhrT/JRkPt0k7EsZpUu0vWqKWSy+XSVbJXcjJRjIvn2J8YnWWOcr/YsMzj+/lhU\
+OiQE+2vrbxkB+8S2LPpKuaDohw=="]}},{"kind":"choice","title":"Withdrawals stop. Is \
+containment complete?","body":"The case involved permissions that could continue\
+ outside the normal withdrawal path.","hint":"A service switch is not the same a\
+s revoking every delegated permission.","options":[{"text":"Investigate and revo\
+ke affected authorisations through the approved custody process."},{"text":"Resu\
+me the signing service when the customer withdrawal page is disabled, without ch\
+ecking delegated authority."},{"text":"Yes. A paused customer withdrawal screen \
+stops every asset movement."}],"sealed":{"salt":"kyhmtG/UJTsCqBBu66OLAA==","boxe\
+s":["N26zT+GLXRerJlW/Uq1qadiWT870Vxrl6qajIaqR3aUElhdpoKu2U1/5GF+v4TwaI8j+EPE3Qm0\
+d1g4Fs7EG7GZTkReZmwsJJ1iX5IpIdZ4a2Ad1GMbv0t4dHK6frHkCA7QzmbMdeJqg7U8gyoXgc9lhhd6\
+7atmH39PA8syP3tqEg5iSjYTweprAdG4DqdeBIvEofxIxBNadzSoG/X2HErbHJ7cfLAiaVUo=","SgDn\
+uE6oC1gAU6s78tNOpuFX+2FUoIPUwdnlGrj4s6uktiXxW+3TIrc8UUFQlmGdkdD86qmirT9Rpap2BMjl\
+FYcSXrjNJBzP1DWx6/fJgbUyYyzZvobLxWYc5e0cQE/gHWMXFYrjprXBdEr5Myww6iVPu3pu2iZVrrgL\
+9lCGWTZjUD0fAXaELako0x0R84761a+rI66nvaN/v6jwbEwgO7nLqN9dpq8GQtE=","YSCWFi2d4AV5c\
+yz4tPPETLtE42r50UERD7HMXFe4/hCKZU2y/BASn6OhEtTpCvzU6J2ZE+vWDNvoOuuboZn9DBBktlfqG\
+5stbo9WnyMEZbI5ScVgPjc9Q0n0krw6QvPgICzNqXmDyltcHWK3zo5M7DMwZCIjaHy7EyAPxih4PJ18i\
+Orf6Mq8TREmfrBSghXpoQPFTL0VGvQHeCsJMla7l04G5g8jssSoS6k="]}}],"reading":{"questio\
+n":"Why did withdrawal suspension not end every unauthorised movement?","source":"\
+binance","locator":"Attack Preparation and containment sections","options":[{"te\
+xt":"All activity came from the public withdrawal UI."},{"text":"Customers had t\
+o reset passwords before chain transactions could stop."},{"text":"Existing on-c\
+hain authorisations operated beyond the normal withdrawal infrastructure."}],"se\
+aled":{"salt":"xRdrPsXYgrfdpR0gjXeDMg==","boxes":["iE6MnA4VNXnVxtyooR3DkOxw9t/S/\
+Hac4vKvHaldK0fIFe+GEU3FtFxFldbhYeiefmm/+OH1yn7/v2hOPfDAgXSgEi8EZ9JgBGPQMmxSRQfY0\
+YcdhPwLk/6m2MVgqL7Gs7gfC2IG7IofiHY7gLHiHhTke+ei9Lap","81LNyYLjArAiRLoqKmml6YkoHz\
+6HCnn3H5VV4pAquxA2opU/smwOLtaR8QNLcCzyj65a7AbNsW86XzqKjHwRcVL1RFlqeUwy0gZ67KAN/N\
+147VO5F+5HnA3u63x9FmB9vFENRE/GDfAm97WweWlAPbPB3vAjWVBb","4pTww5/sB0ZqGuxo/MAJQfN\
+5Hj2vIUqNQLUWYCexZv2v9MKyoIPjensQPe6eX/CcKP8xEkobbZM44d+PqFbI99H5AH1JGqbMCHQEkds\
+b1GsuygPdD53fxQiWLg5AtEcg90VlmBvBSLvOtCRgel5+o4Tjl9q3WWhM"]}},"frameworks":[{"co\
+de":"NIST · preparation through recovery","source":"nistIR","why":"Link develop\
+er, AI, deployment and custody boundaries; improve after the incident."},{"code":"\
+OWASP LLM06 · excessive agency","source":"owaspAgency","why":"Review the author\
+ity of internal AI tooling without claiming a particular unreported prompt-injec\
+tion mechanism."},{"code":"Law enforcement and tracing","source":"binanceFbi","w\
+hy":"Use appropriate criminal-reporting and asset-tracing partners alongside app\
+licable regulatory duties."}],"habit":["Do: verify recruitment tasks and evaluat\
+e tools in approved environments.","Do not: run unknown interview code on a priv\
+ileged work device."]}};

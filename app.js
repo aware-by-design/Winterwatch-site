@@ -105,40 +105,41 @@ n and responding to an affected release.",5:"Learn why a patch is only part of r
 ecovery. Look for persistence and choose the steps needed before returning a ser\
 vice to use.",6:"Investigate an unusual successful login. Practise protecting id\
 entities, spotting suspicious data access and asking your provider useful questi\
-ons."};function Sn(e=new Date){const t=Ie(e),n=t.phase==="during"?k.find(a=>a.id===
-t.day):null;return{...t,lesson:n,host:n?Mt[(n.id-1)%Mt.length]:Tn,brief:n?En[n.id]||
-n.takeaway:""}}function Cn(e=new Date){const t=Sn(e),n=t.lesson,a=(r,c)=>{const u=o(
-r);u&&u.textContent!==c&&(u.textContent=c)};a("#adventReminderKicker",n?`DAY ${n.
-id} · LEARN WITH NESTOR`:t.phase==="after"?"KEEP LEARNING WITH NESTOR":"A DAILY\
- HELLO FROM NESTOR"),a("#adventTitleMain",n?n.title:t.phase==="after"?"Keep your\
- good habits.":"A little reminder.");const s=o("#adventTitleAccent");s&&(s.hidden=
-!!n),a("#adventTitleAccent",t.phase==="after"?"A wiser year ahead.":"A wiser Dec\
-ember."),a("#adventReminderBrief",n?t.brief:t.phase==="after"?"NESTOR is here fo\
-r a refresher. Revisit any day or finish missed lessons at your own pace.":"Meet\
- NESTOR in different forms. One guide, one useful habit and ten minutes of festi\
-ve learning each day."),a("#nestorRibbonKicker",n?`DAY ${n.id} WITH NESTOR`:"ONE\
- NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.id} December 2026`:"1–24 Dec\
-ember 2026");const i=o("#adventHostImage");i&&i.getAttribute("src")!==t.host.src&&
-(window.WINTERWATCH_PORTRAIT?.select(t.host.src),i.setAttribute("src",t.host.src),
-i.setAttribute("alt",t.host.alt))}function fe(e=new Date){Cn(e);const t=Nt(e),n=Math.
-max(0,24-d.completed.length),a=nt(e),s=(u,p)=>{const h=o(u),f=String(p);h&&h.textContent!==
-f&&(h.textContent=f)},i=t.phase==="before"?"Starts 1 December":t.phase==="after"?
-"Advent complete":`Day ${t.day} of 24`,r=t.phase==="before"?"Advent days ahead":
-t.phase==="during"?"Days remaining after today":"Advent days remaining";s("#adve\
-ntCurrentDay",i),s("#adventDaysRemaining",t.remaining),s("#adventRemainingLabel",
-r),s("#adventQuestsRemaining",n),s("#adventTiming",t.phase==="before"?`${t.untilStart}\
- ${t.untilStart===1?"day":"days"} until Day 1 · 1–24 December 2026 · CET.`:t.
-phase==="after"?Ie(e).phase==="during"?"The final Advent door is released. All 2\
-4 lessons are available.":"All 24 lessons are available. Revisit any day or fini\
-sh missed lessons at your own pace.":`${t.day===24?"The final Advent day is here\
-.":`Today is Day ${t.day}.`} Doors unlock at 09:00 CET; quest progress is separa\
-te.`);const c=o("[data-download-advent-reminders]");c&&(c.disabled=ne||a.length===
-0,c.setAttribute("aria-disabled",String(c.disabled)),c.setAttribute("aria-busy",
-String(ne)),c.textContent=ne?"Preparing reminders…":a.length?`Add ${a.length} \
-daily ${a.length===1?"reminder":"reminders"}`:"2026 reminders have ended"),s("#a\
-dventStatusAnnouncement",`${i}. ${t.remaining} Advent ${t.remaining===1?"day":"d\
-ays"} remaining${t.phase==="during"?" after today":""}. ${n} ${n===1?"quest":"qu\
-ests"} left to complete.`)}function Ot(){const e=new Date;fe(e),lt(),clearTimeout(
+ons.",7:"Trace the reported Binance attack across several handoffs. Find opportu\
+nities to interrupt the chain and check whether containment is complete."};function Sn(e=new Date){
+const t=Ie(e),n=t.phase==="during"?k.find(a=>a.id===t.day):null;return{...t,lesson:n,
+host:n?Mt[(n.id-1)%Mt.length]:Tn,brief:n?En[n.id]||n.takeaway:""}}function Cn(e=new Date){
+const t=Sn(e),n=t.lesson,a=(r,c)=>{const u=o(r);u&&u.textContent!==c&&(u.textContent=
+c)};a("#adventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="af\
+ter"?"KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMai\
+n",n?n.title:t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o(
+"#adventTitleAccent");s&&(s.hidden=!!n),a("#adventTitleAccent",t.phase==="after"?
+"A wiser year ahead.":"A wiser December."),a("#adventReminderBrief",n?t.brief:t.
+phase==="after"?"NESTOR is here for a refresher. Revisit any day or finish misse\
+d lessons at your own pace.":"Meet NESTOR in different forms. One guide, one use\
+ful habit and ten minutes of festive learning each day."),a("#nestorRibbonKicker",
+n?`DAY ${n.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.
+id} December 2026`:"1–24 December 2026");const i=o("#adventHostImage");i&&i.getAttribute(
+"src")!==t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),i.setAttribute(
+"src",t.host.src),i.setAttribute("alt",t.host.alt))}function fe(e=new Date){Cn(e);
+const t=Nt(e),n=Math.max(0,24-d.completed.length),a=nt(e),s=(u,p)=>{const h=o(u),
+f=String(p);h&&h.textContent!==f&&(h.textContent=f)},i=t.phase==="before"?"Start\
+s 1 December":t.phase==="after"?"Advent complete":`Day ${t.day} of 24`,r=t.phase===
+"before"?"Advent days ahead":t.phase==="during"?"Days remaining after today":"Ad\
+vent days remaining";s("#adventCurrentDay",i),s("#adventDaysRemaining",t.remaining),
+s("#adventRemainingLabel",r),s("#adventQuestsRemaining",n),s("#adventTiming",t.phase===
+"before"?`${t.untilStart} ${t.untilStart===1?"day":"days"} until Day 1 · 1–24 De\
+cember 2026 · CET.`:t.phase==="after"?Ie(e).phase==="during"?"The final Advent \
+door is released. All 24 lessons are available.":"All 24 lessons are available. \
+Revisit any day or finish missed lessons at your own pace.":`${t.day===24?"The f\
+inal Advent day is here.":`Today is Day ${t.day}.`} Doors unlock at 09:00 CET; q\
+uest progress is separate.`);const c=o("[data-download-advent-reminders]");c&&(c.
+disabled=ne||a.length===0,c.setAttribute("aria-disabled",String(c.disabled)),c.setAttribute(
+"aria-busy",String(ne)),c.textContent=ne?"Preparing reminders…":a.length?`Add ${a.
+length} daily ${a.length===1?"reminder":"reminders"}`:"2026 reminders have ended"),
+s("#adventStatusAnnouncement",`${i}. ${t.remaining} Advent ${t.remaining===1?"da\
+y":"days"} remaining${t.phase==="during"?" after today":""}. ${n} ${n===1?"quest":
+"quests"} left to complete.`)}function Ot(){const e=new Date;fe(e),lt(),clearTimeout(
 It),It=setTimeout(Ot,6e4-e.getTime()%6e4)}function _(){yn(),oe();const e=G().filter(
 t=>t.earned&&!Se.has(t.id));for(const t of e)Se.add(t.id);e.length&&(W.push(...e),
 Ht())}function Ht(){clearTimeout(de),de=setTimeout(()=>{const e=W;W=[],an(e)},3200)}
