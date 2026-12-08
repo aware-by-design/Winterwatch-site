@@ -8,14 +8,14 @@ ring"||/[\u0000-\u0020\u007f]/.test(e))return"#";const t=new URL(e);return t.pro
 "https:"&&!t.username&&!t.password?t.href:"#"}catch{return"#"}},m=(e,t)=>{const n=I[e];
 return`<a href="${l(De(n.url))}" target="_blank" rel="noopener noreferrer">${l(t||
 n.title)} ↗</a>`},Te=D.empty,J="winterwatch-2026-progress-v3";let E="ready",Q=null,
-Xe=!1,M=0,ce=!1;function bn(e){if(typeof e!="string"||e.length>12e3)throw Error(
+Xe=!1,O=0,ce=!1;function bn(e){if(typeof e!="string"||e.length>12e3)throw Error(
 "Invalid progress record");const t=JSON.parse(e);if(!t||t.version!==3)throw Error(
 "Unsupported progress record");const n=D.restore(t);return n.generation=Number.isSafeInteger(
 t.generation)&&t.generation>0?t.generation:0,n}function Ee(){const e=localStorage.
 getItem(J);if(e===null)return{raw:e,progress:Te(),generation:0,status:"ready"};try{
 const t=bn(e);return{raw:e,progress:t,generation:t.generation,status:t.opened.length?
 "saved":"ready"}}catch{return{raw:e,progress:Te(),generation:0,status:"corrupt"}}}
-function mn(){try{const e=Ee();return M=e.generation,Q=e.raw,E=e.status,e.progress}catch{
+function mn(){try{const e=Ee();return O=e.generation,Q=e.raw,E=e.status,e.progress}catch{
 return E="unavailable",Te()}}function At(e){const t=globalThis.navigator?.locks;
 return t?t.request(J,e):new Promise((n,a)=>{const s=indexedDB.open(J+"-lock",1);
 s.onupgradeneeded=()=>s.result.createObjectStore("writers"),s.onerror=()=>a(s.error),
@@ -24,21 +24,21 @@ s.onsuccess=()=>{const i=s.result,r=i.transaction("writers","readwrite");r.oncom
 r.objectStore("writers").count().onsuccess=()=>{try{e()}catch(c){r.abort(),a(c)}}}})}
 function Ze(e,t){const n=t?e.progress:D.mergeProgress(e.progress,D.snapshot(d)),
 a=JSON.stringify(D.snapshot(d))!==JSON.stringify(D.snapshot(n)),{audience:s,country:i,
-context:r,ambience:c}=d;M=e.generation,Q=e.raw,E=e.status,Object.assign(d,n,{audience:s,
+context:r,ambience:c}=d;O=e.generation,Q=e.raw,E=e.status,Object.assign(d,n,{audience:s,
 country:i,context:r,ambience:c}),(a||t)&&(t&&(V={},z=null),clearTimeout(de),W=[],
 Se=new Set(G().filter(u=>u.earned).map(u=>u.id)),N(),o("#lessonDialog").open?(v=
-D.firstUnsolved(d,g),R()):o("#infoDialog").open&&O==="progress"&&sn()),oe()}function Dt(){
-try{const e=Ee();if(e.raw===Q)return;Ze(e,e.generation!==M||e.raw===null||e.status===
-"corrupt")}catch{E="unavailable",oe()}}function yn(){const e=D.snapshot(d),t=M;if(ce||
+D.firstUnsolved(d,g),R()):o("#infoDialog").open&&M==="progress"&&sn()),oe()}function Dt(){
+try{const e=Ee();if(e.raw===Q)return;Ze(e,e.generation!==O||e.raw===null||e.status===
+"corrupt")}catch{E="unavailable",oe()}}function yn(){const e=D.snapshot(d),t=O;if(ce||
 !e.opened.length)return;const n=a=>JSON.stringify(t?{...a,generation:t}:a);n(e)!==
-Q&&At(()=>{const a=Ee();if(ce||t!==M)return;if(a.generation!==t||a.raw===null&&Q!==
+Q&&At(()=>{const a=Ee();if(ce||t!==O)return;if(a.generation!==t||a.raw===null&&Q!==
 null){Ze(a,!0);return}const s=D.mergeProgress(a.progress,e),i=n(D.snapshot(s));i!==
 a.raw&&localStorage.setItem(J,i),Xe=!1,Ze({raw:i,progress:s,generation:t,status:"\
 saved"},!1)}).catch(()=>{E="unavailable",oe(),Xe||(Xe=!0,A("Progress could not b\
 e saved. Check whether this browser allows site storage."))})}async function vn(){
 ce=!0;try{await At(()=>{const e=Ee(),t=e.generation===Number.MAX_SAFE_INTEGER?1:
 e.generation+1,n=JSON.stringify({version:3,generation:t});localStorage.setItem(J,
-n),Q=n,M=t,E="ready"})}catch{E="unavailable"}finally{ce=!1}}function Tt(){return E===
+n),Q=n,O=t,E="ready"})}catch{E="unavailable"}finally{ce=!1}}function Tt(){return E===
 "saved"?"Saved in this browser":E==="ready"?"Progress saves in this browser":E===
 "corrupt"?"Saved progress could not be read":"Not saved · browser storage unavai\
 lable"}function Et(){return E==="unavailable"?"This browser is not saving progre\
@@ -65,7 +65,7 @@ k]",T).disabled=e===0,o("[data-tour-next]",T).textContent=e===t.length-1?"Finish
 "Next",T.scrollTop=0,T.open&&o("h3",n).focus({preventScroll:!0})}function wn(e){
 !T||T.open||(w(),xt={element:e},T.returnValue="",T.showModal(),Qe(0))}let et="al\
 l",g=null,C="play",q=d.audience==="everyone"?"technical":d.audience,v=0,V={},z=null,
-O="",Rt=null,$n=null,y=null,xe="",Re=null;const tt={cyber:"Cybersecurity",ai:"AI\
+M="",Rt=null,$n=null,y=null,xe="",Re=null;const tt={cyber:"Cybersecurity",ai:"AI\
  & agents",privacy:"Privacy",governance:"Rules & standards",ot:"Connected world"},
 ee="This content has been developed using AI tools by members of the ENISA Ad Ho\
 c Working Group (ARCH AHWG) to support awareness-raising and cyber hygiene initi\
@@ -90,7 +90,7 @@ return te(e)===te(t)?"Come back at 09:00 CET.":"Come back tomorrow at 09:00 CET.
 function nt(e=new Date){const t=e.getTime();return k.filter(n=>Date.UTC(2026,11,
 n.id,8)>=t)}function he(e,t){return Object.freeze({src:"assets/ambassador-"+e+".\
 webp",alt:"NESTOR "+t+" on the Awareness Raising Ambassador badge. Cybersecurity\
-. Powered by ENISA."})}const Tn=he("family","in adult and child forms"),Mt=Object.
+. Powered by ENISA."})}const Tn=he("family","in adult and child forms"),Ot=Object.
 freeze([he("adult-female","in adult female form wearing a burgundy sweater"),he(
 "adult-male","in adult male form wearing a green sweater"),he("child-female","in\
  child female form with a red sweater and pink flower"),he("child-male","in chil\
@@ -106,9 +106,11 @@ ecovery. Look for persistence and choose the steps needed before returning a ser
 vice to use.",6:"Investigate an unusual successful login. Practise protecting id\
 entities, spotting suspicious data access and asking your provider useful questi\
 ons.",7:"Trace the reported Binance attack across several handoffs. Find opportu\
-nities to interrupt the chain and check whether containment is complete."};function Sn(e=new Date){
-const t=Ie(e),n=t.phase==="during"?k.find(a=>a.id===t.day):null;return{...t,lesson:n,
-host:n?Mt[(n.id-1)%Mt.length]:Tn,brief:n?En[n.id]||n.takeaway:""}}function Cn(e=new Date){
+nities to interrupt the chain and check whether containment is complete.",8:"Exa\
+mine an impersonation attempt involving a CFO on screen. Choose an independent w\
+ay to verify the action and apply the habit at home."};function Sn(e=new Date){const t=Ie(
+e),n=t.phase==="during"?k.find(a=>a.id===t.day):null;return{...t,lesson:n,host:n?
+Ot[(n.id-1)%Ot.length]:Tn,brief:n?En[n.id]||n.takeaway:""}}function Cn(e=new Date){
 const t=Sn(e),n=t.lesson,a=(r,c)=>{const u=o(r);u&&u.textContent!==c&&(u.textContent=
 c)};a("#adventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="af\
 ter"?"KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMai\
@@ -139,8 +141,8 @@ disabled=ne||a.length===0,c.setAttribute("aria-disabled",String(c.disabled)),c.s
 length} daily ${a.length===1?"reminder":"reminders"}`:"2026 reminders have ended"),
 s("#adventStatusAnnouncement",`${i}. ${t.remaining} Advent ${t.remaining===1?"da\
 y":"days"} remaining${t.phase==="during"?" after today":""}. ${n} ${n===1?"quest":
-"quests"} left to complete.`)}function Ot(){const e=new Date;fe(e),lt(),clearTimeout(
-It),It=setTimeout(Ot,6e4-e.getTime()%6e4)}function _(){yn(),oe();const e=G().filter(
+"quests"} left to complete.`)}function Mt(){const e=new Date;fe(e),lt(),clearTimeout(
+It),It=setTimeout(Mt,6e4-e.getTime()%6e4)}function _(){yn(),oe();const e=G().filter(
 t=>t.earned&&!Se.has(t.id));for(const t of e)Se.add(t.id);e.length&&(W.push(...e),
 Ht())}function Ht(){clearTimeout(de),de=setTimeout(()=>{const e=W;W=[],an(e)},3200)}
 function at(){return D.xp(d)}function A(e){o("#toast").textContent=e;const t=o("\
@@ -189,11 +191,11 @@ const e=ot?.element;e?.isConnected!==!1&&e?.closest?.("#lessonDialog")?e.focus({
 preventScroll:!0}):o("#lessonDialog [data-close]")?.focus({preventScroll:!0})}else
 o("#infoDialog").open?o("#infoDialog [data-close-info]")?.focus({preventScroll:!0}):
 j(ot)}let rt="";function lt(){if(o("#holidayDialog").open&&!qt()&&o("#holidayDia\
-log").close(),o("#welcomeDialog").open&&!Me()&&o("#welcomeDialog").close(),o("#d\
+log").close(),o("#welcomeDialog").open&&!Oe()&&o("#welcomeDialog").close(),o("#d\
 oorLockDialog").open&&st(Pe),o("#nestorDoorMessage").textContent=Wt(),rt===ae()){
-Oe();return}const e=Number(document.activeElement?.dataset?.door);N(),o("#lesson\
+Me();return}const e=Number(document.activeElement?.dataset?.door);N(),o("#lesson\
 Dialog").open&&!x(g)?(o("#lessonDialog").close(),it(g)):Number.isInteger(e)&&e>=
-1&&e<=24&&o(`[data-door="${e}"]`)?.focus({preventScroll:!0}),Oe()}function U(){return x(
+1&&e<=24&&o(`[data-door="${e}"]`)?.focus({preventScroll:!0}),Me()}function U(){return x(
 g)?!0:(o("#lessonDialog").open&&o("#lessonDialog").close(),it(g),!1)}function oe(){
 const e=at(),t=d.completed.length,n=Tt(),a=`${e.toLocaleString()} XP`,s=`${t} of\
  24 quests`;o("#navCount").textContent=a,o(".progress-button small").textContent=
@@ -311,8 +313,8 @@ opened.includes(e);n||(d.opened.push(e),_(),A("+10 XP · A little wiser already.
 o("#infoDialog").open&&o("#infoDialog").close(),g=e,C="play",v=D.firstUnsolved(d,
 e),z=null,q=d.audience==="everyone"?"technical":d.audience,R(),o("#lessonDialog").
 open||o("#lessonDialog").showModal(),history.replaceState(null,"",`#day=${e}`),N(),
-e===24&&!Yt?ut():e===1&&!n&&!dt&&Me()&&Vt()}let Yt=!1,Gt=!1,be=null,ct="lesson",
-dt=!1,Bt=null,jt=!1;function Me(e=new Date){const t=Ie(e);return t.phase==="duri\
+e===24&&!Yt?ut():e===1&&!n&&!dt&&Oe()&&Vt()}let Yt=!1,Gt=!1,be=null,ct="lesson",
+dt=!1,Bt=null,jt=!1;function Oe(e=new Date){const t=Ie(e);return t.phase==="duri\
 ng"&&t.day===1&&ge(1,e)}function qt(e=ct,t=new Date){return e==="christmas"?te(t)===
 "2026-12-25"&&ge(24,t):e==="lesson"&&g===24&&o("#lessonDialog").open&&x(24,t)}function ut(e="\
 lesson"){if(!qt(e))return;w();const t=o("#holidayDialog");t.open||(be=document.activeElement),
@@ -320,17 +322,17 @@ ct=e,Yt=!0,te()==="2026-12-25"&&(Gt=!0),o("#holidayKicker").textContent=e==="chr
 istmas"?"25 DECEMBER · A FESTIVE HELLO FROM NESTOR":"DAY 24 · A FESTIVE HELLO F\
 ROM NESTOR",o("#holidayAcknowledge").textContent=e==="christmas"?"Continue the c\
 alendar":"Back to Day 24",t.open||t.showModal(),t.scrollTop=0,o("#holidayClose").
-focus({preventScroll:!0})}function Mn(){o("#lessonDialog").open?be?.isConnected!==
+focus({preventScroll:!0})}function On(){o("#lessonDialog").open?be?.isConnected!==
 !1&&be?.closest?.("#lessonDialog")?be.focus({preventScroll:!0}):o("#lessonDialog\
  [data-holiday-greeting]")?.focus({preventScroll:!0}):j({element:be})}function Vt(){
-if(!Me())return;w();const e=o("#welcomeDialog");e.open||(Bt=document.activeElement),
+if(!Oe())return;w();const e=o("#welcomeDialog");e.open||(Bt=document.activeElement),
 dt=!0,e.open||e.showModal(),e.scrollTop=0,o("#welcomeClose").focus({preventScroll:!0})}
-function On(){o("#lessonDialog").open?o("#lessonDialog [data-close]")?.focus({preventScroll:!0}):
-j({element:Bt})}function Oe(){if(!(!jt||T?.open||["#lessonDialog","#infoDialog",
+function Mn(){o("#lessonDialog").open?o("#lessonDialog [data-close]")?.focus({preventScroll:!0}):
+j({element:Bt})}function Me(){if(!(!jt||T?.open||["#lessonDialog","#infoDialog",
 "#doorLockDialog","#holidayDialog","#welcomeDialog","#accessibilityDialog"].some(
-e=>o(e).open))){if(te()==="2026-12-25"&&!Gt){ut("christmas");return}Me()&&!dt&&!d.
+e=>o(e).open))){if(te()==="2026-12-25"&&!Gt){ut("christmas");return}Oe()&&!dt&&!d.
 opened.includes(1)&&!d.completed.includes(1)&&Vt()}}function Z(){queueMicrotask(
-Oe)}function Hn(e){return typeof e=="string"&&/^assets\/lessons\/[a-z0-9-]+\.webp$/.
+Me)}function Hn(e){return typeof e=="string"&&/^assets\/lessons\/[a-z0-9-]+\.webp$/.
 test(e)?e:""}function F(e){const t=gn[e.id],n=t&&fn[t.artwork];return n&&Hn(n.src)?
 {...t,...n}:null}function Wn(e){const t=F(e);return t?`<figure class="lesson-vis\
 ual"><div class="lesson-visual-image"><img src="${l(t.src)}" alt="${l(t.alt)}" w\
@@ -427,8 +429,8 @@ result)return;const s=n.kind==="choice"?e:n.kind==="select"?a.selected:n.kind===
 n.options.length))){if(n.kind==="habits"&&s.some(i=>typeof i!="boolean")){A("Cla\
 ssify each habit before checking.");return}if(n.kind==="select"&&!s.length){A("C\
 hoose the evidence you would use.");return}a.response=Array.isArray(s)?[...s]:s;
-{if(a.pending)return;a.pending=!0;const i=v,r=M,c=await _t(t.id,i,a.response);if(a.
-pending=!1,!c||g!==t.id||v!==i||M!==r||!U()||V[t.id+"-"+i]!==a)return;a.result={
+{if(a.pending)return;a.pending=!0;const i=v,r=O,c=await _t(t.id,i,a.response);if(a.
+pending=!1,!c||g!==t.id||v!==i||O!==r||!U()||V[t.id+"-"+i]!==a)return;a.result={
 ...D.recordStep(d,t.id,i,c.correct),feedback:c.feedback}}a.result.completed&&D.recordLearningDay(
 d,ae()),_(),R(),N(),o(".decision-feedback")?.focus({preventScroll:!0}),a.result.
 completed?pt("day"):a.result.earned&&A(`+${a.result.earned} XP · Decision unlock\
@@ -449,8 +451,8 @@ bonus earned. "+l(z||"Reading completed."):z?l(z):"Read, connect the evidence an
 d choose the best answer. Points reward the answer, not a claim that an external\
  page was read."}</div>${a?'<button class="subtle-button" data-celebrate="readin\
 g">Replay the reading celebration ✧</button>':""}</section>`}async function zn(e){
-const t=k.find(s=>s.id===g);if(!t||!U())return;const n=S[t.id].reading;let a;{const s=M,
-i=await _t(t.id,3,e);if(!i||g!==t.id||s!==M||!U())return;a=D.recordReading(d,t.id,
+const t=k.find(s=>s.id===g);if(!t||!U())return;const n=S[t.id].reading;let a;{const s=O,
+i=await _t(t.id,3,e);if(!i||g!==t.id||s!==O||!U())return;a=D.recordReading(d,t.id,
 i.correct),z=i.feedback}a.earned&&(_(),N()),R(),o(".reading-feedback")?.focus({preventScroll:!0}),
 a.earned&&pt("reading")}function pt(e,t=!1){if(!["day","reading"].includes(e)||(W.
 length&&Ht(),A(t?"Celebration replayed · your earned points stay the same.":e===
@@ -792,7 +794,7 @@ n,e);if(!a){A("Card export could not complete. Copy the post instead.");return}c
 if(t&&navigator.canShare?.({files:[s]}))try{await navigator.share({files:[s],title:n.
 title,text:Ue(n)});return}catch(i){if(i.name==="AbortError")return}bt(a,s.name),
 A(e==="status"?"1080 × 1920 status card downloaded.":"1080 × 1080 social card d\
-ownloaded.")}function ie(e,t,n){w(),o("#infoDialog").open||(Je=St()),ue(!1),O="",
+ownloaded.")}function ie(e,t,n){w(),o("#infoDialog").open||(Je=St()),ue(!1),M="",
 o("#lessonDialog").open&&o("#lessonDialog").close(),o("#infoContent").innerHTML=
 `<p class="sr-only" data-dialog-status role="status" aria-live="polite"></p><div\
  class="modal-heading"><button class="close-dialog" data-close-info aria-label="\
@@ -854,7 +856,7 @@ ards remain linked in the case sources.</p><div class="guide-actions"><button cl
 ass="button button-green" data-export-dates ${d.country?"":"disabled"}>${le.some(
 e=>e.id===d.country)?"Download EU + selected-country milestones":"Download EU mi\
 lestones"} ↓</button><button class="subtle-button" data-open="17">Play the dates\
- challenge →</button></div>`),O="dates"}function yt(e){return new Intl.DateTimeFormat(
+ challenge →</button></div>`),M="dates"}function yt(e){return new Intl.DateTimeFormat(
 "en-GB",{timeZone:"Etc/GMT-1",day:"2-digit",month:"short",year:"numeric"}).format(
 new Date(e+"T12:00:00Z"))}function nn(){ie("The right people. The right clock.",
 "Training reference · reporting duties can overlap and depend on scope.",`${ht(
@@ -908,7 +910,7 @@ calculation exercise.</p><div class="fact-callout">Agree authority participation
 fictitious incident as a real notification.</div><div class="guide-actions"><but\
 ton class="button button-green" data-open="22">Open the reporting quest →</butto\
 n><button class="subtle-button" data-dates>Milestone dates →</button></div>`),
-O="reporting"}function G(){const e=d.completed,t=n=>e.filter(a=>k[a-1].category===
+M="reporting"}function G(){const e=d.completed,t=n=>e.filter(a=>k[a-1].category===
 n).length;return[{id:"first-spark",name:"First spark",desc:"Unwrap your first do\
 or",earned:d.opened.length>0,icon:"✧",art:"sparkle"},{id:"first-quest",name:"F\
 irst shield",desc:"Complete your first quest",earned:e.length>=1,icon:"✓",art:"\
@@ -973,13 +975,13 @@ l></button>`).join("")}</div><p class="source-note">${l(Et())} Progress is not u
 ploaded or included in shared lessons. Browser settings control retention; clear\
 ing site data or using another browser starts a fresh journey.</p><div class="gu\
 ide-actions progress-close-actions"><button type="button" class="button button-g\
-reen" data-close-info>Close progress</button></div>`),O="progress",o("#infoDialo\
+reen" data-close-info>Close progress</button></div>`),M="progress",o("#infoDialo\
 g [data-close-info]")?.setAttribute("aria-label","Close progress")}function ra(){
 ie("Reset all your progress?","This cannot be undone.",'<p>This clears saved que\
 sts, XP, reading bonuses, badges and streaks from this browser.</p><div class="g\
 uide-actions reset-confirm-actions"><button type="button" class="button button-s\
 oft" data-cancel-reset>Cancel</button><button type="button" class="button button\
--green" data-confirm-reset>Yes, reset my progress</button></div>'),O="reset-conf\
+-green" data-confirm-reset>Yes, reset my progress</button></div>'),M="reset-conf\
 irm",o("#infoDialog [data-cancel-reset]")?.focus({preventScroll:!0})}function la(){
 ie("A little wonder. A useful habit.","Cybersecurity, AI and privacy belong to e\
 veryone who builds, leads or keeps things running.",`
@@ -1283,8 +1285,8 @@ nn();return}if(t.hasAttribute("data-progress")||t.id==="progressButton"){sn();re
 if(t.hasAttribute("data-about")){la();return}if(t.hasAttribute("data-download-ad\
 vent-reminders")){await fa();return}if(t.hasAttribute("data-export-dates")){ga();
 return}if(t.hasAttribute("data-reset-progress")){ra();return}if(t.hasAttribute("\
-data-cancel-reset")){O==="reset-confirm"&&o("#infoDialog").close();return}if(t.hasAttribute(
-"data-confirm-reset")){if(ce||!o("#infoDialog").open||O!=="reset-confirm")return;
+data-cancel-reset")){M==="reset-confirm"&&o("#infoDialog").close();return}if(t.hasAttribute(
+"data-confirm-reset")){if(ce||!o("#infoDialog").open||M!=="reset-confirm")return;
 await vn();const{audience:n,country:a,context:s,ambience:i}=d;d={...Te(),audience:n,
 country:a,context:s,ambience:i},V={},z=null,clearTimeout(de),W=[],Se=new Set,oe(),
 N(),_e(),o("#infoDialog").close(),A(E==="unavailable"?"Progress reset in this pa\
@@ -1296,8 +1298,8 @@ n. Add 72 hours to the awareness time; the forensic report does not start this c
 lock.";return}t.id==="ambienceButton"&&(d.ambience=!d.ambience,_(),_e())}});function un(e,t=!1){
 const n=Ae.find(c=>c.id===e);if(!n)return;const a=n.id,s=o("#lessonDialog").open?
 o("#lessonDialog"):o("#infoDialog").open?o("#infoDialog"):document,i=!!o(".count\
-ry-atlas-inline",s)?.open;d.country=a,_(),o("#lessonDialog").open?R():O==="dates"?
-tn():O==="reporting"&&nn(),i&&o(".country-atlas-inline",s)?.setAttribute("open",
+ry-atlas-inline",s)?.open;d.country=a,_(),o("#lessonDialog").open?R():M==="dates"?
+tn():M==="reporting"&&nn(),i&&o(".country-atlas-inline",s)?.setAttribute("open",
 ""),o(t?"[data-country-select]":`[data-country="${a}"]`,s)?.focus({preventScroll:!0})}
 document.addEventListener("change",e=>{if(e.target.id==="santaDayPicker"){const t=Number(
 e.target.value);k.some(n=>n.id===t)&&(y=t,w(),N(),o("#santaDayPicker")?.focus({preventScroll:!0}));
@@ -1311,8 +1313,8 @@ e.target.value)&&(d.context=e.target.value,_(),N())}),o("#accessibilityDialog").
 addEventListener("close",()=>{o("#accessibilityDialog").open||(j(ln),Z())}),o("#\
 lessonDialog").addEventListener("cancel",w),o("#doorLockDialog").addEventListener(
 "close",()=>{o("#doorLockDialog").open||(w(),Rn(),Z(),se())}),o("#holidayDialog").
-addEventListener("close",()=>{o("#holidayDialog").open||(w(),Mn(),Z())}),o("#wel\
-comeDialog").addEventListener("close",()=>{o("#welcomeDialog").open||(w(),On(),Z())}),
+addEventListener("close",()=>{o("#holidayDialog").open||(w(),On(),Z())}),o("#wel\
+comeDialog").addEventListener("close",()=>{o("#welcomeDialog").open||(w(),Mn(),Z())}),
 o("#lessonDialog").addEventListener("close",()=>{o("#lessonDialog").open||(w(),/^#day=/.
 test(location.hash)&&history.replaceState(null,"","#calendar"),clearTimeout($n),
 o("#infoDialog").open||j(Ke),Z())}),o("#infoDialog").addEventListener("close",()=>{
@@ -1334,6 +1336,6 @@ ashchange",()=>{const e=location.hash.match(/^#day=(\d{1,2})$/);e&&X(Number(e[1]
 !1)}),window.matchMedia("(prefers-reduced-motion: reduce)").addEventListener("ch\
 ange",B),window.addEventListener("resize",$t),window.addEventListener("pagehide",
 w),document.addEventListener("visibilitychange",()=>{document.hidden&&(w(),clearTimeout(
-Re)),document.hidden||(fe(),lt(),se())}),B(),N(),oe(),$t(),_e(),Ot(),se(),typeof window.
+Re)),document.hidden||(fe(),lt(),se())}),B(),N(),oe(),$t(),_e(),Mt(),se(),typeof window.
 ResizeObserver=="function"&&new window.ResizeObserver($t).observe(o(".hero"));const pn=location.
-hash.match(/^#day=(\d{1,2})$/);pn&&X(Number(pn[1]),!1),jt=!0,Oe()})();
+hash.match(/^#day=(\d{1,2})$/);pn&&X(Number(pn[1]),!1),jt=!0,Me()})();

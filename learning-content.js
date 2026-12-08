@@ -389,4 +389,56 @@ tion mechanism."},{"code":"Law enforcement and tracing","source":"binanceFbi","w
 hy":"Use appropriate criminal-reporting and asset-tracing partners alongside app\
 licable regulatory duties."}],"habit":["Do: verify recruitment tasks and evaluat\
 e tools in approved environments.","Do not: run unknown interview code on a priv\
-ileged work device."]}};
+ileged work device."]},"8":{"role":"Bank employee · payment approver","contexts":[
+"finance","work","customer","home"],"setup":"DNB reports a January 2025 attempte\
+d executive-impersonation fraud involving its Singapore office. A familiar-looki\
+ng video meeting asks for payments. In a separate customer case, a deepfake was \
+also used to support a beneficiary change.","steps":[{"kind":"order","title":"Fo\
+llow the bank’s reported attempt","body":"Order the sequence from the official\
+ report.","hint":"Separate the invitation, investigation and request for money.",
+"items":[{"text":"A purported executive sends an invitation through WhatsApp."},
+{"text":"Manipulated executive video and voice deliver a payment request."},{"te\
+xt":"The suspicious meeting is recognised and DNB attends to understand the meth\
+od."},{"text":"The team treats the meeting as impersonation rather than payment \
+authority."}],"sealed":{"salt":"aRIIpuZ8CMWIBjEB4LMiLQ==","boxes":["CKInZW8U04TS\
++dK+EkH9fL1RWr7v0ye+CLQTQdZiVgYUYuE8bi2pn7JMFsXgkqLe0y7Il1n2xY69Fcx93MiTPZy5y470\
+/nktnkOh3vONZH65OY5aB2cFhZOr+F2GgflRIpLgKAkwmAvu2pKA9rPrTh4B9QZVtur+SYOy2sQmBDUm\
+ZwjreaZx4ZRn7upqoGV8mipZzrQPZ+cErhg="]}},{"kind":"choice","title":"Choose the in\
+dependent check","body":"The apparent CFO says the transfer is confidential and \
+urgent.","hint":"Verification must add a new trusted channel.","options":[{"text":"\
+Call the number supplied inside the suspicious message."},{"text":"Trust the vid\
+eo because several participants appear."},{"text":"Use established approval and \
+callback routes with verified contact details."}],"sealed":{"salt":"MTPrw0Cp5zMT\
+xf2ECWLT5w==","boxes":["0c09Qdvx0F8p2aKVeAsbEJ0nG+jhEHszkE3SnlQtWsz4uUCYjLWJAXP/\
+icEASk5u0QolU05lXPLUGNGLprpeLM+Fp4WiciOI9Lu55OJuZswgGVLom1wGqRDUy/00OCGNAK3RgOfX\
+7VMimmzmtR5Ypb5IqAQGPx3YTbg2ZJS6fzYXgRrmHzkah2I=","WnoBstsS0FRrZ0x//CGq706hk/t4h\
+nIDJ8EDY0grKYpfBj7zHzUKh60owvsn2TmYe5FzoFZIkMAXyXh0FwpqubPmJ6bhU9b47M2TOuR+eQfYJ\
+L67mCNX1FpXryhdILi1v6e4zH3le+jboOXwILVkSQknZNWgqjEA6esMzYeKs6d+E2hGhuBL9lU=","uU\
+xDml3aKJysytbfCNgpB4KUX6j3Vq+uJZ90kTd9dXFzXzu0fHblI0OPA4eRawaO9D3tTBWPdSb2r2/xS8\
+lCNA9ywAxv4PVzaczTuNl1g/l+V/KGbwrtJFD/XsTMBm9l+Zp852YG5fOD9o2yM1pG9WvSThP6a/WHJp\
+Yq+RaZf1AI1k0B+A0j29M="]}},{"kind":"habits","title":"Take the lesson home, too",
+"body":"Classify these responses to a convincing voice or video.","hint":"The sa\
+me habit protects payroll, suppliers and family finances.","cards":[{"text":"Con\
+tact the bank promptly through an established route if money may have moved."},{
+"text":"Pause a pressured payment or beneficiary-change request."},{"text":"Trea\
+t a familiar AI-generated voice as identity proof."}],"sealed":{"salt":"hSl6w8ZO\
+KuBK/M3NA3pPRQ==","boxes":["b7xwVIYBuZSbtmaRiYAaLvMHfieYtjYyI2sfpEBRWMp5UPJRctZh\
+kjDwvUYc8V/i45TCCCyfWnOwhmXitCt8JGrpTkx/oZUcqfOm+qk/T+WTJSLnT2GQWngd+f2gaJh8e2d1\
+DtDkBgQ18bdMybxhgUtBz9AkYAL2nDAIvynHeFz0ze8h"]}}],"reading":{"question":"What ma\
+kes a second video call insufficient on its own?","source":"dnb","locator":"Engl\
+ish report, printed pp. 13–14","options":[{"text":"A payment instruction becom\
+es valid after two calls."},{"text":"All video calls are fraudulent."},{"text":"\
+The verification interaction can also be impersonated."}],"sealed":{"salt":"i9+h\
+6P9PxSbMGHvQ13cFEQ==","boxes":["d8k6WFT1cdb7gygjjdU7A1ftjJalFWxnZ/GC5B4ezkRl4TCm\
+NrOpvDHg1nQ26EaonUxTWzjg/gNjrwmvKQCq3gxrkYDqOIvblosCcULcvWk2Km28wEGaIV6Vdf6hE8ly\
+KKsA6BaX/k/Nfp3bb3zpzjxKMkVz7+hYecCBXV6+uWRMyJf5iX8nNcYsYQ==","QnaTBrD/MXJazydUZ\
+KP8ByhABwiSYPl18lEebBs/djCVcBR0LTNGG0xbcdqVH9pV/niS8b6VOLn/dWt/+8Gpt2gtki9NCog7R\
+pYAzoLNhFTNXGIYSdhGSzp5tO3HsJolN1p4+93YYdhJdYabthATgN+TWeAeDNhbE+oov8U4Xe1z6kwQc\
+FeU1iLMXg==","9IpR6EPGTWzQFnjoAlwBwzSyLn1gHmvQyeRjVhsgY73/3FmhEPLopY9CO4PErRGNGr\
+91PkYBY/Kyci6b4sef9BWzQFlcEEqQs7fl+i6vUxAo7BgjdmdhTG/BG4Ab6BYKdCQcSDqBXtEnUPtzsw\
+nb1x/6SJ/UVhOEvJ5wjWIeLXeD+Ar+ZWSCbv4MZg=="]}},"frameworks":[{"code":"NIST · Pro\
+tect / Detect / Respond","source":"nistIR","why":"Protect approval workflows, sp\
+ot deviations and involve fraud and security teams."},{"code":"Customer–supplier\
+ payment verification","source":"dnb","why":"Verify changed beneficiary details \
+independently."}],"habit":["Do: pause and verify urgent changes independently.",
+"Do not: let a familiar face override payment controls."]}};

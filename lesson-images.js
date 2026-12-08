@@ -37,4 +37,8 @@ ply-chain","caption":"The Binance case connects tooling, recruitment, internal A
 I, deployment and signing. Each handoff is a learning decision.","risk":"Authori\
 ty crosses several trusted systems.","signal":"Linked endpoint, AI, deployment a\
 nd signing events.","action":"Constrain and monitor each consequential authority\
-."}};
+."},"8":{"artwork":"identity","caption":"The DNB attempt shows why a convincing \
+face or voice does not establish payment authority.","risk":"Executive impersona\
+tion changes a payment decision.","signal":"An unusual invitation, beneficiary c\
+hange or approval bypass.","action":"Verify through an established independent c\
+ontact route."}};
