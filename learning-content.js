@@ -441,4 +441,63 @@ tect / Detect / Respond","source":"nistIR","why":"Protect approval workflows, sp
 ot deviations and involve fraud and security teams."},{"code":"Customer–supplier\
  payment verification","source":"dnb","why":"Verify changed beneficiary details \
 independently."}],"habit":["Do: pause and verify urgent changes independently.",
-"Do not: let a familiar face override payment controls."]}};
+"Do not: let a familiar face override payment controls."]},"9":{"role":"Financia\
+l-sector defender · intelligence consumer","contexts":["finance","work"],"setup":"\
+A provider report describes AI-assisted espionage attempts against organisations\
+ including financial institutions. Your team sees weak discovery, identity and e\
+xport signals. The report does not establish which banks, if any, were successfu\
+lly compromised.","steps":[{"kind":"select","title":"Separate evidence from asse\
+ssment","body":"Which statements are justified?","hint":"Do not turn a sector me\
+ntion into a named breach claim.","options":[{"text":"Every targeted bank suffer\
+ed a confirmed breach."},{"text":"No confirmed financial loss proves that there \
+was no unauthorised access."},{"text":"The provider reported attempts involving \
+financial institutions."},{"text":"Your own telemetry is needed to establish loc\
+al impact."}],"sealed":{"salt":"MzIj+9fPPF7shXAmAPkeTg==","boxes":["Q22OyDg/yLYs\
+58teY7Es9J08cySu/iNS4PlLv/21Di6AnZPxshv1y+hhyGIufXOKgralYqOwiqg0JEnt9+O4ok6i/PSN\
+V4y/eyE7GpxoLSmvNQ0+Gpayb12NEHGgNQepL43w50VlWGUyRpmOL+HYWU/Opjc/a72hqN74bdbevEns\
+zojUvjwReL5CiN2IBLMb1gbtPuU/Cb3fbN9ZSivMwlNKU/mDiRQQEIKeaw=="]}},{"kind":"choice",
+"title":"Choose the detection strategy","body":"The actor may connect several st\
+eps quickly.","hint":"Look across the handoffs.","options":[{"text":"Attribute t\
+he local activity before collecting evidence."},{"text":"Correlate discovery, cr\
+edential access and export by identity and asset."},{"text":"Ignore valid accoun\
+t activity."}],"sealed":{"salt":"YefWykPARECAlqSSBME7zg==","boxes":["j+CYJP7Rdal\
+9WFxLuQ1o4gffAXejaJ//FFLYmFv5k+N9pWED12O+GDqxoxa7zcp8uDIU99GuKt1NdveLcJ48JFaKtZD\
+hPl5GdHIzZuuxVTT0nZF242t5fIGqqF76EaXnk+8zecNK7ecfXOMvtFpCniwzjJd68NQMoIC/3ssT6NB\
+EtWkUYrY=","Sdfw2gImpI2YZNHzc6Mm1negMBifUlBR8l9pOHpcSNTLCqsgsHWX+t0eBVXonpuGkXfg\
+rbilPvA0qFH+68Fd+P5Vm3vcMHayzB7BTw/KQyjaMkwhZIWSs8W4NeVKVyFu5BDXz6TxU0zyBVLbFX7s\
+RZM65wqFpxyjF0EYLpdH8tVC7zi8ltA=","hqz3ch+GREb0Av6ZuJKZ1glNYAXCHyBItSA2TWPTcaXRT\
+Tugdxe/JmbQqlYoLZpQN8d3zKjb6/me3o7Ogfyz77SZKEEkB5t1zYxBlh90wVfN9nVgRIWrX7r/O8Acn\
+dZ+W8rQBFJKLaV7E8mIeWZsjOoJxvdc55J3BttLOGyqniyoB/a2hbs="]}},{"kind":"choice","ti\
+tle":"Choose a proportionate response","body":"One workload identity is implicat\
+ed.","hint":"Contain the actual authority while maintaining a factual record.","\
+options":[{"text":"Preserve evidence, scope access, suspend affected authority a\
+nd involve service owners."},{"text":"Rebuild the affected host immediately with\
+out preserving the identity and service evidence."},{"text":"Wait for the provid\
+er to investigate your entire environment."}],"sealed":{"salt":"IE3X0neO7kUso11i\
+VUZvVA==","boxes":["urwRe4s9xHN71GIVyvJy6u4VqgXtZ9i+WBuLRHSkxoYI1W76htnrRRq4r6QW\
+aviYaxEN/oi1VZfjsp+jLRL4H6yqeRB2nLMdfX0ax4g2X9XcwPn7T4WXdBxwa5iljOXye9obiRIJHnmg\
+/icPZsJWXegDI3miryDQQa1CKPHmeWR4oLU8yMrB9PHNVKIY0IWpCELua9c9zEq8akSMnV78biojSA==",
+"OO4km81GxpMxIESwwtdO0YKJt2ffIGSF250OeGLsqWyvX/as9chVUagjjiZueTEnDYcJVSs+YUuUhm/\
+F11lHe+TF/pK1HfUpEWMzB3a45wG3FG3zJElw8v6UwrQn1sToJNMR7lq3b5BaiTvMZXimpI8vAei9dKR\
+tG5g1dYbXUxHNoKTPIptP7FUq+Dv30OYIOx8dFObGQnn+v/i8pFntQ4bA0A==","ex3MinsNkKXjr7VY\
+xAECq28Dvmpx+8wEiUfxf+FFya2hLmg5qqiqQPow4WTIBtQfnvQjbwUn18rwoG9CJI8GV9gCozL1IhXd\
+s1cn/Ahygnrp3NgfXdE+6L9/NodTNcItW5s5Hl6fixxiGxuA0kZDl4hlipfgcap/NWx0KVg6ZWxOS7SQ\
+9s2JJ9lvL0/Usf0KZBhAKBBLy4c21vpDg4PLzkoEEw=="]}}],"reading":{"question":"How sho\
+uld the attribution and automation estimates be presented?","source":"espionage",
+"locator":"Detection, disruption and attribution statements","options":[{"text":"\
+As evidence that normal access controls no longer matter."},{"text":"As proof of\
+ every local event’s cause."},{"text":"As the provider’s assessments, with the\
+ir stated visibility limits."}],"sealed":{"salt":"9B3O13u+/dnOreCZJ5F2Ag==","box\
+es":["1wlVs9gN6eOLE5nv/Bup9MSqBSIYQsaCyOKTeKh0i0iHcW8DQBWcK1lge/CbyNy4quX0O8I+dX\
+YyIfh5x1VGmt6TdiMg+tjfRF34LigwuDxlncmygLYiqDhXWcwcjnYy+ZFwNGmxFaP9JlxTtxaXrA0vX0\
+UXNwVwvf1VIon4hRstSIBlkPctRrqoTls5E4JAwUs=","RQQPtDlQcow69VyA5/sr40Uz4IuMmQVU7cO\
+Y93czkYJNKnla6YPGVlQs4+cHHnAMW9Yr4LlnreZOCmiCQ50UpCVOoLW8V2yNNKdCiwA8bHGnMTS7IQu\
+bV9Gq3h+rNiWQCDi9wJFgV1k25RukUkp494HFqEVs9gr9KCY1r+kuEZKEYbMaSgQZaQC2+Asw6rVWrOE\
+=","l6A9e51gVnPNx8STry18hizZ6IcRUIbzt4xpRa4iupBROKEthAGfgBanC2XSAT/mEC1rP8t6RLfD\
+V6zINos59ZBMi8mQqgNTKrSLnIk/nCeKnyr0epu3/8UZAFvcYpcVwiXPoFFXpbUJgf0f3kBR6yFi0Ur6\
+cXj4wlJQ+wF/AvO39+3PNA0JZZutn+MJ33eXJmA="]}},"frameworks":[{"code":"NIST · Detec\
+t / Respond","source":"nistIR","why":"Correlate events and coordinate scoped res\
+ponse."},{"code":"NIST AI RMF · Govern / Manage","source":"rmf","why":"Assign a\
+uthority, oversight and a way to stop compromised automation."}],"habit":["Do: p\
+reserve uncertainty in threat reporting.","Do not: exaggerate an AI claim to mak\
+e a headline."]}};

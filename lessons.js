@@ -1,4 +1,4 @@
-window.WINTERWATCH_PUBLISHED_THROUGH=8;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
+window.WINTERWATCH_PUBLISHED_THROUGH=9;window.WINTERWATCH_LESSONS=[{"id":1,"titl\
 e":"Even the fridge needs a firewall","short":"The fridge attack","category":"ot",
 "icon":"snowflake","kind":"Observed incidents","minutes":6,"summary":"ENISA repo\
 rts refrigeration incidents in EU countries from 11 October 2026, with a renewed\
@@ -299,19 +299,46 @@ tomer and authority communications using known facts."],"sources":["dnb","nistIR
 y":"Protect approval workflows, spot deviations and involve fraud and security t\
 eams."},{"code":"Customer–supplier payment verification","source":"dnb","why":"\
 Verify changed beneficiary details independently."}],"contexts":["finance","work",
-"customer","home"]},{"id":9,"short":"An unusually fast intruder","category":"ai",
-"contexts":["finance","work"],"title":"Open Winterwatch door 9","takeaway":"Join\
- NESTOR for the daily learning activity."},{"id":10,"short":"The assistant with \
-a key","category":"ai","contexts":["work","supplier","customer"],"title":"Open W\
-interwatch door 10","takeaway":"Join NESTOR for the daily learning activity."},{
-"id":11,"short":"The stranger in the photo","category":"ai","contexts":["finance",
-"customer","work"],"title":"Open Winterwatch door 11","takeaway":"Join NESTOR fo\
-r the daily learning activity."},{"id":12,"short":"Before you press paste","cate\
-gory":"privacy","contexts":["home","work","customer"],"title":"Open Winterwatch \
-door 12","takeaway":"Join NESTOR for the daily learning activity."},{"id":13,"sh\
-ort":"When does the clock start?","category":"privacy","contexts":["customer","s\
-upplier","work"],"title":"Open Winterwatch door 13","takeaway":"Join NESTOR for \
-the daily learning activity."},{"id":14,"short":"The first warning","category":"\
+"customer","home"]},{"id":9,"title":"When the attacker has an AI assistant","sho\
+rt":"An unusually fast intruder","category":"ai","icon":"sparkle","kind":"Provid\
+er investigation / assessment","minutes":6,"summary":"Anthropic reports detectin\
+g an AI-orchestrated espionage campaign in September 2025 and disrupting it over\
+ about ten days. Its November report describes attempted intrusions across rough\
+ly thirty targets and a small number of successes. Attribution and automation es\
+timates are provider assessments.","failure":"Faster, connected attack steps can\
+ outrun isolated alerts and slow ownership handoffs.","takeaway":"Connect the si\
+gnals before the attacker connects the systems.","timeline":[["Mid-Sep 2025","An\
+thropic detects suspicious activity."],["Following ten days","Investigation, acc\
+ount disruption and notifications."],["13 Nov","The provider publishes its repor\
+t."]],"lenses":{"technical":"Correlate identity, endpoint, network and data-acce\
+ss events; investigate chains rather than isolated hashes.","business":"Measure \
+the time between a credible signal and an authorised containment decision.","ope\
+rations":"Keep a staffed escalation path and a rehearsed way to suspend agent id\
+entities."},"steps":["Link events by identity, workload, asset and short time wi\
+ndows.","Alert on a sequence of unusual discovery, credential access and export \
+behaviour.","Log agent tool calls and enforce separate, least-privilege service \
+identities."],"logic":"WHEN unusual_discovery + credential_access + data_export\n\
+SHARE identity_or_host WITHIN short_window\nTHEN raise correlated incident; requi\
+re analyst assessment","test":"Replay a benign event sequence in a test workspac\
+e.","noise":"Authorised security testing must have documented scope and a known \
+schedule.","response":["SOC · Validate the correlated chain and preserve evidenc\
+e.","Identity owner · Suspend compromised human or workload access.","Platform \
+owner · Restrict sensitive tools and egress.","Incident lead · Coordinate affec\
+ted services, suppliers and reporting assessment."],"sources":["espionage"],"fra\
+meworks":[{"code":"NIST · Detect / Respond","source":"nistIR","why":"Correlate \
+events and coordinate scoped response."},{"code":"NIST AI RMF · Govern / Manage",
+"source":"rmf","why":"Assign authority, oversight and a way to stop compromised \
+automation."}],"contexts":["finance","work"]},{"id":10,"short":"The assistant wi\
+th a key","category":"ai","contexts":["work","supplier","customer"],"title":"Ope\
+n Winterwatch door 10","takeaway":"Join NESTOR for the daily learning activity."},
+{"id":11,"short":"The stranger in the photo","category":"ai","contexts":["financ\
+e","customer","work"],"title":"Open Winterwatch door 11","takeaway":"Join NESTOR\
+ for the daily learning activity."},{"id":12,"short":"Before you press paste","c\
+ategory":"privacy","contexts":["home","work","customer"],"title":"Open Winterwat\
+ch door 12","takeaway":"Join NESTOR for the daily learning activity."},{"id":13,
+"short":"When does the clock start?","category":"privacy","contexts":["customer",
+"supplier","work"],"title":"Open Winterwatch door 13","takeaway":"Join NESTOR fo\
+r the daily learning activity."},{"id":14,"short":"The first warning","category":"\
 governance","contexts":["customer","supplier","work"],"title":"Open Winterwatch \
 door 14","takeaway":"Join NESTOR for the daily learning activity."},{"id":15,"sh\
 ort":"When a supplier goes quiet","category":"governance","contexts":["finance",
@@ -558,4 +585,9 @@ e: when reality is challenged","org":"DNB · Threats and trends 2026 · pp. 13�
 "url":"https://www.dnb.no/okonomisk-radgiver/sikkerhet/trusler-og-trender","kind":"\
 Bank-reported attempted fraud; English report linked","excerpt":"CEO fraud using\
  AI and deepfakes","activity":"Open the English report, printed pages 13–14. Ide\
-ntify the independent checks that mattered in the customer and bank cases."}};
+ntify the independent checks that mattered in the customer and bank cases."},"es\
+pionage":{"title":"Disrupting AI-orchestrated cyber espionage","org":"Anthropic \
+· 13 Nov 2025","url":"https://www.anthropic.com/news/disrupting-AI-espionage","\
+kind":"Provider investigation / assessment","activity":"Separate the provider’s \
+observed activity, attribution assessment, and claims about automation. What doe\
+s your own telemetry establish?"}};
