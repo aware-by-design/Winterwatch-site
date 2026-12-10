@@ -500,4 +500,53 @@ t / Respond","source":"nistIR","why":"Correlate events and coordinate scoped res
 ponse."},{"code":"NIST AI RMF · Govern / Manage","source":"rmf","why":"Assign a\
 uthority, oversight and a way to stop compromised automation."}],"habit":["Do: p\
 reserve uncertainty in threat reporting.","Do not: exaggerate an AI claim to mak\
-e a headline."]}};
+e a headline."]},"10":{"role":"AI user and builder · work","contexts":["work","\
+supplier","customer"],"setup":"An assistant reads a repository file containing i\
+nstructions unrelated to your task. It also has access to sensitive files and to\
+ols. A historical Claude Code advisory shows why confirmation and tool boundarie\
+s matter.","steps":[{"kind":"select","title":"Spot the trust-boundary problem","\
+body":"Choose the actual risks.","hint":"Ask who wrote the instruction and what \
+authority it inherits.","options":[{"text":"External content is being treated as\
+ instructions."},{"text":"The file uses a plain-text format."},{"text":"Tools ca\
+n read or send more than the task needs."}],"sealed":{"salt":"1/A/SC8C3k0esEkCHA\
+oF2Q==","boxes":["MZyWEIeuPUxbuZej1Ue/qNKu2NnTRw4bz+DUEmnrmzoXVt9psNUQBssMufm6y8\
+ptoIjFWH5lC2LnGARarIXUPqdYkgfCHrWu3EAuLOKK+n9HxGBrHifaSAxzwQWNZhnkiIl8N2WQwe/Z+E\
+l8n/9Kyc8prGPQK2ZBqAvoak1vzw3lnKZt6X6dHgBb4dJbGRRc4ZKaa2Odg6its251luW7FB/zYu5wu/\
+oR2FaQzA=="]}},{"kind":"choice","title":"Choose the stronger control","body":"Wh\
+ich option enforces a useful boundary?","hint":"A permission boundary lives outs\
+ide generated text.","options":[{"text":"Add only “never leak anything” to the p\
+rompt."},{"text":"Restrict readable files, tool functions, credentials and outbo\
+und destinations."},{"text":"Reuse the assistant’s existing broad service identi\
+ty while adding a stronger system prompt."}],"sealed":{"salt":"ygpTevnKw2u7X+IRM\
+zbAIQ==","boxes":["wVUXai6XMwUUIt2YEy+3TBkGM7eTq0m5Sas2kxNI+H6tmVG7yeVu1p5CfGJRS\
+S4I7QJUtnGsEs476o4xWYrJLNgCccZEPngMkrePsF9sm8kNCdxF7ZESvVWJQdbJynis5cB8FiY3s/v6Z\
+0FUU7Xqrc9izKsWMBGAJrsCRX79RdvvmOL1ZscOL0FN347JFtep0MCRi531","v4RlaE8LiWC43TAsnz\
+qcQ5eD10vrqkGIKzJS5ekLk0Fm3lgIdPG7eJevHNpGKvzoq0JGcZzciTCF/37hyanbU+Yfq/6BPmxT4A\
+JvMVx+D3YENex6APEUrDktDBRFvA1pcMduFJJidiReQ1S0jTy76hC2iIOdSqrDQNXqQRDKprOKUxbATB\
+MJFAXLg0MLbWR4P6MYgc0h","LrQGp+bHX5va2mTZY0+7pSnp5RFgPzOCwvMUXaST4XujY8zSMS4Emdg\
+8s+5RWAAt92s6xOruUhCWEIcMzqObLMuwV21RiIOOJmQMx9Kf9ZIZ4Pmw9zDLYrQ/2jbrwIdXCUvbOD7\
+l7dWhm853o8M7nqiL07sQawWndYdStMkUtXXvSjq1SzpReKYgfhcaWPqgttwHOYyt"]}},{"kind":"h\
+abits","title":"Everyday agent hygiene","body":"Classify the following habits.",
+"hint":"Be specific about tools, data and purpose.","cards":[{"text":"Approve an\
+ unfamiliar command without understanding its effect."},{"text":"Keep production\
+ secrets outside an agent-readable project."},{"text":"Update supported clients \
+and test controls with dummy data."}],"sealed":{"salt":"AdBjQj3hIBgztgeYwHGEUg==",
+"boxes":["u3n2C1WsWHLbI6s4oBBAIIqHGVLoSKGADbaTEWO+4OjoXL3zhnBZGH2VV7mkmmKE5ZrO6/\
+tHViRdLdv/x+SQqNq6tqtgd/BNGj2+w/ylBtILI5JwlWB/90mQ97LpyGKinuS+Q1S/emkLGoFnQczxH0\
+PMBe6bQOzSDLjSqo3wtI86RDCJ"]}}],"reading":{"question":"What prerequisite did the\
+ historical advisory identify?","source":"agent","locator":"Affected versions an\
+d description","options":[{"text":"A confirmed compromise of every current clien\
+t."},{"text":"The absence of a holiday theme."},{"text":"The attacker could add \
+untrusted content to the context."}],"sealed":{"salt":"X+WapfqX1YFm90aUQWkVyw==",
+"boxes":["xxIuDyB9OdAK+hGR7d4CIKIvYk7L31JLhT6vCtXd4mS7WWlg3xhLpRfxqIG88JUHzGDedG\
+xKdD/FgLxX2/+JSvj7LSEvFJ44RHiInFHYixyx5P1SEPYgR4n0Du+RoLMZevx50jHm2iFo5WvdpZ8DQ2\
+2xwwSrXisKkQ7PUwR7E0Yo7lfcWRKHWYs+","m0qvRfk9d9lGRVfJPDyXCqr8hLWdFBPs+GSOjOVsf+/\
+V3nq5dtl91Axsx2RqbNsTObAig4eNWfCnkZ4dscu4ZhXkHoqDeF9AHJ54CPzd9cIq24a4NWNSMXdHqZ0\
++mcx6RDV5S4kmwkPPw2Jms/HCUROlIs6PisG1nC7w/sk9G46UoWcrr3CLpOAJ","fg4JgA4vrOUXAW22\
+Qicc0OgG9ELcdaFZ/jpxravW6Zpe64sGqbH+A6kKGuQUP0YrWRCBlGunvAikJaTj4VNhT/7iEBybU9tn\
+cuSGip3LoqgAfX+Yj5KSS7VJp0ooKjZXIzeiFknd1kTyzyjhRpvvTdZlhadVth1jP9JVqW0CmASkWFRJ\
+mjbu/fYq"]}},"frameworks":[{"code":"OWASP LLM01 · prompt injection","source":"o\
+waspPrompt","why":"Treat external content as untrusted."},{"code":"OWASP LLM06 ·\
+ excessive agency","source":"owaspAgency","why":"Reduce functions, permissions a\
+nd autonomy."}],"habit":["Do: give an assistant the smallest useful toolset.","D\
+o not: confuse a persuasive answer with authorisation."]}};

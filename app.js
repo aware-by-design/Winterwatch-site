@@ -1,22 +1,22 @@
 "use strict";(()=>{const D=window.WINTERWATCH_LESSONS,N=window.WINTERWATCH_SOURCES,At=window.
 WINTERWATCH_DATES,fa=window.WINTERWATCH_ARTWORK||{},ba=window.WINTERWATCH_LESSON_VISUALS||
-{},v=window.WINTERWATCH_ENGINE,S=window.WINTERWATCH_GAMES,de=window.WINTERWATCH_COUNTRIES,
+{},v=window.WINTERWATCH_ENGINE,E=window.WINTERWATCH_GAMES,de=window.WINTERWATCH_COUNTRIES,
 Te=window.WINTERWATCH_JURISDICTIONS,o=(e,t=document)=>t.querySelector(e),H=(e,t=document)=>[
 ...t.querySelectorAll(e)],l=e=>String(e??"").replace(/[&<>"']/g,t=>({"&":"&amp;",
-"<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[t]),Ee=e=>{try{if(typeof e!="st\
+"<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[t]),Se=e=>{try{if(typeof e!="st\
 ring"||/[\u0000-\u0020\u007f]/.test(e))return"#";const t=new URL(e);return t.protocol===
 "https:"&&!t.username&&!t.password?t.href:"#"}catch{return"#"}},m=(e,t)=>{const a=N[e];
-return`<a href="${l(Ee(a.url))}" target="_blank" rel="noopener noreferrer">${l(t||
-a.title)} ↗</a>`},Se=v.empty,q="winterwatch-2026-progress-v3";let E="ready",F=null,
+return`<a href="${l(Se(a.url))}" target="_blank" rel="noopener noreferrer">${l(t||
+a.title)} ↗</a>`},Ee=v.empty,q="winterwatch-2026-progress-v3";let S="ready",F=null,
 Ce=!1,L=0,te=!1;function ma(e){if(typeof e!="string"||e.length>12e3)throw Error(
 "Invalid progress record");const t=JSON.parse(e);if(!t||t.version!==3)throw Error(
 "Unsupported progress record");const a=v.restore(t);return a.generation=Number.isSafeInteger(
 t.generation)&&t.generation>0?t.generation:0,a}function ue(){const e=localStorage.
-getItem(q);if(e===null)return{raw:e,progress:Se(),generation:0,status:"ready"};try{
+getItem(q);if(e===null)return{raw:e,progress:Ee(),generation:0,status:"ready"};try{
 const t=ma(e);return{raw:e,progress:t,generation:t.generation,status:t.opened.length?
-"saved":"ready"}}catch{return{raw:e,progress:Se(),generation:0,status:"corrupt"}}}
-function ya(){try{const e=ue();return L=e.generation,F=e.raw,E=e.status,e.progress}catch{
-return E="unavailable",Se()}}function Je(e){const t=globalThis.navigator?.locks;
+"saved":"ready"}}catch{return{raw:e,progress:Ee(),generation:0,status:"corrupt"}}}
+function ya(){try{const e=ue();return L=e.generation,F=e.raw,S=e.status,e.progress}catch{
+return S="unavailable",Ee()}}function Je(e){const t=globalThis.navigator?.locks;
 return t?t.request(q,e):new Promise((a,n)=>{const s=indexedDB.open(q+"-lock",1);
 s.onupgradeneeded=()=>s.result.createObjectStore("writers"),s.onerror=()=>n(s.error),
 s.onsuccess=()=>{const r=s.result,i=r.transaction("writers","readwrite");i.oncomplete=
@@ -24,23 +24,23 @@ s.onsuccess=()=>{const r=s.result,i=r.transaction("writers","readwrite");i.oncom
 i.objectStore("writers").count().onsuccess=()=>{try{e()}catch(c){i.abort(),n(c)}}}})}
 function ae(e,t){const a=t?e.progress:v.mergeProgress(e.progress,v.snapshot(d)),
 n=JSON.stringify(v.snapshot(d))!==JSON.stringify(v.snapshot(a)),{audience:s,country:r,
-context:i,ambience:c}=d;L=e.generation,F=e.raw,E=e.status,Object.assign(d,a,{audience:s,
+context:i,ambience:c}=d;L=e.generation,F=e.raw,S=e.status,Object.assign(d,a,{audience:s,
 country:r,context:i,ambience:c}),(n||t)&&(t&&(_={},X=null),clearTimeout(pe),W=[],
 xe=new Set(G().filter(u=>u.earned).map(u=>u.id)),P(),o("#lessonDialog").open?(w=
 v.firstUnsolved(d,f),I()):o("#infoDialog").open&&C==="progress"&&ra()),ie()}function Dt(){
 try{const e=ue();if(e.raw===F)return;ae(e,e.generation!==L||e.raw===null||e.status===
-"corrupt")}catch{E="unavailable",ie()}}function va(){const e=v.snapshot(d),t=L;if(te||
+"corrupt")}catch{S="unavailable",ie()}}function va(){const e=v.snapshot(d),t=L;if(te||
 !e.opened.length)return;const a=n=>JSON.stringify(t?{...n,generation:t}:n);a(e)!==
 F&&Je(()=>{const n=ue();if(te||t!==L)return;if(n.generation!==t||n.raw===null&&F!==
 null){ae(n,!0);return}const s=v.mergeProgress(n.progress,e),r=a(v.snapshot(s));r!==
 n.raw&&localStorage.setItem(q,r),Ce=!1,ae({raw:r,progress:s,generation:t,status:"\
-saved"},!1)}).catch(()=>{E="unavailable",ie(),Ce||(Ce=!0,$("Progress could not b\
-e saved. Check whether this browser allows site storage."))})}const Tt=4096;function Et(e){
+saved"},!1)}).catch(()=>{S="unavailable",ie(),Ce||(Ce=!0,$("Progress could not b\
+e saved. Check whether this browser allows site storage."))})}const Tt=4096;function St(e){
 return JSON.stringify({format:"winterwatch-2026",progress:v.snapshot(e)})}function wa(e,t=new Date){
 if(typeof e!="string"||e.length>Tt)throw Error("Invalid progress backup");const a=JSON.
-parse(e),n=v.restore(a?.progress);if(e!==Et(n)||!n.opened.length||n.opened.some(
+parse(e),n=v.restore(a?.progress);if(e!==St(n)||!n.opened.length||n.opened.some(
 s=>!x(s,t))||n.streak.lastDay&&n.streak.lastDay>Z(t))throw Error("Invalid progre\
-ss backup");return v.snapshot(n)}function $a(){if(!d.opened.length)return;const e=Et(
+ss backup");return v.snapshot(n)}function $a(){if(!d.opened.length)return;const e=St(
 d);Ge(new Blob([e],{type:"application/json"}),"winterwatch-2026-progress.json"),
 $("Progress backup downloaded.")}async function ka(e){const t=L;let a;try{if(e.size<
 1||e.size>Tt)throw Error("Invalid progress backup size");const r=new TextDecoder(
@@ -52,17 +52,17 @@ r.progress,v.snapshot(d)),c=v.mergeProgress(i,a),u=v.snapshot(c),p=JSON.stringif
 t?{...u,generation:t}:u);p!==r.raw&&localStorage.setItem(q,p),Ce=!1,ae({raw:p,progress:c,
 generation:t,status:"saved"},!1),s=!0})}catch{if(n()){const r=v.mergeProgress(d,
 a);ae({raw:F,progress:r,generation:t,status:"unavailable"},!1),s=!0}}C==="progre\
-ss"&&o("[data-restore-progress]")?.focus({preventScroll:!0}),$(s?E==="saved"?"Pr\
+ss"&&o("[data-restore-progress]")?.focus({preventScroll:!0}),$(s?S==="saved"?"Pr\
 ogress restored and saved in this browser.":"Progress restored for this visit. K\
 eep your backup because this browser could not save it.":"Progress changed while\
  the file was open. Choose the backup again to restore it.")}async function Aa(){
 te=!0;try{await Je(()=>{const e=ue(),t=e.generation===Number.MAX_SAFE_INTEGER?1:
 e.generation+1,a=JSON.stringify({version:3,generation:t});localStorage.setItem(q,
-a),F=a,L=t,E="ready"})}catch{E="unavailable"}finally{te=!1}}function St(){return E===
-"saved"?"Saved in this browser":E==="ready"?"Progress saves in this browser":E===
+a),F=a,L=t,S="ready"})}catch{S="unavailable"}finally{te=!1}}function Et(){return S===
+"saved"?"Saved in this browser":S==="ready"?"Progress saves in this browser":S===
 "corrupt"?"Saved progress could not be read":"Not saved · browser storage unavai\
-lable"}function Ct(){return E==="unavailable"?"This browser is not saving progre\
-ss. Allow site storage to keep it after reload.":E==="corrupt"?"The saved record\
+lable"}function Ct(){return S==="unavailable"?"This browser is not saving progre\
+ss. Allow site storage to keep it after reload.":S==="corrupt"?"The saved record\
  could not be read. New progress can be saved; Reset progress removes the unread\
 able record.":"Completed quests and decisions, reading bonuses and streak dates/\
 counts are saved only in this browser."}let d=ya(),xe=new Set(G().filter(e=>e.earned).
@@ -91,12 +91,12 @@ ne="This content has been developed using AI tools by members of the ENISA Ad Ho
 c Working Group (ARCH AHWG) to support awareness-raising and cyber hygiene initi\
 atives. It does not constitute official ENISA guidance or formal regulatory advi\
 ce.",ge="https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-\
-box";function Ea(){return`<div class="publisher-card"><img src="assets/winterwat\
+box";function Sa(){return`<div class="publisher-card"><img src="assets/winterwat\
 ch-mark.svg" alt="" width="40" height="40"><p><b>${l(ne)}</b><br><a href="${ge}"\
  target="_blank" rel="noopener noreferrer">Learn more about AR-in-a-Box →</a></p\
-></div>`}const Sa=(e=new Date)=>{const t=new Intl.DateTimeFormat("en-GB",{timeZone:"\
+></div>`}const Ea=(e=new Date)=>{const t=new Intl.DateTimeFormat("en-GB",{timeZone:"\
 Etc/GMT-1",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(e);return Object.
-fromEntries(t.map(a=>[a.type,a.value]))},se=(e=new Date)=>{const t=Sa(e);return`${t.
+fromEntries(t.map(a=>[a.type,a.value]))},se=(e=new Date)=>{const t=Ea(e);return`${t.
 year}-${t.month}-${t.day}`};let Lt=null,oe=!1;function Pt(e=new Date){const t=Object.
 fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Etc/GMT-1",year:"numeric",
 month:"2-digit",day:"2-digit"}).formatToParts(e).map(i=>[i.type,i.value])),a=Date.
@@ -130,20 +130,22 @@ nities to interrupt the chain and check whether containment is complete.",8:"Exa
 mine an impersonation attempt involving a CFO on screen. Choose an independent w\
 ay to verify the action and apply the habit at home.",9:"Explore how AI assistan\
 ce can connect attack steps. Separate evidence from assessment, join warning sig\
-nals and choose a proportionate response."};function Ia(e=new Date){const t=Le(e),
-a=t.phase==="during"?D.find(n=>n.id===t.day):null;return{...t,lesson:a,host:a?Ht[(a.
-id-1)%Ht.length]:xa,brief:a?Ra[a.id]||a.takeaway:""}}function Na(e=new Date){const t=Ia(
-e),a=t.lesson,n=(i,c)=>{const u=o(i);u&&u.textContent!==c&&(u.textContent=c)};n(
-"#adventReminderKicker",a?`DAY ${a.id} · LEARN WITH NESTOR`:t.phase==="after"?"\
-KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),n("#adventTitleMain",a?a.
-title:t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o(
-"#adventTitleAccent");s&&(s.hidden=!!a),n("#adventTitleAccent",t.phase==="after"?
-"A wiser year ahead.":"A wiser December."),n("#adventReminderBrief",a?t.brief:t.
-phase==="after"?"NESTOR is here for a refresher. Revisit any day or finish misse\
-d lessons at your own pace.":"Meet NESTOR in different forms. One guide, one use\
-ful habit and ten minutes of festive learning each day."),n("#nestorRibbonKicker",
-a?`DAY ${a.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),n("#nestorRibbonDate",a?`${a.
-id} December 2026`:"1–24 December 2026");const r=o("#adventHostImage");r&&r.getAttribute(
+nals and choose a proportionate response.",10:"See how untrusted instructions ca\
+n reach an assistant’s tools. Practise limiting permissions and protecting the b\
+oundary around sensitive actions."};function Ia(e=new Date){const t=Le(e),a=t.phase===
+"during"?D.find(n=>n.id===t.day):null;return{...t,lesson:a,host:a?Ht[(a.id-1)%Ht.
+length]:xa,brief:a?Ra[a.id]||a.takeaway:""}}function Na(e=new Date){const t=Ia(e),
+a=t.lesson,n=(i,c)=>{const u=o(i);u&&u.textContent!==c&&(u.textContent=c)};n("#a\
+dventReminderKicker",a?`DAY ${a.id} · LEARN WITH NESTOR`:t.phase==="after"?"KEE\
+P LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),n("#adventTitleMain",a?a.title:
+t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o("#adv\
+entTitleAccent");s&&(s.hidden=!!a),n("#adventTitleAccent",t.phase==="after"?"A w\
+iser year ahead.":"A wiser December."),n("#adventReminderBrief",a?t.brief:t.phase===
+"after"?"NESTOR is here for a refresher. Revisit any day or finish missed lesson\
+s at your own pace.":"Meet NESTOR in different forms. One guide, one useful habi\
+t and ten minutes of festive learning each day."),n("#nestorRibbonKicker",a?`DAY\
+ ${a.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),n("#nestorRibbonDate",a?`${a.id}\
+ December 2026`:"1–24 December 2026");const r=o("#adventHostImage");r&&r.getAttribute(
 "src")!==t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),r.setAttribute(
 "src",t.host.src),r.setAttribute("alt",t.host.alt))}function be(e=new Date){Na(e);
 const t=Pt(e),a=Math.max(0,24-d.completed.length),n=st(e),s=(u,p)=>{const h=o(u),
@@ -219,7 +221,7 @@ We();return}const e=Number(document.activeElement?.dataset?.door);P(),o("#lesson
 Dialog").open&&!x(f)?(o("#lessonDialog").close(),lt(f)):Number.isInteger(e)&&e>=
 1&&e<=24&&o(`[data-door="${e}"]`)?.focus({preventScroll:!0}),We()}function U(){return x(
 f)?!0:(o("#lessonDialog").open&&o("#lessonDialog").close(),lt(f),!1)}function ie(){
-const e=ot(),t=d.completed.length,a=St(),n=`${e.toLocaleString()} XP`,s=`${t} of\
+const e=ot(),t=d.completed.length,a=Et(),n=`${e.toLocaleString()} XP`,s=`${t} of\
  24 quests`;o("#navCount").textContent=n,o(".progress-button small").textContent=
 `${s} · ${a}`,o("#progressRing").style.setProperty("--progress",`${e/24}%`),o("\
 #progressButton").setAttribute("aria-label",`View progress: ${n}, ${s} complete`),
@@ -263,7 +265,7 @@ if(i.status==="locked")p=`<h3>A new habit awaits.</h3><p>Day ${y} opens on ${y} 
 December 2026 at 09:00 CET.</p><p id="santaCountdown" class="santa-countdown" ro\
 le="timer" aria-live="off">${l(Oe(y,n))}</p><p>Play any released door while you \
 wait.</p><button type="button" class="button button-green" data-open="${y}">Open\
-ing details for Day ${y}</button>`;else if(i.status==="reviewed"){const g=S[y].habit,
+ing details for Day ${y}</button>`;else if(i.status==="reviewed"){const g=E[y].habit,
 M=g.filter(b=>/^Do:/i.test(b)).map(b=>b.replace(/^Do:\s*/i,"")),A=g.filter(b=>/^Do not:/i.
 test(b)).map(b=>b.replace(/^Do not:\s*/i,""));p=`<h3>${l(c.short)}</h3><section \
 class="santa-habits"><h4><span aria-hidden="true">✓</span> Nice habits</h4><ul>${M.
@@ -273,7 +275,7 @@ lass="santa-signoff">Even Santa verifies twice.</p><button type="button" class="
 button button-green" data-open="${y}">Revisit Day ${y}</button>`}else{const g=i.
 status==="in-progress";p=`<h3>${l(c.short)}</h3>${g?`<p class="santa-progress">${i.
 done} of 3 decisions complete</p><progress max="3" value="${i.done}" aria-label=\
-"Day ${y} decisions complete">${i.done} of 3</progress><p>${l(E==="saved"?"Your \
+"Day ${y} decisions complete">${i.done} of 3</progress><p>${l(S==="saved"?"Your \
 progress is saved on this device.":Ct())}</p>`:"<p>This door is still ready for \
 you. Open it whenever you’re ready.</p>"}<div class="santa-waiting"><h4>Your h\
 abit recap is waiting.</h4><p>Finish the lesson to reveal its Nice habits and Na\
@@ -291,7 +293,7 @@ toggle("is-santa-selected",Number(g.dataset.chaletDay)===y);const h=o("#santaDay
 Picker");h&&(h.value=String(y)),o("#santaStatusAnnouncement").textContent=`Santa\
 ’s list: Day ${y}, ${u.toLowerCase()}.`,t&&(o(a,o("#santaListContent"))||o("#s\
 antaDayPicker"))?.focus({preventScroll:!0}),re()}function Ha(e){const t=e.contexts??
-S[e.id]?.contexts;return d.context==="all"||t?.includes(d.context)}function Wa(e){
+E[e.id]?.contexts;return d.context==="all"||t?.includes(d.context)}function Wa(e){
 return Object.fromEntries(["all",...Object.keys(nt)].map(t=>[t,e.filter(a=>t==="\
 all"||a.category===t).length]))}function P(){k();const e=D.filter(Ha);for(const[
 n,s]of Object.entries(Wa(e))){const r=o(`[data-category="${n}"] [data-category-c\
@@ -299,7 +301,7 @@ ount]`);r&&(r.textContent=n==="all"?String(s):`(${s})`)}const t=Pe();y===null&&(
 d.opened.filter(n=>x(n)).slice(-1)[0]||t.releasedThrough||1);const a=e.filter(n=>at===
 "all"||n.category===at);o("#doorsGrid").innerHTML=a.map(n=>{const s=x(n.id),r=!s,
 i=s&&d.opened.includes(n.id),c=s&&d.completed.includes(n.id),u=t.phase==="during"&&
-t.day===n.id,p=d.audience==="everyone"?S[n.id]?.role||"Upcoming door":`${d.audience}\
+t.day===n.id,p=d.audience==="everyone"?E[n.id]?.role||"Upcoming door":`${d.audience}\
  perspective`,h=c?"completed":r?"upcoming":u?"today":i?"opened":"available",g=c?
 d.readings.includes(n.id)?"Reviewed · source bonus earned":"Reviewed · lesson c\
 omplete":"Opened · lesson to finish",M=`Opens ${n.id} Dec · 09:00 CET`,A=c?"Re\
@@ -373,17 +375,17 @@ imul(t^t>>>16,73244475)>>>0,t=Math.imul(t^t>>>16,73244475)>>>0,t=(t^t>>>16)>>>0|
 1;for(let n=e-1;n>0;n--){t^=t<<13,t^=t>>>17,t^=t<<5;const s=Math.floor((t>>>0)/4294967296*
 (n+1));[a[n],a[s]]=[a[s],a[n]]}return a}function Xt(e,t){return Ue(e.options.length,
 t)}function qa(e,t){const a=Ue(e,t);return e>1&&a.every((n,s)=>n===s)&&([a[0],a[1]]=
-[a[1],a[0]]),a}function Y(e,t,a=!1){const n=`${e}-${t}`,s=S[e].steps[t];if(!_[n]){
+[a[1],a[0]]),a}function Y(e,t,a=!1){const n=`${e}-${t}`,s=E[e].steps[t];if(!_[n]){
 const r=!a&&d.solved[e]?.includes(t);_[n]={selected:[],order:s.kind==="order"?qa(
 s.items.length,e*97+t*19):[],habits:s.kind==="habits"?s.cards.map(i=>null):[],hint:!1,
 response:null,result:r?{correct:!0,earned:0,revisit:!0}:null}}return _[n]}function Va(e){
-return`<div class="framework-notes"><span>CONNECT THE LESSON</span>${S[e.id].frameworks.
+return`<div class="framework-notes"><span>CONNECT THE LESSON</span>${E[e.id].frameworks.
 map(t=>`<div><b>${m(t.source,t.code)}</b><p>${l(t.why)}</p></div>`).join("")}</d\
 iv>`}function za(e,t){if(!t.result)return"";{const a=t.result,n=a.correct?'<butt\
 on class="button button-green" data-next-stage>Continue →</button>':'<button c\
 lass="button button-green" data-retry-step>Try again →</button>';return`<div c\
 lass="decision-feedback" role="status" tabindex="-1"><p>${l(a.feedback||(a.correct?
-"Decision completed.":"Try again."))}</p>${n}</div>`}}function _a(e){const t=S[e.
+"Decision completed.":"Try again."))}</p>${n}</div>`}}function _a(e){const t=E[e.
 id],a=B(e),n=d.completed.includes(e.id),s=d.readings.includes(e.id),r=`<div clas\
 s="game-stage-track" aria-label="Daily decision progress">${t.steps.map((A,b)=>`\
 <button data-stage="${b}" ${b>v.firstUnsolved(d,e.id)?"disabled":""} class="${d.
@@ -445,7 +447,7 @@ async function Zt(e,t,a){if(!window.WINTERWATCH_GRADER)return $("Answer checking
 try{const n=await window.WINTERWATCH_GRADER(e,t,a);if(typeof n?.correct!="boolea\
 n"||typeof n.feedback!="string")throw Error();return n}catch{return $("Answer ch\
 ecking is unavailable. Please try again later."),null}}async function Kt(e){const t=D.
-find(r=>r.id===f);if(!t||w>2||!U())return;const a=S[t.id].steps[w],n=Y(t.id,w);if(n.
+find(r=>r.id===f);if(!t||w>2||!U())return;const a=E[t.id].steps[w],n=Y(t.id,w);if(n.
 result)return;const s=a.kind==="choice"?e:a.kind==="select"?n.selected:a.kind===
 "order"?n.order:n.habits;if(!(a.kind==="choice"&&(!Number.isInteger(s)||s<0||s>=
 a.options.length))){if(a.kind==="habits"&&s.some(r=>typeof r!="boolean")){$("Cla\
@@ -458,7 +460,7 @@ d,Z()),K(),I(),P(),o(".decision-feedback")?.focus({preventScroll:!0}),n.result.c
 gt("day"):n.result.earned&&$(`+${n.result.earned} XP · Decision unlocked.`)}}function Xa(){
 U()&&(w=Math.min(3,w+1),I(),o("#lessonDialog").scrollTop=0,w===3?o("[data-day-re\
 ward]")?.focus({preventScroll:!0}):o("[data-decision-title]")?.focus({preventScroll:!0}))}
-function Za(e){const t=S[e.id].reading,a=N[t.source],n=d.readings.includes(e.id);
+function Za(e){const t=E[e.id].reading,a=N[t.source],n=d.readings.includes(e.id);
 return`<section class="reading-quest ${n?"reading-won":""}"><div class="reading-\
 quest-top"><span class="reading-book" aria-hidden="true">▱</span><div><div class\
 ="lab-kicker">THE EVIDENCE BONUS · 20 XP</div><h3>${n?"One source. A little mor\
@@ -473,7 +475,7 @@ ng-feedback" role="status" tabindex="-1">${n?"✦ Evidence bonus earned. "+l(X||
 wer. Points reward the answer, not a claim that an external page was read."}</di\
 v>${n?'<button class="subtle-button" data-celebrate="reading">Replay the reading\
  celebration ✧</button>':""}</section>`}async function Ka(e){const t=D.find(s=>s.
-id===f);if(!t||!U())return;const a=S[t.id].reading;let n;{const s=L,r=await Zt(t.
+id===f);if(!t||!U())return;const a=E[t.id].reading;let n;{const s=L,r=await Zt(t.
 id,3,e);if(!r||f!==t.id||s!==L||!U())return;n=v.recordReading(d,t.id,r.correct),
 X=r.feedback}n.earned&&(K(),P()),I(),o(".reading-feedback")?.focus({preventScroll:!0}),
 n.earned&&gt("reading")}function gt(e,t=!1){if(!["day","reading"].includes(e)||(W.
@@ -487,7 +489,7 @@ g"?"▱":"✦"}<span>${e==="reading"?"A LITTLE MORE WISDOM":"DAY "+f+" PROTECTED
 s*37%90}%;--size:${14+s%4*7}px;--delay:${s%6*45}ms">${s%3===0?"✧":s%3===1?"❄":
 "✦"}</i>`).join("")}`,H(".celebration-layer").forEach(n=>n.remove()),(o("#less\
 onDialog").open?o("#lessonDialog"):document.body).append(a),setTimeout(()=>a.remove(),
-e==="reading"?2e3:2600)}function Ja(e){const t=S[e.id].legal||[];return t.length?
+e==="reading"?2e3:2600)}function Ja(e){const t=E[e.id].legal||[];return t.length?
 `<div class="legal-brief"><div class="lab-kicker">FROM THE RULE TO THE DECISION<\
 /div>${t.map(a=>`<article><b>${m(a.source,a.article)}</b><blockquote>“${l(a.excerpt)}\
 ”</blockquote><p>${l(a.meaning)}</p></article>`).join("")}<small>Short excerpt\
@@ -520,17 +522,17 @@ onsible party.</h3>${t?"":`<p>This edition has no detailed NIS2 profile for ${l(
 e.name)}. Use the official directories below to find its current authorities; no\
  national commencement or deadline is assumed.</p>`}<div class="stakeholder-card\
 s"><article><b>Cyber incident · national CSIRT / competent authority</b><p>${t?
-`${l(t.authority)}. <a href="${l(Ee(t.report))}" target="_blank" rel="noopener n\
+`${l(t.authority)}. <a href="${l(Se(t.report))}" target="_blank" rel="noopener n\
 oreferrer">${l(t.reportLabel)} ↗</a>`:`${m("csirts","Open the national CSIRT d\
 irectory")} and find ${l(e.name)}`}. Confirm the designated reporting channel, s\
 ignificance threshold and entity scope.</p></article><article><b>Personal-data b\
-reach · competent DPA</b><p>${t?`<a href="${l(Ee(t.privacy))}" target="_blank" \
+reach · competent DPA</b><p>${t?`<a href="${l(Se(t.privacy))}" target="_blank" \
 rel="noopener noreferrer">${l(t.privacyLabel)} ↗</a>`:`${m("dpas","Open the ED\
 PB authority directory")} and find ${l(e.name)}`}. Confirm competence for the co\
 ntroller and any cross-border processing; a processor informs its controller.</p\
 ></article><article><b>Financial services · sector authority</b><p>Covered finan\
 cial entities use their competent authority’s DORA process${t?.financial?` · <\
-a href="${l(Ee(t.financial))}" target="_blank" rel="noopener noreferrer">${l(t.financialLabel)}\
+a href="${l(Se(t.financial))}" target="_blank" rel="noopener noreferrer">${l(t.financialLabel)}\
  ↗</a>`:""}. Confirm the entity’s supervisor and current reporting procedure.<\
 /p></article><article><b>Connected product · manufacturer reporting</b><p>Applic\
 able manufacturers follow the ${m("cra","CRA Single Reporting Platform guidance")}\
@@ -747,7 +749,7 @@ ${e.response.map((t,a)=>`${a+1}. ${t}`).join(`
 `)}
 
 LEARNING DECISIONS
-${S[e.id].steps.map((t,a)=>`${a+1}. ${t.title}: ${t.success}`).join(`
+${E[e.id].steps.map((t,a)=>`${a+1}. ${t.title}: ${t.success}`).join(`
 `)}
 
 READ MORE
@@ -945,7 +947,7 @@ length===24,icon:"♜",art:"shield"},{id:"agent-guardian",name:"Agent guardian",
 desc:"Complete 3 AI quests",earned:t("ai")>=3,icon:"✳",art:"key"},{id:"privacy\
 -keeper",name:"Privacy keeper",desc:"Complete all 4 privacy quests",earned:t("pr\
 ivacy")>=4,icon:"◇",art:"key"},{id:"supplier-ally",name:"Supplier ally",desc:"\
-Complete 3 quests involving suppliers",earned:e.filter(a=>S[a]?.contexts.includes(
+Complete 3 quests involving suppliers",earned:e.filter(a=>E[a]?.contexts.includes(
 "supplier")).length>=3,icon:"⌘",art:"shield"},{id:"evidence-explorer",name:"Ev\
 idence explorer",desc:"Earn 6 source bonuses",earned:d.readings.length>=6,icon:"\
 ▱",art:"mug"},{id:"deep-reader",name:"Deep reader",desc:"Earn all 24 source bo\
@@ -971,7 +973,7 @@ c);const u=document.createElement("p");u.textContent=a.length>1?`Plus ${a.length
 append(u),n.append(s),H(".celebration-layer").forEach(p=>p.remove()),(o("#lesson\
 Dialog").open?o("#lessonDialog"):o("#infoDialog").open?o("#infoDialog"):document.
 body).append(n),setTimeout(()=>n.remove(),2600)}function ra(){le("Your progress.",
-St(),`<div class="progress-stats"><div class="progress-stat"><strong>${ot().toLocaleString()}\
+Et(),`<div class="progress-stats"><div class="progress-stat"><strong>${ot().toLocaleString()}\
 </strong><span>of 2,400 XP</span></div><div class="progress-stat"><strong>${d.completed.
 length}<small>/24</small></strong><span>quests complete</span></div><div class="\
 progress-stat"><strong>${d.readings.length}<small>/24</small></strong><span>sour\
@@ -983,7 +985,7 @@ ing days begin at 09:00 CET. Best streak: <b>${d.streak.best} day${d.streak.best
 le="width:${ot()/24}%"></span></div><p class="reading-progress">${Object.values(
 d.solved).reduce((e,t)=>e+t.length,0)} / 72 decision rounds resolved</p><h3>A ma\
 ntelpiece of milestones.</h3><p>${G().filter(e=>e.earned).length} of ${G().length}\
- badges unlocked. ${E==="unavailable"?"Browser storage must be available to keep\
+ badges unlocked. ${S==="unavailable"?"Browser storage must be available to keep\
  earned badges.":"Milestones stay earned when you return."}</p><div class="badge\
 s-grid">${G().map(e=>`<article class="badge ${e.earned?"earned":""}"><span class\
 ="badge-art" aria-hidden="true">${Oa(e.art)}</span><b>${l(e.name)}</b><small>${e.
@@ -1038,7 +1040,7 @@ en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection"
 privacy-statement" target="_blank" rel="noopener noreferrer">GitHub privacy stat\
 ement ↗</a></p>
       <div class="guide-actions"><button class="subtle-button" data-guide>Field \
-guide →</button></div>${Ea()}`)}function gn(){const e=["BEGIN:VCALENDAR","VERS\
+guide →</button></div>${Sa()}`)}function gn(){const e=["BEGIN:VCALENDAR","VERS\
 ION:2.0","PRODID:-//Winterwatch//2026 milestones//EN","CALSCALE:GREGORIAN"],t=s=>s.
 replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;"),
 a=de.find(s=>s.id===d.country),n=[...At.map(s=>({...s,scope:"EU"})),...(a?.milestones||
@@ -1210,10 +1212,10 @@ t read this text. Please try again or use a screen reader."))};try{n.speak(h)}ca
 k(),Ae(a,"Read aloud is unavailable on this device.")}};u()}function Dn(e,t){if(t.
 id==="doorLockListen"){De(ee(o(".door-lock-banner")),"lock-"+e,t);return}const a=o(
 `[data-door="${e}"]`);a&&De("Day "+ee(a).replace(/^0(?=\d\b)/,""),"door-"+e,t)}function Tn(e){
-De(ee(o(".santa-scroll")),"santa-"+y+"-"+Ie,e)}function En(e){if(!o("#lessonDial\
+De(ee(o(".santa-scroll")),"santa-"+y+"-"+Ie,e)}function Sn(e){if(!o("#lessonDial\
 og").open||!U())return;const t=e.classList.contains("briefing-listen"),a=o("#les\
 sonPanel"),n=t?ee(a):ee(o("#lessonContent .modal-heading"),o('#lessonContent [ar\
-ia-selected="true"]'),a);De(n,(t?"briefing-":"panel-")+f+"-"+R,e)}function Sn(e){
+ia-selected="true"]'),a);De(n,(t?"briefing-":"panel-")+f+"-"+R,e)}function En(e){
 const t=e.dataset.listenMessage,a=t==="advent"?ee(o("#adventWelcomeCopy"),o(".ne\
 stor-day-ribbon")):ee(o(t==="welcome"?"#welcomeDialog .holiday-copy":"#holidayDi\
 alog .holiday-copy"));De(a,"message-"+t,e)}function j(e=!1){const t={textSize:Ve,
@@ -1244,9 +1246,9 @@ async e=>{Ze&&e.target.closest("#lessonPanel summary")&&k();const t=e.target.clo
 if(t.hasAttribute("data-accessibility")){xn();return}if(t.hasAttribute("data-res\
 et-accessibility")){Cn();return}if(t.hasAttribute("data-close-accessibility")){o(
 "#accessibilityDialog").close();return}if(t.hasAttribute("data-listen-message")){
-Sn(t);return}if(t.hasAttribute("data-listen-santa")){Tn(t);return}if(t.hasAttribute(
+En(t);return}if(t.hasAttribute("data-listen-santa")){Tn(t);return}if(t.hasAttribute(
 "data-listen")){Dn(Number(t.dataset.listen),t);return}if(t.hasAttribute("data-li\
-sten-panel")){En(t);return}if(t.closest?.("#lessonDialog")&&!t.hasAttribute("dat\
+sten-panel")){Sn(t);return}if(t.closest?.("#lessonDialog")&&!t.hasAttribute("dat\
 a-close")&&!U()){e.preventDefault();return}if(t.closest?.("#mainNav")&&t.getAttribute(
 "href")==="#calendar"){e.preventDefault(),Rt();return}if(t.hasAttribute("data-cl\
 ose-door-lock")){o("#doorLockDialog").close();return}if(t.hasAttribute("data-clo\
@@ -1255,7 +1257,7 @@ elcome")){o("#welcomeDialog").close();return}if(t.hasAttribute("data-welcome-sta
 rt")){o("#welcomeDialog").close(),J(1);return}if(t.hasAttribute("data-holiday-gr\
 eeting")){ht();return}if(t.id==="menuToggle"){he(o("#menuToggle").getAttribute("\
 aria-expanded")!=="true");return}if(t.hasAttribute("data-game-choice")){Kt(Number(
-t.dataset.gameChoice));return}if(t.hasAttribute("data-evidence-option")){const a=S[f]?.
+t.dataset.gameChoice));return}if(t.hasAttribute("data-evidence-option")){const a=E[f]?.
 steps[w],n=Number(t.dataset.evidenceOption);if(a?.kind!=="select"||!Number.isInteger(
 n)||n<0||n>=a.options.length)return;const s=Y(f,w);if(s.result)return;s.selected=
 s.selected.includes(n)?s.selected.filter(r=>r!==n):[...s.selected,n],I(),o(`[dat\
@@ -1265,7 +1267,7 @@ orderDirection),r=n+s;if(a.result||!Number.isInteger(n)||![-1,1].includes(s)||n<
 0||n>=a.order.length||r<0||r>=a.order.length)return;[a.order[n],a.order[r]]=[a.order[r],
 a.order[n]],I(),o(`[data-order-from="${r}"]:not(:disabled)`)?.focus({preventScroll:!0});
 return}if(t.hasAttribute("data-habit-index")){const a=Number(t.dataset.habitIndex),
-n=S[f]?.steps[w];if(n?.kind!=="habits"||!Number.isInteger(a)||a<0||a>=n.cards.length||
+n=E[f]?.steps[w];if(n?.kind!=="habits"||!Number.isInteger(a)||a<0||a>=n.cards.length||
 !["do","avoid"].includes(t.dataset.habitValue))return;const s=Y(f,w);if(s.result)
 return;s.habits[a]=t.dataset.habitValue==="do",I(),o(`[data-habit-index="${a}"][\
 data-habit-value="${t.dataset.habitValue}"]`)?.focus({preventScroll:!0});return}
@@ -1315,9 +1317,9 @@ if(t.hasAttribute("data-restore-progress")&&C==="progress"){o("#progressBackupFi
 le").click();return}if(t.hasAttribute("data-reset-progress")){pn();return}if(t.hasAttribute(
 "data-cancel-reset")){C==="reset-confirm"&&o("#infoDialog").close();return}if(t.
 hasAttribute("data-confirm-reset")){if(te||!o("#infoDialog").open||C!=="reset-co\
-nfirm")return;await Aa();const{audience:a,country:n,context:s,ambience:r}=d;d={...Se(),
+nfirm")return;await Aa();const{audience:a,country:n,context:s,ambience:r}=d;d={...Ee(),
 audience:a,country:n,context:s,ambience:r},_={},X=null,clearTimeout(pe),W=[],xe=
-new Set,ie(),P(),Ke(),o("#infoDialog").close(),$(E==="unavailable"?"Progress res\
+new Set,ie(),P(),Ke(),o("#infoDialog").close(),$(S==="unavailable"?"Progress res\
 et in this page; check browser storage to clear the saved record.":"Saved progre\
 ss cleared. A fresh December awaits.");return}if(t.dataset.clockAnswer){o("#cloc\
 kFeedback").textContent=t.dataset.clockAnswer==="right"?"✓ Correct: 9 November 2\

@@ -47,4 +47,8 @@ through an established independent contact route."},"9":{"artwork":"agent-bounda
 ry","caption":"An agent can connect many steps quickly. Limit its authority and \
 connect your own detection signals.","risk":"Fast action chains cross service bo\
 undaries.","signal":"Related discovery, credential access and export.","action":"\
-Correlate evidence and suspend compromised identities."}};
+Correlate evidence and suspend compromised identities."},"10":{"artwork":"agent-\
+boundary","caption":"Untrusted instructions should not gain the power of trusted\
+ tools. Enforce the boundary outside the prompt.","risk":"Untrusted context reac\
+hes overpowered tools.","signal":"Sensitive file access and unapproved egress.",
+"action":"Restrict workspace, tools and outbound access."}};
