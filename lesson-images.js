@@ -51,4 +51,8 @@ Correlate evidence and suspend compromised identities."},"10":{"artwork":"agent-
 boundary","caption":"Untrusted instructions should not gain the power of trusted\
  tools. Enforce the boundary outside the prompt.","risk":"Untrusted context reac\
 hes overpowered tools.","signal":"Sensitive file access and unapproved egress.",
-"action":"Restrict workspace, tools and outbound access."}};
+"action":"Restrict workspace, tools and outbound access."},"11":{"artwork":"iden\
+tity","caption":"The fictional applicant’s identity story needs independent evid\
+ence, not only a realistic image.","risk":"Synthetic identity material passes a \
+surface check.","signal":"Conflicting identity, device and account behaviour.","\
+action":"Use proportionate enhanced verification and review."}};

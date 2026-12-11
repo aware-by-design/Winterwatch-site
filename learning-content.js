@@ -549,4 +549,58 @@ mjbu/fYq"]}},"frameworks":[{"code":"OWASP LLM01 · prompt injection","source":"o
 waspPrompt","why":"Treat external content as untrusted."},{"code":"OWASP LLM06 ·\
  excessive agency","source":"owaspAgency","why":"Reduce functions, permissions a\
 nd autonomy."}],"habit":["Do: give an assistant the smallest useful toolset.","D\
-o not: confuse a persuasive answer with authorisation."]}};
+o not: confuse a persuasive answer with authorisation."]},"11":{"role":"Financia\
+l customer and onboarding team","contexts":["finance","customer","work"],"setup":"\
+FinCEN’s alert describes institutions seeing suspected deepfake identity materia\
+l. The applicant in this learning scenario is fictional: the document looks poli\
+shed, while device and transaction signals do not fit the claimed story. US repo\
+rting rules are not EU rules.","steps":[{"kind":"select","title":"Choose signals\
+ to investigate together","body":"Which evidence helps assess the application?",
+"hint":"Combine identity, context and behaviour.","options":[{"text":"Device / g\
+eography and subsequent account behaviour."},{"text":"Document consistency and i\
+ndependent verification results."},{"text":"Let one successful automated KYC res\
+ult close every remaining anomaly without review."},{"text":"Only whether a deep\
+fake detector returns “safe”."}],"sealed":{"salt":"LvRsVfndPEgrZz4wyrDLMw==",
+"boxes":["YXoIPPvENif5LgvOrIeQsbMyW16Gn7Z5nZp4GZFEHb54VjaGIBE0GLkkofOIQ+owdA+Sat\
+UaTVAs68G79wCsGhjJuiQ6t3ytnVIG21JUozvbAlomnODxFI/cGH44G+uQhtvGhChq9PPMLUEC2zosTz\
+7FO7QCcko1bPHEf1TQtCXPAzKYQb4iN+WlGdPDBalgh0wWxqztbzYNiH/2n7Q5zB8if47RwjBJ0NzyNg\
+=="]}},{"kind":"choice","title":"Choose a fair and defensible next step","body":"\
+The evidence conflicts, but no single signal proves fraud.","hint":"Neither blin\
+d trust nor unsupported accusation is an investigation.","options":[{"text":"App\
+rove solely because the portrait looks realistic."},{"text":"Reject the applican\
+t automatically using only the deepfake detector score."},{"text":"Use proportio\
+nate enhanced verification and trained review."}],"sealed":{"salt":"xlMznGbXFVU0\
+WpBnVPeTqg==","boxes":["lWS7SD5XGDVy0pHzI4fyKxcE0FsT1uPA3H6dFRl1W1ZHF5Zam3ZkcsmE\
+J6LWu4e+uGvi2Q68rw5kR8Z2rNATbhfZBxS+PZxNf8WHza0B98GEaf48DjjuwQAVGwDeee5zY70uQ4N8\
+FwRGsjLV+nSq+eqXS9vkkQLQpOtq/i4LbQiDY9iDs6/WqLYwrZU9cI503AZs4pLhWP3+nOoG174fl39H\
+8Z5kx+UXpw==","C0OoKdzDky/fTu0Ydh6sH12fPErS9xH+T1LQVH0kJWZDcnWEJr/XnWwaNFZgVZ2PE\
+SWs3B/ROP7ucUMrL30gzAYgj+dknH9RDDmkIblhDB1i2yneGsEMjqDNc7M3xRT6/eCjkjdwZIhfLR0Dv\
+muXloAF9AnK3ad2/hGDLYurosnZd/6R+4pnj+tBvdyCzTUo2ijgGHub1Z0YagxVZLo7gO3RxoDkMRrB6\
+w==","A3TNkSZRZV58La6hDJ12bO2TSepBxe1+mpGOkbjg+gQskayosIH2oLNn8qulA9ECfcvV2mB78y\
+GhWK/YtFx/Gyp1NoH25D1c/6OlumvxuemptZr72i8hl+tWBBp3xhwhWHMc8CuRIrK+oML0WQfDvwhs90\
+X6DHOavj/rFfa2FyrikwyHgFevTqkurG/HHXvDOp/SOzMiDqwcEYMjMFUuPxztkAT0DTadhA=="]}},{
+"kind":"habits","title":"Protect your own identity","body":"Classify the custome\
+r habits.","hint":"Protect the material that can be reused against you.","cards":[
+{"text":"Report suspected impersonation through the provider’s established chann\
+el."},{"text":"Send a passport photo to an unsolicited support account."},{"text":"\
+Upload identity documents only through a verified, necessary service process."}],
+"sealed":{"salt":"XhgBzwG9mqEgjOhwE9dTKw==","boxes":["a7PlM+iU/q9ozBqJYH1ozzHJ1H\
+4TPTF+aJjcAuZtN1nUKj3rZ5KbNY6x1Zx0jXFthE8+ySmgB2c826RAP8u0ECWvAb4iAyEzhsWUw/TJQC\
+jefyUQ1t9sb4v0+VJW14LRhW6R1ssJebbNBYdyJphd3g0sx47q5+1WOW1p8KZsZyZpFxen"]}}],"rea\
+ding":{"question":"What does the alert say about one red flag?","source":"fincen",
+"locator":"Red flags, pp. 4–6","options":[{"text":"No single red flag necessar\
+ily establishes suspicious activity."},{"text":"One imperfect video proves a cri\
+me."},{"text":"The alert creates a universal EU filing deadline."}],"sealed":{"s\
+alt":"GEhAotwx7MIJ8Z8kZMc0AQ==","boxes":["rsSU4hfAU63+Fw+YhpslXn5yAiNODOB4IRAd3o\
+ZHwH6HDnS0UjY1KEyjZYvoPuAkh5wTBEbwmiXGwafVM8Zjq9hH4VfQiJGJsE1ebgpW5qS5Ydg36qdzN+\
+n5fFSX+NwodMwoYxnQUl3wbSxEtUdVaqbZEFLtp/FW4fp014Hl3+WzRSLoSidrz2G3yg==","I62VDYi\
+ICeSLBFhw+9VgjcovgH29q1nUd+R4GXEM31X/tNoxZqWSxvIcbXa7MssAVexpTbhwGWIo5jzoy3Ksiu/\
+8z/+R/qPxDVHe6kbKLzd+Jm+JVqTqDcEOkQjOwr2RycwROCnCxYAApks23aWRkiTcH3oxGd0iQ8F0HoV\
+dwwLrtn8UBWPfUXob8A==","+MrmX4AkuQ177v7+/5c38KXJexP8fH9NGsACxZvJhiNpXLyIjEBFVmwi\
+7M8AWlAX7lr/wbnZERiJguudkeaAhV1yQUoxf9j1UeerItZ+gKCYqsqnY1Osb/A1UTt8bIc/0zC7Boaz\
+NzaCBNg+sjPPK0/1+lt20Lh1VFu4uPXahi90vShw61n0AxfGsQ=="]}},"frameworks":[{"code":"\
+NIST · Detect / Respond","source":"nistIR","why":"Connect evidence and follow a\
+n accountable review process."},{"code":"Regulator-observed typology","source":"\
+fincen","why":"The applicant scenario is fictional; the risk patterns come from \
+the official alert."}],"habit":["Do: verify who is requesting identity material.",
+"Do not: send sensitive documents through an unsolicited link."]}};
