@@ -603,4 +603,113 @@ NIST · Detect / Respond","source":"nistIR","why":"Connect evidence and follow a
 n accountable review process."},{"code":"Regulator-observed typology","source":"\
 fincen","why":"The applicant scenario is fictional; the risk patterns come from \
 the official alert."}],"habit":["Do: verify who is requesting identity material.",
-"Do not: send sensitive documents through an unsolicited link."]}};
+"Do not: send sensitive documents through an unsolicited link."]},"12":{"role":"\
+Everyone · home, study and work","contexts":["home","work","customer"],"setup":"\
+You want an AI assistant to help with a customer email, a family medical note or\
+ a school task. Useful assistance starts with choosing the right data and checki\
+ng the result.","steps":[{"kind":"habits","title":"Pause before you paste","body":"\
+Choose do or do not for each habit.","hint":"Convenience does not decide the dat\
+a boundary.","cards":[{"text":"Check important claims against the original sourc\
+e."},{"text":"Paste a customer list into any free tool because it is convenient."},
+{"text":"Remove identifiers that the task does not need."}],"sealed":{"salt":"5B\
+dHiM/wiLyuHU2a+anOjw==","boxes":["Bx3p7F4fuHttjibHBmMUqCp5msPKH0VqgqAIZ0l7wWihdi\
+xOjcsljhONum8BvLmbueGDW0EmkLlRt+w+qnmI7mFqrAfeZeLpXrBwIbIQViUQ9cnLHtKUIRn1POupQf\
+nc5FE+TVJzs/SfdOVpr0CeTe5bhC3fgCyyz5DIimm7V62Tm/6a"]}},{"kind":"select","title":"\
+Check the output","body":"Which checks matter before using an answer?","hint":"V\
+erify content and consequences.","options":[{"text":"A recent publication date p\
+roves that every conclusion in the answer is reliable."},{"text":"Could the outp\
+ut disclose personal or confidential information?"},{"text":"Does it sound confi\
+dent enough to skip review?"},{"text":"Does the linked source exist and support \
+the claim?"}],"sealed":{"salt":"9vgW0PQk0uLO7SJt5aUE8g==","boxes":["WCBWau7/Hpaw\
+87loYhHnuWWbKGdSFz133AQI2B0iw6Ueji3TQe47aoRlwYqK1nS+DtYvyZY8bsA+ughOOE25+PFVk0/z\
+JYNB7DYTKv5csgiFkXZhSqkyB0+3I1n7hVPqKs9IInrf2Lu3sPiGO1FsBff5UJ944e6HPMU9jNxlxmQR\
+CSZgjbE/MeAvQ/HGix6dMU/5cMn9t9PAEbptHam3QiS9IsC3jG1nQLD9FA=="]}},{"kind":"choice",
+"title":"Choose a safe family-photo habit","body":"You want to share an AI-edite\
+d photo of other people.","hint":"Think about the people represented in the outp\
+ut.","options":[{"text":"Assume AI editing removes every privacy concern."},{"te\
+xt":"Consider consent, context, audience and unnecessary identifying details."},
+{"text":"Share the edited image in the usual group without reconsidering its aud\
+ience, metadata or consent."}],"sealed":{"salt":"iITqLrwQrENXvUaKrSdK5g==","boxe\
+s":["wM1hXm841kKXlAY5hOKc6C5wxjkeSX4AZ83VROTNSDbE5tMXfRU0Y1Z6z2+dEV/kKlDVaX8grli\
+m3ZXIq4doWrkhbybsDwNRtl7Ub6MEP9mim35eBZ8ZAmI+jfpwRSaUaf45RuaPj4+82F+I3/VyBdCPoCf\
+7oDJzo/maTir9vk2w34e1OThVyMZPNEJPkq0iWwbDP25y9tprpDMGeA==","eodVKHQ8ZrS2uMHIIBmS\
+QUjcphWIt+bDCdlqFeYaQsb0G4g/DhoO8jjOHL0N9RTE8yeEx8VWhesKP+IsM0ldzvbA/DF1bE6B9cgz\
+yCd8xPV6s+XVsEP0ithjzM7o4tnWt7lSPP85BVArEbcVwRc4fsDzkXGn9rkn0iAjclyBSvIGjlWk2nCJ\
+TRqhAUMf+nvXEa8ZDZlnK1JhGxqWFA==","H7GhbvqDtxHF6k0llOUxZtgvIUHOWGkN5QsO9x6Na3p4c\
+vlEDkmw4+Tjyo9NW8UnE1MAR+lAjK78IdQCdSv82iXVl+GzpFzcBWskue7P1omrWJSCLRF5qtYYrlIaW\
+wRpS25uAawcL3883opEAPV+WJ6WepOHmQFt6Yx964zDy6T6byhOgYTU1n0+B8ahZQoAo5zvYP2ZAU0Pb\
+T6VFQ=="]}}],"reading":{"question":"Which pair of checks addresses both risks?",
+"source":"genai","locator":"Data privacy and confabulation risks","options":[{"t\
+ext":"Add a festive border to the response."},{"text":"Minimise sensitive input \
+and verify important output."},{"text":"Use more personal data and trust a confi\
+dent tone."}],"sealed":{"salt":"F5yrkp7TFTFP8hyXY3uG7g==","boxes":["V+ATi4IHSasW\
+IUB4AoyDZStL2LRB9brsfEKFhEHWvHFq2A0U7KVIAUjvmlkMr+01qqU1uGik1YC5Kty7/FzpTzC67R4k\
+b2Nd/UKfRm1pxy30xYEke1ynN24YlGITMsZCt0reRzKm+7oeNodYuHBv","fVoqQGvmSc4RsurXHryCm\
+RzDUBphmYd8gMzvQ6UUbaOaL/e9qeY5zag7sJdLl+zfSJAVYVmusjSS2/bqUX1at7ecbEO8QdvAkaHWh\
+4JbjRNTOi1cNx+hhJxTsPCc/crglmxAINRVWhnTwYJDAP2m","S5+0MsqcPGoFcJDtoQy0HEk9YuaoH0\
+XAckjJh1US1C2mrAzjBwDok1uK0zOx4Rp4tynos+xYxQ+FCWDnGekh/69LD6gFUSQvKPOrs1kd86zgnn\
+Lk5leLW/EaOd8huV8xqMe26UNb9ieuiwQpsPge"]}},"frameworks":[{"code":"NIST AI RMF · \
+Map / Measure / Manage","source":"rmf","why":"Assess context, verify performance\
+ and manage the consequence."},{"code":"GDPR · Article 5 principles where applic\
+able","source":"gdpr","why":"Necessity, purpose and safeguards belong in the wor\
+k-data decision."}],"habit":["Do: minimise, verify and choose your audience.","D\
+o not: put secrets into prompts or publish unreviewed output."]},"13":{"role":"C\
+ustomer controller · supplier processor","contexts":["customer","supplier","wor\
+k"],"setup":"A supplier reports that customer support records may have been acce\
+ssed. You are the controller’s incident lead. Security is still investigating, a\
+nd the privacy lead needs a factual awareness assessment.","steps":[{"kind":"cho\
+ice","title":"Who must hear about this now?","body":"The processor says it will \
+wait for a complete forensic report.","hint":"Separate processor escalation from\
+ controller notification.","options":[{"text":"Only the supplier’s account manag\
+er needs the information."},{"text":"The processor always has a 72-hour period b\
+efore contacting the customer."},{"text":"The processor should inform the contro\
+ller without undue delay and assist."}],"sealed":{"salt":"TqJ1KyTg4r1hZWN7pUPyVw\
+==","boxes":["/yDo8p3ONiGqQibz3Z7PsFmPT8NpbetAzxltPUFgnQwZoDoQ4wo1xzDgNko/JcLs30\
+2OidWbtbcAhytZmehIeXKkmbmTZO6B2A647I4AzBTK5txkt6jst4Zq71KmP95MeeqwJPQ2Hygsh1mfLy\
+tfmu2PISppseqfpccsL6HkHpYgLe3cCjBk","nL7RiLKnL1jLt51PoWSQ61CdPZQ1jwEv2kbpqD96Xui\
+l8A+SahP9Xr6VCAhmjgPoMxR610BNaIo57nQlPIcFH805oHlKsogKN8KxvxQj7jOyI2XA2G6xT1OC222\
+1pjM0OqPLFHNgaUCyfa9v1y3Dad+iGFY07ekDYQHp+iPYwsvftG0NYHmU","OoDLrrggf9rsFEYPKTCC\
+jqg6VFBoDL48wYG3JlPu/KbV6/glITu+IoUFF7Bs+NGp3e+N+x50VQ3AVSf0RkY3d7U1qwWYFoMFw62Q\
+nS4V5FdUNj0Xkl4z9BGQiBBqCUQ9Nx+y1lLfON/akYDSEFAYE6Lz8Ewal56agRbLvL82ZCjAkr9oqLMW"]}},
+{"kind":"order","title":"Build the reporting record","body":"Order these steps i\
+n this fictional, already-reportable breach workflow. Urgent protective action a\
+nd individual communication can run in parallel.","hint":"The investigation does\
+ not have to finish before the notification decision.","items":[{"text":"Assess \
+people’s risk, roles, competent authority and required communications."},{"tex\
+t":"Provide phased information and document mitigation and decisions."},{"text":"\
+Provide the required initial authority notification without undue delay."},{"tex\
+t":"Record facts and when the controller became aware."}],"sealed":{"salt":"hvBz\
+r0OeEA8p+lUDIDY73g==","boxes":["D4qEBxq5UjZAnoc7xAhAoAgzkvJD/YLKRQp/bVTVnVy1WaKB\
+vAZ3mcEAa6HzMFmYVImFo65MhnB2TSmgr3p4EIw5YdJNy2KN9tkWU5qAAV2E4Ch1wC5bicnPlPV+5Kfv\
+fzefE7r3LzV1zKXAmJvOxZEiH/ihHE9uTz36AIFDQfMds/5HnROiePpSS8pWUKwsEjS0ZVxssiQjEeE="]}},
+{"kind":"select","title":"Prepare useful notification content","body":"Choose re\
+levant information.","hint":"Report facts and consequences through secure channe\
+ls.","options":[{"text":"Contact point and a clear explanation of what is still \
+unknown."},{"text":"Nature, affected data / people, likely consequences and miti\
+gation."},{"text":"Wait for exact final counts before sending the first required\
+ notification."}],"sealed":{"salt":"b9iyFkCM7DA01UhsPpZCUg==","boxes":["EaarhrVo\
+/svHy67aQgPGYShNo0QMGrsP6zM21S6KBn4Ti4QOTmFsaMLwwtq8CVO9FxyDs6zYiYDsBQBC/cTu0qmP\
+D8SVRAoLb0/aLosHImI1PFYQJbseCbIIryK4WXYWa9f0HS5z6zRoaEwYiqq3H5ZcgnxTbP3CViGlH11q\
+TCp3K+FbSNBrlrD5Wal1sfAqSLt4+a80EpVCXe4mcsuwy1WAmpu2oWKDmxR9Pw=="]}}],"reading":{
+"question":"Which statement correctly separates the two duties?","source":"gdpr",
+"locator":"Articles 33(1)–(5) and 34","options":[{"text":"Affected people alwa\
+ys wait for the authority’s final report."},{"text":"Authority notification an\
+d high-risk individual communication have different conditions."},{"text":"Every\
+ security alert must be reported to every DPA."}],"sealed":{"salt":"tCz7DyqoMcC2\
+P5LYVOIW4A==","boxes":["CDUkdRsCOup9+091bZ6tnQ/kBePKLpeGzuIpgztCtnv9UuqahUrHGp3i\
+OsQbRwqxA9y9P3bapA4WoduG1M8D8gP6MLR4Q35p8bJdLymK6g5Uu9oja9vltZIQweKGpCoEjIJJUn60\
+xeWvCW8wG5OkW2wcn+Z81IOfUFD1c6M+CzYX","ai3EahfTBnJQsOJ4AokkN9iiqIAck/cGResymUHoq\
+gLqEtWffjSLYqZvGGrq0Gb2pv62rUnZH7qt4tWGkjaQUfxml+mSH4sUknKdqQURPIr9gYUnEJAVPhUie\
+A3HKQ7nwdmbm0fyZiO9If37/3DeaZrUn5fknDmmx/Y5H5NB6x5j","GZ7eEp0kUf88aA78/cRKMLQ9a9\
+Gl3Ze1H7/jCsvFyK5rzzUBA3AS5JIoZzRD0C0SMtDMlHXtKEPKW4vRHmW6wjoA5U0F02qk+V6GKrehkN\
+09ngZvSUknTYsf4E929Bvv687Z39Zq3bWSFbemSMSkksjBhlaU23X3K/+eFbHEJ4SS"]}},"framewor\
+ks":[{"code":"GDPR · Articles 28, 33 and 34","source":"gdpr","why":"Allocate co\
+ntroller / processor duties and assess people’s risk."},{"code":"NIST · Respon\
+d","source":"nistIR","why":"Maintain a factual incident record and coordinated c\
+ommunications."}],"habit":["Do: record awareness and uncertainties.","Do not: co\
+nfuse a reporting maximum with permission to wait."],"legal":[{"source":"gdpr","\
+article":"GDPR Article 33(1)","excerpt":"not later than 72 hours","meaning":"Rea\
+d with awareness, feasibility, without undue delay, the risk exception and the r\
+equired explanation of delay."},{"source":"gdpr","article":"GDPR Article 34(1)",
+"excerpt":"without undue delay","meaning":"Assess high-risk communication to aff\
+ected people separately, including the Article 34 exceptions."}]}};
