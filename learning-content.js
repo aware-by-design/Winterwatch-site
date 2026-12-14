@@ -712,4 +712,66 @@ article":"GDPR Article 33(1)","excerpt":"not later than 72 hours","meaning":"Rea
 d with awareness, feasibility, without undue delay, the risk exception and the r\
 equired explanation of delay."},{"source":"gdpr","article":"GDPR Article 34(1)",
 "excerpt":"without undue delay","meaning":"Assess high-risk communication to aff\
-ected people separately, including the Article 34 exceptions."}]}};
+ected people separately, including the Article 34 exceptions."}]},"14":{"role":"\
+Business owner · EU operations","contexts":["customer","supplier","work"],"setu\
+p":"Your organisation works in several EU countries. A colleague copied one NIS2\
+ date from an old slide deck and proposes one universal reporting address.","ste\
+ps":[{"kind":"choice","title":"Choose the first scope check","body":"Which appro\
+ach avoids an unreliable compliance plan?","hint":"The EU directive and national\
+ law are related but not identical.","options":[{"text":"Assume every customer a\
+nd supplier has identical obligations."},{"text":"Identify the entity, sector, n\
+ational law, authority and sector-specific regime."},{"text":"Treat every draft \
+national bill as already binding."}],"sealed":{"salt":"WtCqtl7cxmEMjeJJZdrouw==",
+"boxes":["HL2ET13SxNDRMLgp1pl5oPQl9R3ZkcYQDUlfA6+tJQonoJmvfAu/XLffDhn+PDGWQO1U1L\
+3ZEyc5UBXDu8kIXXgUaB7brxdYGlVNsJxe3sTzmHTkgBaB86eAKNPlbFpTaI7lTRl0fbnCLZLeFahJVX\
+Ht8HUdr5zVzWiKK3u0xqmq+iq7Zg==","hwihjRSPKayvnLncDWCvTnWUTZno2nboREJqRxqfB+Z+gXQ\
+JN8my6uogcKvLv85vT1mkgeNkIvaS1/Aj826SRfi2aEQzBFXGdJDjvIUnfmMvN83/OP289ce6Re3L+dc\
+yJHj3HUeRWmRKTUB60MtVfbvV+DnkkCZANI6kOVh09+TbBgp0VA==","MKws/jlt0Nycf+1jvCAP1gwa\
+pRxe7+BXmN8NRM3rV77SjzAXj70nlEg1CFdmYc6hSeiY1AWEpfbDE/FH0BJX8x4ci9ILKuR6ep323xC4\
+h6rzshGOVqZ9a54dNMItDLUMdypiWSAumcUmEQo0Mp96GqeErUCLrNXc3SUxHe9ST0tMO+c0Kg=="]}},
+{"kind":"select","title":"Read country information carefully","body":"Which stat\
+ements fit the dated country notes?","hint":"Use the source date and the legal s\
+tatus together.","options":[{"text":"A trade newsletter’s target date is suffici\
+ent evidence of national commencement."},{"text":"Germany and the Netherlands ha\
+ve commencement dates established by enacted law."},{"text":"Recent French and I\
+rish materials describe legislation still pending."},{"text":"The original EU tr\
+ansposition deadline proves every country transposed the directive on time."}],"\
+sealed":{"salt":"RJlozEniIsdgOMVEZUuJow==","boxes":["2RhFQe+7YlnLcEgdtjRP/TxQ6ZU\
+p9k0nO4afiFjhJ8HIK5nQkZlvogI+DuWs8Ngu2GWFvyHgol77HmXMtM4awu7Sf65tnvhGB/iREuPNnbF\
+3AISi6RcrpW+Nl2hy73FuTtEX2HvubKZTrEkvSL96IQssvtnL94tjXUjvoaSPG3RgXd2hXhMLyW/3NgV\
+YLVqWSyinIlt2Kl40YhsBNkBclPTvc5UAP1P14ZtWwA=="]}},{"kind":"choice","title":"A si\
+gnificant incident is suspected","body":"What belongs in the response?","hint":"\
+Use the country explorer and check the entity’s actual obligations.","options":[
+{"text":"Assess the national threshold, record awareness and activate the verifi\
+ed reporting route."},{"text":"Send the supplier’s summary to one authority and \
+assume this settles every applicable notification."},{"text":"Wait 72 hours befo\
+re telling the internal incident lead."}],"sealed":{"salt":"SKOPHf3bQfsCNSu3quem\
+ew==","boxes":["BEG/u/EQfEzxQMo2pud3kEoinbv5JDv7w41oDVtQ3uQUZeSWBPJ6lTFK2NCJhE87\
+6v84qOM+/LSvutQZ+42siThprOEA+rfiO+lLiqsGr/13c2e9TgGAgtE2mZ/IDilNm8Rt69jni+YBEYHo\
+J4pIks8GdW/FXmbgxSCl5o8UpXjdrr7bSqQKCGtBc4g9+p2jVey5z+kulP+TGgmOW3zMT8dDKR2hnwk=",
+"/ft2tG9b25qv4Dj0pG1o2FibRmCd5J3BLUFsZzc+erkngVwWUMOmlM4fwPWq4VxdQXwKKOD5r+gxqz+\
+odbRNSHOQEw1DfBHpXuEdw2yPCS8meicmpUH6yZlggePya21skoHQODmHdCJnicpQMYPH17PV6/NzpUQ\
++iiPEbQzvdjcBlYjLTZgQsH3/1GMGZQPUYPeIAC+SsKLR8bizXxsINRFYVEktBHQ=","SxaUY4cmgOZi\
+N7nWADxna8KjiB9do1/AYNyGhXHeu7gQLQ82HQITReDj4qOoKHXmXkEMvMN5jELV/oNKfkvIBwcOAxtH\
+hlOGhQ8s99sN2NGT9V61qBYprmhi7CPJOwvs6atUdI56krYNIsQuqLUqlPQ46m1ijL+av4MAdNudFk5k\
+VKZCob7KDseRzyeqPjmptkaUwV+ZJmHc3hFlcFtgsKQHVdxjepA="]}}],"reading":{"question":"\
+What does Article 21(2)(d) ask entities to consider?","source":"nis","locator":"\
+Articles 4, 21 and 23","options":[{"text":"Only threats inside the entity’s own \
+building."},{"text":"Only whether the supplier advertises AI."},{"text":"Securit\
+y in relationships with direct suppliers and service providers."}],"sealed":{"sa\
+lt":"APpQW+ibXY0+MdSFhc9WQg==","boxes":["yViRXxAgTY88CkCUOaj68OvUtCNEpn3tlK6QWkc\
+W/kt4qdOIzmU1HcFRxhEjFOi6xDhxT9x33aPPG7qgEFAxLIFzzday9u20Mh5j7dL5wB6Tkv457Y6TR/H\
+q6xyttBcQ8Fc8NL5H27rTSrvuZ/vcrXQ9u4PizhwM9Kg9Wfb1q2jBxxVH9HJZIWUsoXcXPA==","l9w/\
+oTrMRtVOYHwJfYnr7G+GMCasO7l/ARPsKwhaNLzQQNY91nqfk/Pl+7Ktj8Nu25AnyNfIAMSIgXsJ5mXk\
+JH9CmHQhIvQOJUuguUUNzwN5aTSXWF1J3DubwZxdIEJJ2rqacpcnwczMsZS8T5R5WG1rJVyHQIoP6exK\
+WYc6szr36v+wTqsRqZZ+6FtYWg==","ga62RoBQoQnaPNwtv/8aU8rleeL4u9hGF9whCu5rfkJHGZE4h\
+B6g1mpqNsQDmxLreM5EIS3x2ybnL7FVC6a+pU8+6ilcX0w2jafDqUiX0bNW62O2+qeUEvK2WxpBOyn9Z\
+6pmcc3YAY87ZcYiV1816J6lYvKSuiNmll0kuQujur6lfxW3LSnHc+1rRnDySQ=="]}},"frameworks":[
+{"code":"NIS2 · Articles 4, 21 and 23","source":"nis","why":"Assess scope, supp\
+ly-chain controls and significant-incident reporting."},{"code":"ENISA · impleme\
+ntation examples","source":"enisaGuide","why":"Use relevant sector guidance and \
+retain evidence."}],"habit":["Do: verify national commencement and reporting rou\
+tes.","Do not: turn a proposed date into a binding deadline."],"legal":[{"source":"\
+nis","article":"NIS2 Article 21(2)(g)","excerpt":"basic cyber hygiene practices \
+and cybersecurity training","meaning":"Practical hygiene and capability form par\
+t of the applicable risk-management measures."}]}};
