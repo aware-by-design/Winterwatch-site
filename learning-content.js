@@ -774,4 +774,61 @@ retain evidence."}],"habit":["Do: verify national commencement and reporting rou
 tes.","Do not: turn a proposed date into a binding deadline."],"legal":[{"source":"\
 nis","article":"NIS2 Article 21(2)(g)","excerpt":"basic cyber hygiene practices \
 and cybersecurity training","meaning":"Practical hygiene and capability form par\
-t of the applicable risk-management measures."}]}};
+t of the applicable risk-management measures."}]},"15":{"role":"Financial instit\
+ution · ICT customer","contexts":["finance","customer","supplier","work"],"setu\
+p":"A bank’s critical ICT supplier suffers an outage and possible compromise. Th\
+e contract gives an uptime percentage, but says little about evidence, subcontra\
+ctors, incident assistance or exit.","steps":[{"kind":"choice","title":"Who owns\
+ the financial entity’s obligations?","body":"The supplier says outsourcing ma\
+kes it solely responsible.","hint":"Responsibility should be allocated without p\
+retending it disappears.","options":[{"text":"The customer no longer needs a con\
+tinuity plan."},{"text":"The financial entity retains its own regulatory respons\
+ibility."},{"text":"The uptime clause transfers every legal duty."}],"sealed":{"\
+salt":"pM7vTagkyPKvtOqyxfEypw==","boxes":["UdV4wcXfkeEl5Nk2CJktPEpGHJUqw9GvQlhYB\
+Ja7p1Gq8yChKsVSo7RtcQ1I/gwddZc6Y3aUg2MAYTGJc6xxAmJx2xwtOyirTejf/wPZ9EF6KLVpx+Ae2\
+yAwVL9qCknmWE593pQlPzZ1QWHF33InAjB10acBvA0SLAsW0dK7L1gK//rPwc8WaBolxYpaUrzgr7Jcs\
+K6eqUol","TYygBPEzyLbtbuqLV4ojHqsqyJ8qgY8oLZ1vDU7lyGrtsJ5s93PE0ylj7K/lWb2tNrghE5\
+n1sMy+PN1npM+uLj2d5uYxLPaozKLlwecm+SFfQhtZKQizWV9IReZ63mvMgpqRUdXvYLd2qUCtOLSSuc\
+f3ePDBhlhK7FN/Wo0NXLgMICO7rzo8kqdvQMreC80hm6rYWGTc0h+p","rLErufsZPytQ4vf2UOW9IaJ\
+wLMUhp33Z4/nOqC9+pbfUhU6H6E2AB6eK7oQEWbVXhClhOlZCTLn0xJkctds90IzHenbaBaii6AaUfNI\
+NanxGIiFeWkebg/cOuC8z50/qpW0NMXWskkZCU2+TeraCaCBqyMgbn7/IYPz7BOzG6Bkvmud0Fi1snwG\
+7tRt7b7HLOJmJ/t473lAe"]}},{"kind":"select","title":"Strengthen the contract","bo\
+dy":"Which terms support a recoverable service?","hint":"Read DORA Articles 28–3\
+0 in the context of the function.","options":[{"text":"Appropriate evidence / au\
+dit access and a tested exit strategy."},{"text":"Defined services, locations, s\
+ubcontracting and incident assistance."},{"text":"Treat the uptime SLA as a comp\
+lete replacement for incident-assistance and exit arrangements."}],"sealed":{"sa\
+lt":"Hf3fQmFNqRWexAJ+OiYZUQ==","boxes":["i3vwODLJL/xzmfBeaGL7jI6eGPq7RAiG0VmWNM0\
+0zIJpP0xpnGfu8K5q1PZ5hf1+Ap0NquoqT5lM+VljkEvQKYSRplIYx0b5Pq4e/Old0zecZetodgZ+6EW\
+KOi3Vn1i/N74izUPH1pangaG+345Vbuth8ZkCrgBxkuJn4JgzCeRRTGAkHFj1b8A2Vh6/0PhSb0ILiEx\
+ioX/XR2gqZr5r0hjGlkfCWxgGkoUFMg=="]}},{"kind":"order","title":"Keep distinct rep\
+orting timestamps","body":"Order the major-incident reporting steps. Article 5(2\
+) and (4)–(6) sets the exceptions.","hint":"Awareness and classification are d\
+ifferent events.","items":[{"text":"Provide intermediate and final reporting und\
+er the RTS."},{"text":"Submit the initial notification under the applicable timi\
+ng rule."},{"text":"The entity becomes aware of an ICT incident."},{"text":"The \
+entity classifies the incident as major."}],"sealed":{"salt":"OHOHs1lTsM3NdH+MUI\
+3GJw==","boxes":["WM7AU4723ng9CWw6Fz5hcqaS1mCC3OjJd10fi5prW5UYtwisyM+lCyPLl5feWg\
+lrfkDEPoMaviTPuR3C/85UM/rOuY2mGPSYUP6InNIgxpFSU6dU8z89h61JoNol8I5JMSVQuUs3+Wkvpe\
+yCI9ec3Z4wt5N8dR13uY4oLSoxCW3wwI1310mNPhwSkd5M/NAfwB7FXpDsGyOGo88="]}}],"reading":{
+"question":"Why are exit arrangements part of supplier resilience?","source":"do\
+ra","locator":"Article 28(1) and Article 30","options":[{"text":"An exit clause \
+means no recovery testing is needed."},{"text":"Every DORA duty applies to every\
+ household customer."},{"text":"The entity must be able to continue or transitio\
+n critical services."}],"sealed":{"salt":"WQCoEmNPgSCkdeJAJP8EVQ==","boxes":["oQ\
+NiXgsoa4ygGWVrqUJMBtaVm6Ff/obkx28LwXL9lXsQVKHJ/XZkT5hPOIXAz7UAR9uSz67k1GGHtYtwrD\
+Ugw7RNxCY7C4Z1t5eaolTRsuWmabRFAItRNZ+gtHrZiXal9vAtGDbGNbZz8AGSXJSTK4g/18M3Wq1+j2\
+3rpxiAV5HD","8vfRPS8aTPxuIfhsU+bfzEUOPY1Vu3xLLf5mksDXse3S6ZQNxQTJESN6NfOz55rpzL8\
+p1xw10YD9kO164C31n1D1TPcObIg76vGwPRSMOECGiIThl5VxjcoT1/T0xda/u+m8f+p3GrNXbvtPRFm\
+O/gYzbQzP+rG/c2fPmL03dOH0","OUEJoN+6d9bqOarxNYbCLD3mu5Hu4SOTqRxnLNn3DYPSBvFbVwde\
+X93lBS1Z3b+uHDyUjMKKRCwlwCa6pv4JNkapAbgYJdpeW6jyRhfuydKJk6AaMC8tiXx8XJBv/1j3UsjN\
+Bp5YQxorKNuecY1LUvtnNBjeCryCANffjJlAE7Ik"]}},"frameworks":[{"code":"DORA · Artic\
+les 28–30","source":"dora","why":"Manage ICT supplier risk and critical-functi\
+on contracts."},{"code":"DORA reporting RTS · Article 5","source":"doraClock","\
+why":"Apply the correct trigger and timing, including exceptions."},{"code":"NIS\
+T · Respond / Recover","source":"nistIR","why":"Coordinate containment, continu\
+ity and evidence-based restoration."}],"habit":["Do: test supplier continuity an\
+d exit assumptions.","Do not: buy a promise without a usable incident handoff."],
+"legal":[{"source":"dora","article":"DORA Article 30(1)","excerpt":"shall be cle\
+arly allocated and set out in writing","meaning":"Rights and obligations must be\
+ allocated in the ICT-service contractual arrangement."}]}};

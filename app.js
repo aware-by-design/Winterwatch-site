@@ -139,9 +139,11 @@ se sensitive inputs, check outputs and choose a safer family-photo habit.",13:"W
 ork through a suspected personal-data breach. Identify who needs to know, record\
  awareness and prepare useful notification information.",14:"Explore NIS2 scope,\
  national reporting routes and incident decisions. Practise finding the right au\
-thority and keeping reporting responsibilities clear."};function Nn(e=new Date){
-const t=Le(e),n=t.phase==="during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,
-host:n?Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){
+thority and keeping reporting responsibilities clear.",15:"Turn supplier promise\
+s into practical resilience. Explore contract responsibilities, continuity evide\
+nce and distinct incident-reporting timestamps."};function Nn(e=new Date){const t=Le(
+e),n=t.phase==="during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,host:n?
+Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){
 const t=Nn(e),n=t.lesson,a=(i,c)=>{const u=o(i);u&&u.textContent!==c&&(u.textContent=
 c)};a("#adventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="af\
 ter"?"KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMai\

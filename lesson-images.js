@@ -15,61 +15,67 @@ t and master key stay outside."},"privacy":{"src":"assets/lessons/privacy.webp",
 passes to an assistant, beside a reporting envelope and clock."},"response":{"sr\
 c":"assets/lessons/response.webp","alt":"A round incident coordination table bri\
 ngs together a security key, continuity folder, facilities controller, clock and\
- phone around a model shop."}};window.WINTERWATCH_LESSON_VISUALS={"1":{"artwork":"\
-cold-chain","caption":"A remote setting can affect real stock. Protect managemen\
-t access and check temperatures independently.","risk":"Exposed control changes \
-physical operations.","signal":"Unexpected setpoints, defrost cycles or disabled\
- alarms.","action":"Coordinate safe isolation and verify the baseline."},"2":{"a\
-rtwork":"supply-chain","caption":"Buying a service creates a chain of data and a\
-uthority. Map customer and supplier responsibilities before connecting it.","ris\
-k":"A purchased service creates unreviewed data and access dependencies.","signa\
-l":"Unclear processing roles, sub-suppliers or changed AI use.","action":"Agree \
-responsibilities, evidence, incident assistance and exit."},"3":{"artwork":"supp\
-ly-chain","caption":"A trusted integration can extend one stolen token across se\
-veral services. Trace the whole dependency.","risk":"Connector access reaches be\
-yond one application.","signal":"Unusual exports by an integration identity.","a\
-ction":"Revoke affected grants and rotate exposed secrets."},"4":{"artwork":"sup\
-ply-chain","caption":"A dependency is code entering your build. Keep production \
-secrets outside its reach.","risk":"Install scripts inherit valuable credentials\
-.","signal":"Unexpected credential reads or outbound activity.","action":"Isolat\
-e installation and rebuild on trusted runners."},"5":{"artwork":"recovery","capt\
-ion":"Repairing the entry point is one task. Removing persistence and replacing \
-exposed keys are separate tasks.","risk":"A patched host may retain a foothold.",
-"signal":"Unexpected scripts or worker-process children.","action":"Investigate,\
- eradicate and validate recovery."},"6":{"artwork":"identity","caption":"A valid\
- password can be stolen. Protect the identity and watch how it accesses data.","\
-risk":"Compromised credentials reach sensitive datasets.","signal":"A new-source\
- login followed by unusual export.","action":"Enforce strong authentication and \
-scoped access."},"7":{"artwork":"supply-chain","caption":"The Binance case conne\
-cts tooling, recruitment, internal AI, deployment and signing. Each handoff is a\
- learning decision.","risk":"Authority crosses several trusted systems.","signal":"\
-Linked endpoint, AI, deployment and signing events.","action":"Constrain and mon\
-itor each consequential authority."},"8":{"artwork":"identity","caption":"The DN\
-B attempt shows why a convincing face or voice does not establish payment author\
-ity.","risk":"Executive impersonation changes a payment decision.","signal":"An \
-unusual invitation, beneficiary change or approval bypass.","action":"Verify thr\
-ough an established independent contact route."},"9":{"artwork":"agent-boundary",
-"caption":"An agent can connect many steps quickly. Limit its authority and conn\
-ect your own detection signals.","risk":"Fast action chains cross service bounda\
-ries.","signal":"Related discovery, credential access and export.","action":"Cor\
-relate evidence and suspend compromised identities."},"10":{"artwork":"agent-bou\
-ndary","caption":"Untrusted instructions should not gain the power of trusted to\
-ols. Enforce the boundary outside the prompt.","risk":"Untrusted context reaches\
- overpowered tools.","signal":"Sensitive file access and unapproved egress.","ac\
-tion":"Restrict workspace, tools and outbound access."},"11":{"artwork":"identit\
-y","caption":"The fictional applicant’s identity story needs independent evidenc\
-e, not only a realistic image.","risk":"Synthetic identity material passes a sur\
-face check.","signal":"Conflicting identity, device and account behaviour.","act\
-ion":"Use proportionate enhanced verification and review."},"12":{"artwork":"pri\
-vacy","caption":"Only pass the information the task needs. Keep the rest protect\
-ed and verify important outputs.","risk":"Convenient prompts expose unnecessary \
-information.","signal":"Sensitive data headed to an unapproved tool.","action":"\
-Minimise inputs and review consequential outputs."},"13":{"artwork":"privacy","c\
-aption":"Protect the evidence and keep the awareness time visible. Assessment an\
-d communication need clear owners.","risk":"Delay or confusion in breach assessm\
-ent.","signal":"A suspected personal-data breach.","action":"Involve privacy lea\
-ds and assess reporting promptly."},"14":{"artwork":"response","caption":"Report\
-ing, assistance and recovery need a shared picture. Identify the right national \
-route before the incident.","risk":"Unclear scope and reporting ownership.","sig\
-nal":"A potentially significant service incident.","action":"Assess national rul\
-es and activate the right route."}};
+ phone around a model shop."},"governance":{"src":"assets/lessons/governance.web\
+p","alt":"Plain rulebooks, a policy scroll, blank calendar and compass beside mi\
+niature business and AI models on a boardroom table."}};window.WINTERWATCH_LESSON_VISUALS=
+{"1":{"artwork":"cold-chain","caption":"A remote setting can affect real stock. \
+Protect management access and check temperatures independently.","risk":"Exposed\
+ control changes physical operations.","signal":"Unexpected setpoints, defrost c\
+ycles or disabled alarms.","action":"Coordinate safe isolation and verify the ba\
+seline."},"2":{"artwork":"supply-chain","caption":"Buying a service creates a ch\
+ain of data and authority. Map customer and supplier responsibilities before con\
+necting it.","risk":"A purchased service creates unreviewed data and access depe\
+ndencies.","signal":"Unclear processing roles, sub-suppliers or changed AI use.",
+"action":"Agree responsibilities, evidence, incident assistance and exit."},"3":{
+"artwork":"supply-chain","caption":"A trusted integration can extend one stolen \
+token across several services. Trace the whole dependency.","risk":"Connector ac\
+cess reaches beyond one application.","signal":"Unusual exports by an integratio\
+n identity.","action":"Revoke affected grants and rotate exposed secrets."},"4":{
+"artwork":"supply-chain","caption":"A dependency is code entering your build. Ke\
+ep production secrets outside its reach.","risk":"Install scripts inherit valuab\
+le credentials.","signal":"Unexpected credential reads or outbound activity.","a\
+ction":"Isolate installation and rebuild on trusted runners."},"5":{"artwork":"r\
+ecovery","caption":"Repairing the entry point is one task. Removing persistence \
+and replacing exposed keys are separate tasks.","risk":"A patched host may retai\
+n a foothold.","signal":"Unexpected scripts or worker-process children.","action":"\
+Investigate, eradicate and validate recovery."},"6":{"artwork":"identity","capti\
+on":"A valid password can be stolen. Protect the identity and watch how it acces\
+ses data.","risk":"Compromised credentials reach sensitive datasets.","signal":"\
+A new-source login followed by unusual export.","action":"Enforce strong authent\
+ication and scoped access."},"7":{"artwork":"supply-chain","caption":"The Binanc\
+e case connects tooling, recruitment, internal AI, deployment and signing. Each \
+handoff is a learning decision.","risk":"Authority crosses several trusted syste\
+ms.","signal":"Linked endpoint, AI, deployment and signing events.","action":"Co\
+nstrain and monitor each consequential authority."},"8":{"artwork":"identity","c\
+aption":"The DNB attempt shows why a convincing face or voice does not establish\
+ payment authority.","risk":"Executive impersonation changes a payment decision.",
+"signal":"An unusual invitation, beneficiary change or approval bypass.","action":"\
+Verify through an established independent contact route."},"9":{"artwork":"agent\
+-boundary","caption":"An agent can connect many steps quickly. Limit its authori\
+ty and connect your own detection signals.","risk":"Fast action chains cross ser\
+vice boundaries.","signal":"Related discovery, credential access and export.","a\
+ction":"Correlate evidence and suspend compromised identities."},"10":{"artwork":"\
+agent-boundary","caption":"Untrusted instructions should not gain the power of t\
+rusted tools. Enforce the boundary outside the prompt.","risk":"Untrusted contex\
+t reaches overpowered tools.","signal":"Sensitive file access and unapproved egr\
+ess.","action":"Restrict workspace, tools and outbound access."},"11":{"artwork":"\
+identity","caption":"The fictional applicant’s identity story needs independent \
+evidence, not only a realistic image.","risk":"Synthetic identity material passe\
+s a surface check.","signal":"Conflicting identity, device and account behaviour\
+.","action":"Use proportionate enhanced verification and review."},"12":{"artwor\
+k":"privacy","caption":"Only pass the information the task needs. Keep the rest \
+protected and verify important outputs.","risk":"Convenient prompts expose unnec\
+essary information.","signal":"Sensitive data headed to an unapproved tool.","ac\
+tion":"Minimise inputs and review consequential outputs."},"13":{"artwork":"priv\
+acy","caption":"Protect the evidence and keep the awareness time visible. Assess\
+ment and communication need clear owners.","risk":"Delay or confusion in breach \
+assessment.","signal":"A suspected personal-data breach.","action":"Involve priv\
+acy leads and assess reporting promptly."},"14":{"artwork":"response","caption":"\
+Reporting, assistance and recovery need a shared picture. Identify the right nat\
+ional route before the incident.","risk":"Unclear scope and reporting ownership.",
+"signal":"A potentially significant service incident.","action":"Assess national\
+ rules and activate the right route."},"15":{"artwork":"governance","caption":"A\
+ supplier contract should support a recoverable service. Allocate responsibiliti\
+es and rehearse continuity.","risk":"A critical dependency has no usable exit.",
+"signal":"Supplier degradation affecting business functions.","action":"Exercise\
+ continuity, evidence access and reporting."}};
