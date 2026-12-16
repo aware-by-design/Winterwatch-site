@@ -78,4 +78,8 @@ ional route before the incident.","risk":"Unclear scope and reporting ownership.
  supplier contract should support a recoverable service. Allocate responsibiliti\
 es and rehearse continuity.","risk":"A critical dependency has no usable exit.",
 "signal":"Supplier degradation affecting business functions.","action":"Exercise\
- continuity, evidence access and reporting."}};
+ continuity, evidence access and reporting."},"16":{"artwork":"governance","capt\
+ion":"A connected product needs support after delivery. Know its update path, li\
+fecycle and reporting roles.","risk":"Unsupported products and unclear obligatio\
+ns.","signal":"Exploitation or a severe product-security incident.","action":"Co\
+nfirm the role and use current CRA guidance."}};

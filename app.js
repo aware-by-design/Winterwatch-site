@@ -141,20 +141,22 @@ ork through a suspected personal-data breach. Identify who needs to know, record
  national reporting routes and incident decisions. Practise finding the right au\
 thority and keeping reporting responsibilities clear.",15:"Turn supplier promise\
 s into practical resilience. Explore contract responsibilities, continuity evide\
-nce and distinct incident-reporting timestamps."};function Nn(e=new Date){const t=Le(
-e),n=t.phase==="during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,host:n?
-Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){
-const t=Nn(e),n=t.lesson,a=(i,c)=>{const u=o(i);u&&u.textContent!==c&&(u.textContent=
-c)};a("#adventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="af\
-ter"?"KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMai\
-n",n?n.title:t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o(
-"#adventTitleAccent");s&&(s.hidden=!!n),a("#adventTitleAccent",t.phase==="after"?
-"A wiser year ahead.":"A wiser December."),a("#adventReminderBrief",n?t.brief:t.
-phase==="after"?"NESTOR is here for a refresher. Revisit any day or finish misse\
-d lessons at your own pace.":"Meet NESTOR in different forms. One guide, one use\
-ful habit and ten minutes of festive learning each day."),a("#nestorRibbonKicker",
-n?`DAY ${n.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.
-id} December 2026`:"1–24 December 2026");const r=o("#adventHostImage");r&&r.getAttribute(
+nce and distinct incident-reporting timestamps.",16:"Ask how connected products \
+stay secure after purchase. Explore support, updates, manufacturer practices and\
+ the calendar used in the lesson."};function Nn(e=new Date){const t=Le(e),n=t.phase===
+"during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,host:n?Wt[(n.id-1)%Wt.
+length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){const t=Nn(e),
+n=t.lesson,a=(i,c)=>{const u=o(i);u&&u.textContent!==c&&(u.textContent=c)};a("#a\
+dventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="after"?"KEE\
+P LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMain",n?n.title:
+t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o("#adv\
+entTitleAccent");s&&(s.hidden=!!n),a("#adventTitleAccent",t.phase==="after"?"A w\
+iser year ahead.":"A wiser December."),a("#adventReminderBrief",n?t.brief:t.phase===
+"after"?"NESTOR is here for a refresher. Revisit any day or finish missed lesson\
+s at your own pace.":"Meet NESTOR in different forms. One guide, one useful habi\
+t and ten minutes of festive learning each day."),a("#nestorRibbonKicker",n?`DAY\
+ ${n.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.id}\
+ December 2026`:"1–24 December 2026");const r=o("#adventHostImage");r&&r.getAttribute(
 "src")!==t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),r.setAttribute(
 "src",t.host.src),r.setAttribute("alt",t.host.alt))}function be(e=new Date){Ln(e);
 const t=Pt(e),n=Math.max(0,24-d.completed.length),a=st(e),s=(u,p)=>{const h=o(u),

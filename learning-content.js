@@ -831,4 +831,62 @@ ity and evidence-based restoration."}],"habit":["Do: test supplier continuity an
 d exit assumptions.","Do not: buy a promise without a usable incident handoff."],
 "legal":[{"source":"dora","article":"DORA Article 30(1)","excerpt":"shall be cle\
 arly allocated and set out in writing","meaning":"Rights and obligations must be\
- allocated in the ICT-service contractual arrangement."}]}};
+ allocated in the ICT-service contractual arrangement."}]},"16":{"role":"Connect\
+ed-product customer and manufacturer","contexts":["customer","supplier","home","\
+work"],"setup":"A smart appliance is sold with a shared default password and no \
+clear support end date. A separate manufacturer incident involves an actively ex\
+ploited product vulnerability.","steps":[{"kind":"choice","title":"Choose the cu\
+rrent CRA milestone","body":"Which CRA reporting duty is already in force?","hin\
+t":"Separate reporting commencement from main product requirements.","options":[
+{"text":"All main product requirements started in September 2026."},{"text":"Eve\
+ry purchaser must file every bug through the manufacturer platform."},{"text":"M\
+anufacturer reporting of actively exploited vulnerabilities and severe product-s\
+ecurity incidents."}],"sealed":{"salt":"F2PxvXUXk/y6WNOtBOT4LA==","boxes":["WNsi\
+9hjAUcyXYM4VYx1dZf7uVeov0t6w0Xvl7qbsLfu2F1oRYPM1AYNz62Q3B67AL1h3GJSw1NylZlNxKc+Q\
+e2PDUQP3oAlPB9oiZxNFopOG2vJP6SJuxG3NxXYhNFDuAmlacMPBDIyxk+fVtDy61qFtCJlVchqnUY0F\
+sP3j7Y58hcJ2rlpGbRodwVaGhOw=","N3yflndQZk/i4SPEp4KFMmW+BPwQMV7+Na994Yrv+KLFsYqrq\
+rh1PlHmebsyTwdroZkqegJbvQqjBm12KqVLsp9jNPWSwJHwXXj73pFvOV7hFst211MFsXLAnf+Zz2ktn\
+2ky23Bvjp+Waobu9Luiu4sTqxxeDZQDKAPzYMeiISNxyqVEiD6SXGcuEgQovss=","+jMbzFeI8+6FkE\
+sPGIo0ThFDiSVQGC+gwt0s8oQ/TNoikq81GU79RzOaIpvCrKf5XSJSF+I0uRcSPXQoOJX9akf+QCuaWU\
+iJVC0J5zwDpm70+8w6PcAGie1zVcfv8NTax3PceWr/lpChCTyI7nc2hCZEx6UTTtE/eCwBrTUM8z6Ksx\
+gttr0MHk6B9hap4v4="]}},{"kind":"habits","title":"Connected-device hygiene","body":"\
+Classify the customer actions.","hint":"Apply the habit at home and in operation\
+al environments.","cards":[{"text":"Ask the seller for support, update and vulne\
+rability-contact information."},{"text":"Change default credentials and use supp\
+orted updates."},{"text":"Keep unsupported management interfaces public forever."}],
+"sealed":{"salt":"ZNU6LAcMBE8Cgf/NJGbI8A==","boxes":["Jy4BGDE57rqRGQpW0HMnnPHXNP\
+GSfB3QuCDKPyDgLRgmTL30SxefeCxvnYt3O+waTBZuaFTl6B5+abAYOJU+RPrqoRT7qMkTKIXYSeBYyl\
+G/IVhn/OPi2qt23sUfFYnyxZWPwZLyJ7dZoZXpTWffQgMQTGvdxo5fydp7eW+SZg9e97L/"]}},{"kin\
+d":"select","title":"Choose manufacturer practices","body":"Which practices fit \
+the CRA product-security direction?","hint":"Read Annex I and confirm which requ\
+irements apply when.","options":[{"text":"Component awareness and coordinated vu\
+lnerability handling."},{"text":"End security updates at the sales-warranty date\
+ without checking the declared support period and applicable duties."},{"text":"\
+Secure defaults and a supported update process."},{"text":"Treat a factory reset\
+ as a substitute for remediating the vulnerability."}],"sealed":{"salt":"98zeifj\
+zUptpjkhgavIDuw==","boxes":["3emMM+Yu42+SvWsfFhdZBVpON9W1kC0L1oPuKPEzh9+ijkuDwVH\
+tUmwkRl6VaeoZDHdAmr6qAP/QPHQaTPh6uQaVUp3KlCTGXVbEly4K6fJGRaO51j4SV4xXKYQny3xH5nB\
+aZx6EzDMLIMz7vGAOIJ+1OQa9zjkm3KNaplNXTxRxczl4Fw/Gd3hdeCJmv7sbUldrrnFxnwvJZZCohrc\
+eNnGEqdvNmFqH2oGOTg=="]}}],"reading":{"question":"Why are the two final-report t\
+imings different?","source":"cra","locator":"Reporting obligations and final-rep\
+ort timing","options":[{"text":"Actively exploited vulnerabilities and severe in\
+cidents have different final-report triggers."},{"text":"Every final report is a\
+lways due 72 hours after awareness."},{"text":"Only customers have reporting dut\
+ies."}],"sealed":{"salt":"eCxdsSHZiPr6fQOhVx4Ggw==","boxes":["gByoFKecEDuEl16heV\
+7QH0RF1+gElzMP7DCnToJZkrKAprlMKym713tAqkeGOOZHkioMv8epioUW+qoMxw6RPo8CJIBNaRX3bk\
+8sRNgDmJKDweg3qaFKmVDN2j+XBOJ7EBF4/VwRuUpTDftENu+ezb7BCPceCvvd1dTkE9Rnpc03URAjWm\
+qri5PisTxppUfIuasNMh1NTKJc9mWNQXCp5H3ybAc=","5vNqkUKZqf9U8VlsmU02DAuOyxUYlcaTZT0\
+iD23mSHPJi0MHtPZnI/fvdhz3+718l1el+N9ve2Tn1CUs9qyyywzbvvmXKG6jWfJ+2sSvaUGeqMH0NT5\
+LkGbHvXHZehPk5+A/NERPzu5hocMuf4w/vNqv++bAtmaKshQ6oLR/yaUTuksmRRAXrjVhYmOoJ2GX2wd\
+IZDhMhQhPCHlmfqKGT8Wstgw=","oS4vPzBUQCzSa0rRm2QHmkyki4qia5DLEJLGtLKjeY+b0n4lkwy8\
+GgnrZ9JKz38la8t3fRkGlqYF2rDlQUZnCSJa1B6/LdCCZnICZagIL0cmdDO+f4MB4gvF6vKp4D9su7M0\
+zTZ4I86MNKk2D3eM/hBNjPR2EJdYxYezeE52d5uCLYohLZYMa7dO//AoligOXSq7H6rRrV5/MAWSDyJs\
+pa5hjGM="]}},"frameworks":[{"code":"CRA · Article 14 and Annex I","source":"cra\
+Law","why":"Distinguish manufacturer reporting from lifecycle product requiremen\
+ts."},{"code":"ENISA · coordinated information sharing","source":"enisa","why":"\
+Use relevant advisories to check your actual product exposure."}],"habit":["Do: \
+check support and default settings before purchase.","Do not: assume internet co\
+nnectivity implies secure maintenance."],"legal":[{"source":"craLaw","article":"\
+CRA Annex I, Part I, point 2(b)","excerpt":"a secure by default configuration","\
+meaning":"Check phased application and product scope; the reporting milestone ha\
+s an earlier start."}]}};
