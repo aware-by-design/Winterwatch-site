@@ -1,4 +1,4 @@
-window.WINTERWATCH_PUBLISHED_THROUGH=16;window.WINTERWATCH_LESSONS=[{"id":1,"tit\
+window.WINTERWATCH_PUBLISHED_THROUGH=17;window.WINTERWATCH_LESSONS=[{"id":1,"tit\
 le":"Even the fridge needs a firewall","short":"The fridge attack","category":"o\
 t","icon":"snowflake","kind":"Observed incidents","minutes":6,"summary":"ENISA r\
 eports refrigeration incidents in EU countries from 11 October 2026, with a rene\
@@ -574,42 +574,76 @@ support affected customers."],"sources":["cra","craDates","craLaw"],"frameworks"
 ufacturer reporting from lifecycle product requirements."},{"code":"ENISA · coor\
 dinated information sharing","source":"enisa","why":"Use relevant advisories to \
 check your actual product exposure."}],"contexts":["customer","supplier","home",
-"work"]},{"id":17,"short":"A date for your diary","category":"governance","conte\
-xts":["customer","supplier","work"],"title":"Open Winterwatch door 17","takeaway":"\
-Join NESTOR for the daily learning activity."},{"id":18,"short":"Who gets the fi\
-nal say?","category":"ai","contexts":["work","home","customer"],"title":"Open Wi\
-nterwatch door 18","takeaway":"Join NESTOR for the daily learning activity."},{"\
-id":19,"short":"The invoice next door","category":"cyber","contexts":["customer",
-"supplier","work","home"],"title":"Open Winterwatch door 19","takeaway":"Join NE\
-STOR for the daily learning activity."},{"id":20,"short":"A note for the assista\
-nt","category":"ai","contexts":["finance","supplier","customer","work"],"title":"\
-Open Winterwatch door 20","takeaway":"Join NESTOR for the daily learning activit\
-y."},{"id":21,"short":"The missed alarm","category":"privacy","contexts":["custo\
-mer","supplier","work","home"],"title":"Open Winterwatch door 21","takeaway":"Jo\
-in NESTOR for the daily learning activity."},{"id":22,"short":"Who gets the call\
-?","category":"governance","contexts":["customer","supplier","work","finance"],"\
-title":"Open Winterwatch door 22","takeaway":"Join NESTOR for the daily learning\
- activity."},{"id":23,"short":"A warning lands","category":"cyber","contexts":["\
-customer","supplier","work"],"title":"Open Winterwatch door 23","takeaway":"Join\
- NESTOR for the daily learning activity."},{"id":24,"short":"One last winter cha\
-llenge","category":"cyber","contexts":["home","work","customer","supplier","fina\
-nce"],"title":"Open Winterwatch door 24","takeaway":"Join NESTOR for the daily l\
-earning activity."}];window.WINTERWATCH_DATES=[{"date":"2026-12-02","name":"AI A\
-ct: specified synthetic-content transition and new prohibitions","detail":"Scope\
--specific Article 50(2) transition for certain pre-existing systems; check amend\
-ed rules.","source":"aiDates"},{"date":"2027-08-02","name":"AI Act: pre-August 2\
-025 GPAI models","detail":"Article 111(3): providers of general-purpose AI model\
-s placed on the market before 2 August 2025 must comply with applicable model ob\
-ligations by this date.","source":"aiLaw"},{"date":"2027-08-02","name":"AI regul\
-atory sandboxes: national milestone","detail":"Amended Article 57(1) sets this d\
-eadline. Each Member State must have at least one operational national sandbox. \
-Competent authorities may establish one jointly.","source":"aiSandboxLaw"},{"dat\
-e":"2027-12-02","name":"AI Act: Annex III high-risk rules","detail":"Amended tim\
-eline following AI Omnibus.","source":"aiDates"},{"date":"2027-12-11","name":"CR\
-A: main application and relevant steward reporting","detail":"Product scope and \
-organisation role must be assessed.","source":"craDates"},{"date":"2028-08-02","\
-name":"AI Act: Annex I product-embedded high-risk rules","detail":"Amended timel\
-ine for relevant regulated products.","source":"aiDates"}];window.WINTERWATCH_SOURCES=
+"work"]},{"id":17,"title":"AI rules: use the updated calendar","short":"A date f\
+or your diary","category":"governance","icon":"clock","kind":"Amended EU impleme\
+ntation","minutes":7,"summary":"The Commission says the AI Omnibus entered into \
+force on 27 July 2026. Its current timeline includes a 2 December 2026 synthetic\
+-content transition milestone and new prohibitions, 2 December 2027 for Annex II\
+I high-risk rules, and 2 August 2028 for Annex I product-embedded high-risk rule\
+s. Amended Article 57(1) sets 2 August 2027 as the operational deadline for nati\
+onal AI regulatory sandboxes and allows competent authorities to establish them \
+jointly.","failure":"A stale compliance calendar can assign the wrong duty, date\
+ or role.","takeaway":"Classify the use case before assigning the deadline.","ti\
+meline":[["2 Aug 2026 · already applies","Article 50 transparency rules start a\
+pplying, with specified transitions."],["2 Dec 2026 · transition","Certain pre-\
+existing synthetic-content providers’ Article 50(2) transition ends; new prohibi\
+tions apply."],["2 Aug 2027 · regulatory sandboxes","Under amended Article 57(1\
+), each Member State must have at least one operational national sandbox. Compet\
+ent authorities may establish one jointly."],["2 Dec 2027 · upcoming","Annex II\
+I high-risk rules apply."],["2 Aug 2028 · upcoming","Annex I product-embedded h\
+igh-risk rules apply."]],"lenses":{"technical":"Inventory systems, provider / de\
+ployer roles, synthetic outputs, logs and human oversight.","business":"Assign a\
+ legal owner and document classification; do not assume every AI system is high \
+risk.","operations":"Check approved use, transparency notices and escalation whe\
+never a workflow changes."},"steps":["Maintain an AI inventory with role, purpos\
+e, risk assessment and applicable milestone.","Version the compliance calendar a\
+gainst the amended official timeline.","Test synthetic-output marking and disclo\
+sure requirements where applicable."],"logic":"WHEN AI_use_case_or_provider_chan\
+ges\nTHEN reassess role + risk_category + applicable_date\nREQUIRE documented owne\
+r review before deployment","test":"Classify a fictional recruitment tool and su\
+pport chatbot using official guidance.","noise":"Dates do not determine scope by\
+ themselves; transitions and exceptions need case-specific review.","response":[
+"AI owner · Identify systems and affected workflows.","Legal / compliance · Con\
+firm current amended requirements and role.","Engineering · Prioritise controls \
+and evidence for applicable milestones.","Operations · Update notices, training \
+and change approval."],"sources":["aiDates","omnibus","aiLaw","aiSandboxLaw"],"f\
+rameworks":[{"code":"AI Act · role and transparency analysis","source":"aiLaw",
+"why":"Use the current text, role and applicable dates."},{"code":"NIST AI RMF ·\
+ Govern / Map","source":"rmf","why":"Inventory use cases and assign accountable \
+owners."}],"contexts":["customer","supplier","work"]},{"id":18,"short":"Who gets\
+ the final say?","category":"ai","contexts":["work","home","customer"],"title":"\
+Open Winterwatch door 18","takeaway":"Join NESTOR for the daily learning activit\
+y."},{"id":19,"short":"The invoice next door","category":"cyber","contexts":["cu\
+stomer","supplier","work","home"],"title":"Open Winterwatch door 19","takeaway":"\
+Join NESTOR for the daily learning activity."},{"id":20,"short":"A note for the \
+assistant","category":"ai","contexts":["finance","supplier","customer","work"],"\
+title":"Open Winterwatch door 20","takeaway":"Join NESTOR for the daily learning\
+ activity."},{"id":21,"short":"The missed alarm","category":"privacy","contexts":[
+"customer","supplier","work","home"],"title":"Open Winterwatch door 21","takeawa\
+y":"Join NESTOR for the daily learning activity."},{"id":22,"short":"Who gets th\
+e call?","category":"governance","contexts":["customer","supplier","work","finan\
+ce"],"title":"Open Winterwatch door 22","takeaway":"Join NESTOR for the daily le\
+arning activity."},{"id":23,"short":"A warning lands","category":"cyber","contex\
+ts":["customer","supplier","work"],"title":"Open Winterwatch door 23","takeaway":"\
+Join NESTOR for the daily learning activity."},{"id":24,"short":"One last winter\
+ challenge","category":"cyber","contexts":["home","work","customer","supplier","\
+finance"],"title":"Open Winterwatch door 24","takeaway":"Join NESTOR for the dai\
+ly learning activity."}];window.WINTERWATCH_DATES=[{"date":"2026-12-02","name":"\
+AI Act: specified synthetic-content transition and new prohibitions","detail":"S\
+cope-specific Article 50(2) transition for certain pre-existing systems; check a\
+mended rules.","source":"aiDates"},{"date":"2027-08-02","name":"AI Act: pre-Augu\
+st 2025 GPAI models","detail":"Article 111(3): providers of general-purpose AI m\
+odels placed on the market before 2 August 2025 must comply with applicable mode\
+l obligations by this date.","source":"aiLaw"},{"date":"2027-08-02","name":"AI r\
+egulatory sandboxes: national milestone","detail":"Amended Article 57(1) sets th\
+is deadline. Each Member State must have at least one operational national sandb\
+ox. Competent authorities may establish one jointly.","source":"aiSandboxLaw"},{
+"date":"2027-12-02","name":"AI Act: Annex III high-risk rules","detail":"Amended\
+ timeline following AI Omnibus.","source":"aiDates"},{"date":"2027-12-11","name":"\
+CRA: main application and relevant steward reporting","detail":"Product scope an\
+d organisation role must be assessed.","source":"craDates"},{"date":"2028-08-02",
+"name":"AI Act: Annex I product-embedded high-risk rules","detail":"Amended time\
+line for relevant regulated products.","source":"aiDates"}];window.WINTERWATCH_SOURCES=
 {"csirts":{"title":"CSIRTs Network · members","org":"EU CSIRTs Network","url":"\
 https://csirtsnetwork.eu/","kind":"National CSIRT routing directory","activity":"\
 Find the CSIRT for a fictional entity’s country and verify its current secure re\
@@ -840,4 +874,8 @@ vice, verification and transaction evidence. US reporting rules are jurisdiction
 al_data_breach_notification_v2.0_en.pdf#page=11","kind":"Regulatory guidance · G\
 DPR breach notification","activity":"Read paragraph 31. Identify the evidence th\
 at gave the controller reasonable certainty that a security incident compromised\
- personal data."}};
+ personal data."},"omnibus":{"title":"AI Omnibus enters into force","org":"Europ\
+ean Commission · 27 Jul 2026","url":"https://digital-strategy.ec.europa.eu/en/n\
+ews/ai-omnibus-enters-force","kind":"Official amendment announcement","activity":"\
+Read the AI-literacy simplification and amended dates. Retire any checklist that\
+ still presents the original timeline as current."}};

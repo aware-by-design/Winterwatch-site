@@ -889,4 +889,59 @@ check support and default settings before purchase.","Do not: assume internet co
 nnectivity implies secure maintenance."],"legal":[{"source":"craLaw","article":"\
 CRA Annex I, Part I, point 2(b)","excerpt":"a secure by default configuration","\
 meaning":"Check phased application and product scope; the reporting milestone ha\
-s an earlier start."}]}};
+s an earlier start."}]},"17":{"role":"AI customer · product owner","contexts":[
+"customer","supplier","work"],"setup":"You are planning an AI service across EU \
+markets. The team mixes original AI Act dates, CRA product dates and a national \
+NIS2 deadline into one launch checklist.","steps":[{"kind":"choice","title":"Cho\
+ose the amended AI date","body":"What date does the current Commission timeline \
+give for Annex III high-risk rules?","hint":"Use the amended timeline and the sy\
+stem’s category.","options":[{"text":"11 December 2027 for every AI system."},
+{"text":"2 August 2026 for all high-risk rules without exception."},{"text":"2 D\
+ecember 2027."}],"sealed":{"salt":"zZ7gn2zhDCALMiyuYI+8Yg==","boxes":["H+Wv8Xu8z\
+9xk1OBwkkwf5YP/hyuliH+0zZOQrWlQjnvd3bKLlb/3h8mqljVuUXW1uuKMe8guLutkYOElYh2ecDVES\
+F1NSbFC9tTprs+BMR0lnt/mCWLpro+MbAMBwb4yymD7gpANRMhOH6AIy+TYnr7XWTm6l3NLlVKgeqc24\
+2DrDy3ajNV/dJzX1oSj/GeS1E3cBStzvA==","Gtn4/KHoRgb4FPxhvqpkK+mNiDqSfmeHHXuITx38VJ\
+rT5MN09FInyEh0BPgW6IzEYZTvv2rqxclT3Y9JVbeUcBvCHHqLXedRafqubwnXO9p55l7efhxcyyggls\
+kok++l21xAQpO4oHt7Vr7/Gc//9eoPbewlaX+xPGUmpC9gNAIOw0z+1RhpQt9QpU3Zz5HGOe+sCiAPhw\
+==","kCjuuIUuHbYm/c4np1ALAT2DXvPHZJmjLlt4KfguuIQnXIPc5fXnjc/AIl0wDcQ28qEcSczw+WS\
+ZcSKBnWPtKQQL6dusNjX7i0URWE1puSx1RKkz9fKu/Rpc9CU/CBAcJiplOvNBW2jDuyRO2OqkPrTgd+I\
+n5kufDt/bSeRQs2AlqWfEHPdy4gp9wpegoHho04rOotemew=="]}},{"kind":"select","title":"\
+Classify before you schedule","body":"What should the AI owner document?","hint":"\
+Role and purpose come before an assigned deadline.","options":[{"text":"Purpose,\
+ provider / deployer role and applicable risk category."},{"text":"Transparency,\
+ human oversight and supplier dependencies for the actual use."},{"text":"Use th\
+e supplier’s general “AI compliant” label as proof of the system’s legal classif\
+ication."}],"sealed":{"salt":"Mp2pN3rcT9cAXcSdaB3GaQ==","boxes":["jFv27Up3bN1y2M\
+FvW1Usj2nnLJ1rJJVp3TanzMhlF1qwyDIpENNVYnL38cyTYuGBWtagPD/kE3/NjzAjzA1Ivian/7ObHn\
+1nqxjCI/mc82eYEqSRARVboCBnOYFo5GuKD/H11EJ2guqUdpkrzT6DAei6TLYXVPdDZ689aw7+LdheGo\
++cW9ZJVAjUcClvkeYzde+H1ARDiJTAtBxCukBjIOrLUYrhxnbk9+0VhQ=="]}},{"kind":"order","\
+title":"Sort the milestones","body":"Put these verified milestones in chronologi\
+cal order.","hint":"Different instruments can be close together on the calendar.",
+"items":[{"text":"11 December 2027 · CRA main application."},{"text":"2 August \
+2027 · national AI regulatory-sandbox milestone."},{"text":"2 August 2028 · Ann\
+ex I product-embedded high-risk AI rules."},{"text":"2 December 2026 · specified\
+ AI synthetic-content transition and new prohibitions."},{"text":"2 December 202\
+7 · Annex III high-risk AI rules."}],"sealed":{"salt":"8F15S5e1NVkiIl3ifjYVgQ==",
+"boxes":["KiM32jTpgRJWbOBm+QhVyjD/OUr3fvk4ZMLmB64I2pGSQ48ukEWbKlQHHsYq6HCEqU+LQH\
+Ai8vQuFGqttxQFseN+A7MiokzdRv2jVICEM9i08cmatT8Go/EL4bDbXa869DcIy+4LB0OVbdaJuHauwQ\
+HcbZxkxd+8VQEktifwwPszpwq1yD2Kp1CFZXqU+8DxEr1xgSlSXm9eQ8E="]}}],"reading":{"ques\
+tion":"What should you do with an original 2024 AI Act slide deck?","source":"ai\
+Dates","locator":"Current implementation timeline and 2026 amendments","options":[
+{"text":"Assume the original dates can never change."},{"text":"Check it against\
+ the current amended text and official implementation timeline."},{"text":"Repla\
+ce every date with the nearest CRA deadline."}],"sealed":{"salt":"lcATEgiYl9sHp+\
+mRhBR6xQ==","boxes":["IDqbLlsPgSkJbI3kxhCU1aghxgU+QTsabO+o4iokmiymHSEFLGznnnG8vT\
+8obwLb6gKv1OsALmUdZCMCEOXCLs0hRzP+FaQfxdLWobfhP/hUiRqPbsvMoBFhcmfILzB9UL5qYy1cTR\
+javX+wVWfKqIJJSkNsj1zDA4DzZq4w","3nhvUQG/AH6YhrS5VCl1qM3nYWr1Fn8KF10eOUV6hkGmT6B\
+XlvrAScLQFssI5Qt7SWsNLYVmEQ5lB3L7fDE49hay9u8fGmbuPHrKMNFTzkLxtYvQ54VeM6fz0XBzwbz\
+Lgt9ZQg4wD6yK2Y4CI7bvr8j8PZ4GBR6I4Tznvt0R","sfbtJ3l5yvS7IknaUCUYxKzglS9QIlN3BOXB\
+IcP90xX3nWe/aWfzQk9gU9lP/OEBPdekNE28IHt7TwfKJv+KK7zeX5YHjmgTNaNg/hlUVs0SSorwdJfo\
+T00IDDlYJDbmdS08VFDycBa9fXHACfcJ14zwy7OaCAmpfIolIART"]}},"frameworks":[{"code":"\
+AI Act · role and transparency analysis","source":"aiLaw","why":"Use the curren\
+t text, role and applicable dates."},{"code":"NIST AI RMF · Govern / Map","sour\
+ce":"rmf","why":"Inventory use cases and assign accountable owners."}],"habit":[
+"Do: version your compliance calendar with its source.","Do not: treat a deadlin\
+e as a substitute for scope analysis."],"legal":[{"source":"aiLaw","article":"AI\
+ Act Article 50(2)","excerpt":"machine-readable format","meaning":"Read the synt\
+hetic-output marking duty with its role, scope, exceptions and applicable transi\
+tion."}]}};

@@ -82,4 +82,8 @@ es and rehearse continuity.","risk":"A critical dependency has no usable exit.",
 ion":"A connected product needs support after delivery. Know its update path, li\
 fecycle and reporting roles.","risk":"Unsupported products and unclear obligatio\
 ns.","signal":"Exploitation or a severe product-security incident.","action":"Co\
-nfirm the role and use current CRA guidance."}};
+nfirm the role and use current CRA guidance."},"17":{"artwork":"governance","cap\
+tion":"A calendar is useful only after scope is understood. Classify the system \
+and use the amended official dates.","risk":"An obsolete timeline drives the wro\
+ng plan.","signal":"A new use case, provider or system role.","action":"Review c\
+lassification and the applicable milestone."}};
