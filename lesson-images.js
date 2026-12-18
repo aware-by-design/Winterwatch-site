@@ -86,4 +86,8 @@ nfirm the role and use current CRA guidance."},"17":{"artwork":"governance","cap
 tion":"A calendar is useful only after scope is understood. Classify the system \
 and use the amended official dates.","risk":"An obsolete timeline drives the wro\
 ng plan.","signal":"A new use case, provider or system role.","action":"Review c\
-lassification and the applicable milestone."}};
+lassification and the applicable milestone."},"18":{"artwork":"agent-boundary","\
+caption":"People need to know which decisions stay with them. Practise the hando\
+ff when an assistant is uncertain.","risk":"Confident output replaces accountabl\
+e review.","signal":"Unsupported or consequential recommendations.","action":"Pa\
+use, verify evidence and involve a reviewer."}};

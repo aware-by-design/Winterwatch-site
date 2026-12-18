@@ -944,4 +944,61 @@ ce":"rmf","why":"Inventory use cases and assign accountable owners."}],"habit":[
 e as a substitute for scope analysis."],"legal":[{"source":"aiLaw","article":"AI\
  Act Article 50(2)","excerpt":"machine-readable format","meaning":"Read the synt\
 hetic-output marking duty with its role, scope, exceptions and applicable transi\
-tion."}]}};
+tion."}]},"18":{"role":"Everyone · responsible AI use","contexts":["work","home",
+"customer"],"setup":"A colleague asks an assistant to draft advice affecting a c\
+ustomer. At home, a family member is about to trust an AI answer about a consequ\
+ential decision.","steps":[{"kind":"habits","title":"Keep a human decision bound\
+ary","body":"Classify the habits.","hint":"Ask what harm a wrong answer could ca\
+use.","cards":[{"text":"Check important claims and uncertainty before acting."},
+{"text":"Treat a fluent answer as proof of expertise."},{"text":"Use an approved\
+ workflow and a named human reviewer for consequential work."}],"sealed":{"salt":"\
+Kvt1qjlZpqrlJi+Wimw3NQ==","boxes":["AP9ZDmvIzlVhI8IonbTgEq6hBQJzL8BSsB2czo/NkcYD\
+lhqnug397iyhdQGGy60XWe1ErOAYHjq9thFi2KwBAru2q8+uZQFBsVQoZtVUBQZ39ZemgTill2OudSHv\
+jT2i0U97vAHN4s6YUeeZMi7dEZLPeytadnmU9KywBAyvzXPepjTj"]}},{"kind":"choice","title":"\
+Measure useful learning","body":"What would show that AI training helped?","hint":"\
+Train for a decision someone will actually face.","options":[{"text":"Every empl\
+oyee opened a slide deck."},{"text":"People can recognise and handle failure mod\
+es in their own tasks."},{"text":"Use completion certificates as the sole eviden\
+ce that staff can handle unreliable or unsafe outputs."}],"sealed":{"salt":"kPyI\
+fdxZ+U2RC0AXWFQzAQ==","boxes":["mT4IPMqs2XsatUmS7yNAiucLByoSoQ7OMVbMQRBBKxajAfut\
+56OlPqIcmgcMU+I1rEEYVAk1L3e2WWcpxZWTKb+o6HYkEYoQvkmkDj/Bju5d+43lwBGDvV4qsquHx0yx\
+uRPJCr8nGDPp5wkFBdQO/BeXFtsYE2P01GNvPAhVIOOOx3IAmahz0OIryQuhFD+3GlH7u6YTCLt4yBLL\
+kaDkIeGgQVrFYIC35A==","QO4tN0XryQx5jXvkK2+8+jGR0MWfkf+rWVxEFjWqlZ06/uTGi5NBBb/73\
+LcfQLFnLnZn6OvaIq3bKAmuJZTjY/DwVV+mYreTaT3nmMT0avX3rEWBpJxOfvQBAw0e/3rk669vf0FG+\
+tNqWtwcgRFleiA+gVpkXqgLIaIe8TF0QLgmLV+MwnSV1lvGwoSdC2k1uBJBh3cKe0m30WiD+TyZZX27V\
+enAgzV/AQ==","zZ8fLLl38XrqL4+ub+hD4QpO1wyrwZqMD/j8niyetERqmLa6uP9cctHkiZ7fLhzl/9\
++9dwn0nhUZBRe/Drlk5RWFeIWNdQnXqIIo9xhFoTVRt2Kkm4mIwlyA16SzKhvNWAAYlUxJ/Ugug4HSao\
+s+QbnGa/UN8+JpZ87m3tIeC9KSOgixGJXuDtxG3q4OtColPufADi0zZTWJErLj3kzpMu6IB8zd1TpyIg\
+=="]}},{"kind":"select","title":"Recheck a changed assistant","body":"Which chan\
+ges can require renewed review?","hint":"Review the whole service and its use.",
+"options":[{"text":"A new customer use or more consequential decision."},{"text":"\
+A new model, sensitive data connector or tool permission."},{"text":"An approved\
+ spelling correction with no effect on the model, data, permissions or intended \
+use."}],"sealed":{"salt":"l9z2C1Zo6a+3dSd1OGIsug==","boxes":["C5jSx2ax5Ypo8VOIiU\
+9QYtzeTL9dYx3tUQgfgMCxvrPrjPzj0X77rj77+YDpgtwVsgwMC4+RYXmnZJgxxkCg8YK47ZU29SB3rc\
+vdi2wabED95OUvlfiJAh9sq01ewPLpr1diAEFfExFzyCTehJWrNb6X6Y4Nbz/czWjY7PD+u5/pGdXaZq\
+1xfQrTDUtregMEOImQ80yyWf3lojq3FvW8Y9aA/jJoFD1ZjJ+BHw=="]}}],"reading":{"question":"\
+What does the current AI-literacy duty require?","source":"aiLaw","locator":"Art\
+icle 4(1), as amended in July 2026","options":[{"text":"Every employee must achi\
+eve a legally fixed test score."},{"text":"Providers and deployers take context-\
+appropriate measures supporting staff and operators’ AI literacy."},{"text":"T\
+he amendment removed every AI-literacy duty."}],"sealed":{"salt":"+qtL8MMY6zSAr3\
+sIXExe3g==","boxes":["WBVKYY/Yi/GrfQvnjUGkhJns8edIryH/PNSzUSAmizxvNrD77KcjnX5bou\
+AFpyxGAbAF1MyMSrtZw5DVRhikVTtojSo//BbM1Pe4uo7bwnZhlTgYyvyKJuURXHWAZ4br367KJ79WKX\
+zfW1zhI4qWmjk6x6vENP+/a/LIWtbjQSA+VoDqKQi64VVNsYBIBw/TL7XqtLJ9Gtxg4d2iyA==","Qwn\
+FqqlXHWpDUrQQ9l6pMEMyCWQF9ZrTB9IEj07jKa+SRp50HZVl6TSMs8cO8Lip+iznvASUyi4wKhkQuSF\
+945u6ExED8iobKu6MMJdtBv6wnUmQ9Lba+UIRSiudOaukNfsXa0g5kTm304BJkJxnmbrgPezNSo3JWJK\
+oPCcQy5jHIrkB9/ughaYuwk2xXT8BdwmsPqT1d5TFuCboyg==","PZ5Tep6Xow/GWQNaZ+rA8Y9Mclx9\
+Kk1tCOQ3x5HMH2CqUSpVx09Mq9XepERzOixHZ3Ar/heOquXhNJ7XZ3/2lq9hnx3JpdgmCXluh/xA7gep\
+EXf77lRKR/pzvHcS8QZ1XceKdYIYVuLfJoCkQi+kkKsW9kwTFaEd8D9qgZhMvANJOU2gKK8DDPTBcaWo\
+YWfEL9XdXAr3LMMF6gSikw=="]}},"frameworks":[{"code":"NIST AI RMF · Govern / Measu\
+re","source":"rmf","why":"Assign oversight and assess practical performance."},{
+"code":"AI Act · amended Article 4","source":"aiLaw","why":"Support the AI lite\
+racy of staff and people operating systems on your behalf, in context."}],"habit":[
+"Do: verify, review and escalate uncertainty.","Do not: delegate accountability \
+to an assistant."],"legal":[{"source":"aiLaw","article":"AI Act · amended Articl\
+e 4(1)","excerpt":"take measures to support the development of AI literacy","mea\
+ning":"Providers and deployers must support staff and others operating or using \
+AI on their behalf, in the relevant context. The next sentence says this does no\
+t require a guaranteed literacy level for each individual. Read the full consoli\
+dated article and authentic amendment."}]}};
