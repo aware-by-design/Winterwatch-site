@@ -1001,4 +1001,56 @@ e 4(1)","excerpt":"take measures to support the development of AI literacy","mea
 ning":"Providers and deployers must support staff and others operating or using \
 AI on their behalf, in the relevant context. The next sentence says this does no\
 t require a guaranteed literacy level for each individual. Read the full consoli\
-dated article and authentic amendment."}]}};
+dated article and authentic amendment."}]},"19":{"role":"Customer · builder of a\
+ billing service","contexts":["customer","supplier","work","home"],"setup":"Fict\
+ional case: after signing in to a billing app, changing a record identifier reve\
+als another customer’s invoice. This is an OWASP API1-style authorisation failur\
+e, not a report of a named provider breach.","steps":[{"kind":"select","title":"\
+Spot what failed","body":"Choose the relevant conclusions.","hint":"Who may acce\
+ss this particular object?","options":[{"text":"A login screen proves every late\
+r API request is safe."},{"text":"Customer data may have crossed an authorisatio\
+n boundary."},{"text":"The server must check access to the requested record."}],
+"sealed":{"salt":"/0yw76RHMDP21fnmKMOprg==","boxes":["wBecyFg2lwVuYHuSwq6NG0PcpC\
++iJHKhgieMpsEmUx3lq2Wg8i0zXF1yRRZl5RpwwFoPM9d18oHF5lr6sb1qKtkUysfMIbbchQ+bxy+e4p\
+W+jLPdr2IYGn/zJz3fUgOmfz/PKMjmuKhTUWq2WBbxnf93JIzY0yELO0QaO8xgZJ31YMC86gO6qX28k2\
+MGS0fpDnwEDK2nP9IBLCw0ELy+XRaLSCu2fiY+5/LJmg=="]}},{"kind":"choice","title":"Cho\
+ose the effective fix","body":"Which control addresses the boundary?","hint":"Pu\
+t enforcement where the data is accessed.","options":[{"text":"Enforce server-si\
+de object and tenant authorisation on each relevant request."},{"text":"Only hid\
+e the record identifier from the page."},{"text":"Validate the record identifier\
+’s format and rely on a successful login for the remaining access check."}],"s\
+ealed":{"salt":"GVPXoMVhXmaGsdK1MoECVg==","boxes":["sNQ5yUVDXlUqkEAabGv+KIWp0m/U\
+410e4CekPjZCbSFtyVoyCQ6saR7gcfQ8mmIS1IpoQPGW7gvolusdxZ5aIEGeK0GKISuHep3mBkQk+BX6\
+rzf/sxcsJHhqayzMMr5nkZAPfhIEpwSOG7na4CIGE6CnG2eMjpoK2AlqClw88bbYZ/BelBMYjGo/4Y42\
+AAZcQtIJwphAAupqptquIvFHUpZS4ih7brqtYop1Z51C","lnPRKK0WZX/ga9kd4H8FwMw0a5tr2Fwi+\
+lLhGK6DLglYAVrA4O7AfNQIWmbTsBZBI7cZSA8UM1vqUk4/I2S1abBn05qgSzlwBOfvhvSfCOczr3uHt\
+so60SoAIrcOiarxi9kq+sNNwoYlU6GmM/KDxKl+USpA9xSHVwrvLYJZa463inso6Onow3RbLRsu/Evbq\
+6QBeTAkI7MCkBCx++RtAE+DROtS6U35ALlgXFT+","o3L1w1BEaQ/o6g1nNNWrbHUmNYrOtwRGq8EvXx\
+esxH6yLiKnhLWAw9q16mFekjGMdmp/wLc7BC44SnTJianyGLoBwAtwAMud9nkdZQTghk8XRVQvzoRjz4\
+wU79gWKfIFjYWdjPg4V710UzB5YyHqgNRxzKlMNoL/VmSAK/l8JoZlywFYMfk5K+QGxEr5ClBljfjUNm\
+/htUlx40N+0vXOHmlgVcThihmAWYRC2sfr"]}},{"kind":"habits","title":"Be a responsibl\
+e customer","body":"Classify the next actions.","hint":"Confirm a problem withou\
+t expanding the harm.","cards":[{"text":"Enumerate other customers’ records to s\
+ee how widespread it is."},{"text":"Stop and report the minimal reproducible obs\
+ervation through the provider’s channel."},{"text":"Use synthetic records and \
+explicit scope for an authorised test."}],"sealed":{"salt":"fQqlj3p2PD0IeLNVpcNg\
+aA==","boxes":["CC8HJM53fHRzOZo74uzA+VcNNo3TLK3ZYxm7cKCwiUAe5DW7806Z+b1GWYAUwL9F\
+z1+4vj6KvJbq/ujV249GJuvARPUzk15o24yuu6B/6W2koAct0dL8tWGBmusmWZ/ujwT+uI6ehj3Bb4MM\
+fj3i/szp88qPtqrnulgwQj1oReTshiHW"]}}],"reading":{"question":"What does a valid s\
+ession establish?","source":"owaspApi","locator":"API1:2023 Broken Object Level \
+Authorization","options":[{"text":"Access to every customer record."},{"text":"P\
+ermission to test any provider system."},{"text":"The authenticated identity; ob\
+ject access still requires authorisation."}],"sealed":{"salt":"v9fdel87+/hRwwgvD\
+vdIbg==","boxes":["qKZVTZqRP0zg/EEbnjp+wA5wiEHsWTwumBO+VQ++/i4/RRkecCDaTlxuQomu+\
+WgJf1+uaPZL1oNPqV2XBKfyRXilDfB3An6Z3+9q1jmaSip0J/kryjdk29LW/uFbsEW/Rp4WuUiJftfsL\
+6lyY9CVCDfQfchEfFzuaw5g","ZvpJjO9EeRuVwrHT9jjrBE/5obSf+4RuXjqdaq0Gublsj0q/cRZAnT\
+WLK4vdtB9AsSbCceZ83nJu1jOB3K1F/w7BImQqvb52Itk3msmKe5S++1Byer+t51i0AXkrV20rMNFuEj\
+eLMbCZn1ihy9dLlfK1ycPX/y8PCKPO","zI3h7TuoFGjFptJMivrTHS2Lb5W83Unzo9DVuGnxX8Cx3UQ\
+Kl0MFQvaeio0emVB1LWPOsGaUhgZ8yJry28+4uJ9FDO2m25IVVUoU02XKQkTvY9h2GFRLtn+5gj9e0+L\
+zQ2NpROp5ZIUafoPcNXdcGUx/C7K83zVQVVqH"]}},"frameworks":[{"code":"OWASP API1:2023",
+"source":"owaspApi","why":"Apply object-level authorisation."},{"code":"GDPR · A\
+rticles 5 and 32","source":"gdpr","why":"Assess confidentiality and proportionat\
+e protection."},{"code":"NIST CSF / ISO security management","source":"csf","why":"\
+Assign and validate the control through evidence."}],"habit":["Do: report minima\
+l evidence through an authorised route.","Do not: turn a customer account into a\
+ licence to enumerate data."]}};

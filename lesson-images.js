@@ -90,4 +90,8 @@ lassification and the applicable milestone."},"18":{"artwork":"agent-boundary","
 caption":"People need to know which decisions stay with them. Practise the hando\
 ff when an assistant is uncertain.","risk":"Confident output replaces accountabl\
 e review.","signal":"Unsupported or consequential recommendations.","action":"Pa\
-use, verify evidence and involve a reviewer."}};
+use, verify evidence and involve a reviewer."},"19":{"artwork":"identity","capti\
+on":"A customer identity opens a session. It should not open every other custome\
+r’s records.","risk":"Object access is not checked.","signal":"A record crosse\
+s a customer boundary.","action":"Enforce server-side authorisation and report s\
+afely."}};
