@@ -94,4 +94,8 @@ use, verify evidence and involve a reviewer."},"19":{"artwork":"identity","capti
 on":"A customer identity opens a session. It should not open every other custome\
 r’s records.","risk":"Object access is not checked.","signal":"A record crosse\
 s a customer boundary.","action":"Enforce server-side authorisation and report s\
-afely."}};
+afely."},"20":{"artwork":"agent-boundary","caption":"A bank-document summariser \
+needs a narrow data and tool boundary, with independent payment authorisation.",
+"risk":"Untrusted content reaches excessive tool authority.","signal":"Unexpecte\
+d tools or cross-customer data access.","action":"Reduce functionality, permissi\
+ons and autonomy."}};

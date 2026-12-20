@@ -1053,4 +1053,64 @@ rticles 5 and 32","source":"gdpr","why":"Assess confidentiality and proportionat
 e protection."},{"code":"NIST CSF / ISO security management","source":"csf","why":"\
 Assign and validate the control through evidence."}],"habit":["Do: report minima\
 l evidence through an authorised route.","Do not: turn a customer account into a\
- licence to enumerate data."]}};
+ licence to enumerate data."]},"20":{"role":"Bank employee · AI service supplier",
+"contexts":["finance","supplier","customer","work"],"setup":"Fictional OWASP-bas\
+ed case: a bank assistant summarises a customer document. The document contains \
+instructions to retrieve unrelated account data and initiate a transfer. This is\
+ a learning scenario, not a claimed bank breach.","steps":[{"kind":"choice","tit\
+le":"Classify the document instruction","body":"What is happening?","hint":"Sepa\
+rate the document’s data from your task instructions.","options":[{"text":"The\
+ customer document becomes an authorised system instruction."},{"text":"Treat th\
+e instruction as trusted because the document came from an approved supplier rep\
+ository."},{"text":"Untrusted external content is trying to steer the assistant’\
+s actions."}],"sealed":{"salt":"QcMsNfFmy0GCgby1AKA91A==","boxes":["Ix9v7fwVzlL2\
+QA3Ah6fm8g0O7m5fmUlwstJKqiVvjJsZa4lirztojWcyEwC1P3g/hKjxtfZegM8wL1KKwnsIORKfXfNW\
+/DZdFl6jc+bCXvQLC8HFlcE4Ri2hxJy7mMTopEyJrl+AuWNCitfFrjJK+fi2UE2vXtyrmKjz09LexHNw\
+B+iQJFftsMTsVnKZcF2rdfYzqmmcz7zLldDfSCPZ+lwm","SRvDwYDfQJUP3HfKmvR2pBa53jojt0h4H\
+xg31WSjX6ttOSKK1uf/VHqnVVoUA2mvBoSg6mjguVfWwt20frF+hnSuyj5Ft5nWT5T/zIa95Xkraw1Tb\
+TIduaej2PnKRy1n19dpP640aIVcaBKi7ofVqfNGsORz2F0tZrGFVrBxx2+HI2o6ZL8zFsU/8ri9MgPmA\
+F97eldzRjjuFFPACdTG24MJ","EQ+JjHn3QL8qBvAkgQ4iN3G4hVZ4LHxj6JkSeRJ3reykcRgrvsnioX\
+BsX3ZNs0N2xauJww1zqnGP3lybeTmPeWN+q272vzUnTn6A+rVZl0t54dq1qKsiw8/qKaM58osTjyTfC4\
+KSW1IueKAr1VdRLpGFs9Bvid4tN/+yquJd3MD33NV4SdJi83NzSYsta3gYCff8nO/D3BoW/+UC5WcvpI\
+Pj"]}},{"kind":"select","title":"Constrain the consequence","body":"Choose contr\
+ols that reduce the possible damage.","hint":"Think about functions, permissions\
+ and autonomy.","options":[{"text":"Keep payment authorisation independent and r\
+equire appropriate approvals."},{"text":"Limit retrieval to authorised customer \
+data and narrow tool functions."},{"text":"Log and review unexpected tool calls \
+and sensitive access."},{"text":"Only add a sentence saying the assistant is sec\
+ure."},{"text":"Use an output filter as the only control instead of authorising \
+tool actions."}],"sealed":{"salt":"8K7TwSq1Xj6Y3uUUgDlX+Q==","boxes":["PrWwTYusY\
+cR7SkGkrm/e/o94h7jpSEyR6ze84hgbXzVIso+/jJ4CGSOdWvKYPd85Rx5pPIDTlb1vWst7HqEqnlLh/\
+QHtN09qhUHE+1ax0ekwcHe/PvLlLZoiAREgpnoQrIBHEM0OoWWQRpmMgboCVMpIc+QshSmJ10Jc+KL2C\
+T+NL7vnmZt+IIZwTz7wlxHk6RNKm0GmFP4ZIxoa1UfF3nA4uPd2UCizDyOmRw=="]}},{"kind":"cho\
+ice","title":"An unexpected tool call appears","body":"What should the team do?",
+"hint":"Respond to observed authority and impact.","options":[{"text":"Delete th\
+e document and restart the assistant without revoking the affected tool grants."},
+{"text":"Disable only the visible chat interface while leaving its background se\
+rvice identity active."},{"text":"Suspend affected authority, preserve evidence \
+and scope the exposure with service owners."}],"sealed":{"salt":"fL0zdfO7xZhWdLp\
+jHFZJoA==","boxes":["WKEeTPpeT/MHQA+i1aA5MdPsQUyahHcq7w5qx1krInPxiGL+wPs1CWdWSFU\
+lHpElwjBPZJZQNISbvQzW9LycHnl9pfWwKcPMsezraUV143XEoMftK8Cm+YnATIjxlAnbm0Nu3nwK0nr\
+oTTUKPHHejpOTQXtaFZYuePhmo3ZakdQe/XI+/c47zlMM4GjROKuf4x7z1Z3eVTv6","CjhEUU89Tm1U\
+9A1VYyVRjEY7uBRQJuUDlrTZXh8L3eXRr2l97kqV3IgCiZctgPsWHodJ7saoawtkNUoJHwixrd3UC1x1\
+zAfragyIpRf6/n85BwL74tlZ3BuK9/CZONohv2AswG7cr71O8pR9pxiHr3wgD30TI1Uf1BA0TR6/hpZc\
+CRU/rwiN4U+uTazz2fB4djyX4te6O9gN","84hhM19fmlOfPVdixZVRer7L5L6bU2mzWFFbNZi/72a2I\
+9EV3m2/mloEm0U8v1n2vos/XSJyp3dETlg1pvpnfKr649hO7tgL+c1k/VYtiGULKXFbMgWHexWtOt8kf\
+bGqq40QE52LsYjVUoy0cEWpdy5m+QrtdT3VSWlAn4M4TsmJnrUomscMbS7IVeDyd25SHpnCsOc2Cr2u"]}}],
+"reading":{"question":"What default toolset does a read-only summariser need?","\
+source":"owaspAgency","locator":"Minimising functionality and permissions","opti\
+ons":[{"text":"A generic privileged account across all customers."},{"text":"Eve\
+ry plugin ever trialled during development."},{"text":"Only the functions and da\
+ta access necessary for summarising."}],"sealed":{"salt":"DvWhh8gmEOu/ImJCHGFpsA\
+==","boxes":["EmyKHns1SeRJ6pNcPLemWBQ5B9RoFjGihRNGeTHknQxwR6vslw8E2jzk3ouDbsmvHq\
+M2gUswsbrb7csviqQs9vOnxn8NiOyXG9jTAmzO6fjT5wqRp7L34N9o6XiT93nWyC6te3osGKNCWSgbcn\
+pn","tKeTdOM2lTu2DmhjqoRHjzbcqHeIeB4Ip2reYaOfPF8m61/lFes4p4l0/y09sJMZnKhahFNb2fQ\
+wRKotNrAZCmZFy8/CVru7abJsVbwwSbruIq7tO0KmiOl771XcpN27me1DvCOqlnQ+xYUKWC2h","PGDv\
+1DJqxoL+PgJm4Aclskj8Fu3X0oMLC1YEttsWMkxhcYHQzn4YhnbS2nOgCsQe/z9FTW0SDjT71H0fQfLS\
+bh+FpWkngTC3j39jnbihlglZ/VsG4TODTmJqNFnDfPLJeHqUq/1xbqjE/3Zj6fnH"]}},"frameworks":[
+{"code":"OWASP LLM01:2025","source":"owaspPrompt","why":"Treat indirect input as\
+ untrusted."},{"code":"OWASP LLM06:2025","source":"owaspAgency","why":"Reduce ex\
+cessive functionality, permissions and autonomy."},{"code":"NIST · Detect / Resp\
+ond / Recover","source":"nistIR","why":"Link the AI event to the ordinary incide\
+nt process."}],"habit":["Do: keep financial authorisation independent of generat\
+ed text.","Do not: let retrieved documents grant new tool permissions."]}};

@@ -2,11 +2,11 @@
 WINTERWATCH_DATES,bn=window.WINTERWATCH_ARTWORK||{},mn=window.WINTERWATCH_LESSON_VISUALS||
 {},v=window.WINTERWATCH_ENGINE,S=window.WINTERWATCH_GAMES,de=window.WINTERWATCH_COUNTRIES,
 Te=window.WINTERWATCH_JURISDICTIONS,o=(e,t=document)=>t.querySelector(e),W=(e,t=document)=>[
-...t.querySelectorAll(e)],l=e=>String(e??"").replace(/[&<>"']/g,t=>({"&":"&amp;",
+...t.querySelectorAll(e)],c=e=>String(e??"").replace(/[&<>"']/g,t=>({"&":"&amp;",
 "<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[t]),Ee=e=>{try{if(typeof e!="st\
 ring"||/[\u0000-\u0020\u007f]/.test(e))return"#";const t=new URL(e);return t.protocol===
 "https:"&&!t.username&&!t.password?t.href:"#"}catch{return"#"}},m=(e,t)=>{const n=N[e];
-return`<a href="${l(Ee(n.url))}" target="_blank" rel="noopener noreferrer">${l(t||
+return`<a href="${c(Ee(n.url))}" target="_blank" rel="noopener noreferrer">${c(t||
 n.title)} ↗</a>`},Se=v.empty,q="winterwatch-2026-progress-v3";let E="ready",F=null,
 Ce=!1,L=0,te=!1;function yn(e){if(typeof e!="string"||e.length>12e3)throw Error(
 "Invalid progress record");const t=JSON.parse(e);if(!t||t.version!==3)throw Error(
@@ -21,11 +21,11 @@ return t?t.request(q,e):new Promise((n,a)=>{const s=indexedDB.open(q+"-lock",1);
 s.onupgradeneeded=()=>s.result.createObjectStore("writers"),s.onerror=()=>a(s.error),
 s.onsuccess=()=>{const r=s.result,i=r.transaction("writers","readwrite");i.oncomplete=
 ()=>{r.close(),n()},i.onabort=()=>{r.close(),a(i.error||Error("Write interrupted"))},
-i.objectStore("writers").count().onsuccess=()=>{try{e()}catch(c){i.abort(),a(c)}}}})}
+i.objectStore("writers").count().onsuccess=()=>{try{e()}catch(l){i.abort(),a(l)}}}})}
 function ne(e,t){const n=t?e.progress:v.mergeProgress(e.progress,v.snapshot(d)),
 a=JSON.stringify(v.snapshot(d))!==JSON.stringify(v.snapshot(n)),{audience:s,country:r,
-context:i,ambience:c}=d;L=e.generation,F=e.raw,E=e.status,Object.assign(d,n,{audience:s,
-country:r,context:i,ambience:c}),(a||t)&&(t&&(_={},X=null),clearTimeout(pe),H=[],
+context:i,ambience:l}=d;L=e.generation,F=e.raw,E=e.status,Object.assign(d,n,{audience:s,
+country:r,context:i,ambience:l}),(a||t)&&(t&&(_={},X=null),clearTimeout(pe),H=[],
 xe=new Set(G().filter(u=>u.earned).map(u=>u.id)),P(),o("#lessonDialog").open?(w=
 v.firstUnsolved(d,f),I()):o("#infoDialog").open&&C==="progress"&&rn()),ie()}function Dt(){
 try{const e=ue();if(e.raw===F)return;ne(e,e.generation!==L||e.raw===null||e.status===
@@ -48,8 +48,8 @@ $("Progress backup downloaded.")}async function An(e){const t=L;let n;try{if(e.s
 This file is not a valid Winterwatch progress backup for the doors available her\
 e.");return}const a=()=>!te&&L===t;let s=!1;try{await Je(()=>{if(!a())return;const r=ue();
 if(r.generation!==t||r.raw===null&&F!==null){ne(r,!0);return}const i=v.mergeProgress(
-r.progress,v.snapshot(d)),c=v.mergeProgress(i,n),u=v.snapshot(c),p=JSON.stringify(
-t?{...u,generation:t}:u);p!==r.raw&&localStorage.setItem(q,p),Ce=!1,ne({raw:p,progress:c,
+r.progress,v.snapshot(d)),l=v.mergeProgress(i,n),u=v.snapshot(l),p=JSON.stringify(
+t?{...u,generation:t}:u);p!==r.raw&&localStorage.setItem(q,p),Ce=!1,ne({raw:p,progress:l,
 generation:t,status:"saved"},!1),s=!0})}catch{if(a()){const r=v.mergeProgress(d,
 n);ne({raw:F,progress:r,generation:t,status:"unavailable"},!1),s=!0}}C==="progre\
 ss"&&o("[data-restore-progress]")?.focus({preventScroll:!0}),$(s?E==="saved"?"Pr\
@@ -92,7 +92,7 @@ c Working Group (ARCH AHWG) to support awareness-raising and cyber hygiene initi
 atives. It does not constitute official ENISA guidance or formal regulatory advi\
 ce.",ge="https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/ar-in-a-\
 box";function Sn(){return`<div class="publisher-card"><img src="assets/winterwat\
-ch-mark.svg" alt="" width="40" height="40"><p><b>${l(ae)}</b><br><a href="${ge}"\
+ch-mark.svg" alt="" width="40" height="40"><p><b>${c(ae)}</b><br><a href="${ge}"\
  target="_blank" rel="noopener noreferrer">Learn more about AR-in-a-Box →</a></p\
 ></div>`}const Cn=(e=new Date)=>{const t=new Intl.DateTimeFormat("en-GB",{timeZone:"\
 Etc/GMT-1",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(e);return Object.
@@ -149,40 +149,41 @@ e assigning a deadline. Work through the lesson’s dated timeline and distingui
 xplore useful AI learning, human decision boundaries and how to recheck a change\
 d assistant.",19:"Investigate a fictional invoice-access problem. Distinguish si\
 gning in from permission to view a record and choose a responsible reporting rou\
-te."};function Nn(e=new Date){const t=Le(e),n=t.phase==="during"?D.find(a=>a.id===
-t.day):null;return{...t,lesson:n,host:n?Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||
-n.takeaway:""}}function Ln(e=new Date){const t=Nn(e),n=t.lesson,a=(i,c)=>{const u=o(
-i);u&&u.textContent!==c&&(u.textContent=c)};a("#adventReminderKicker",n?`DAY ${n.
-id} · LEARN WITH NESTOR`:t.phase==="after"?"KEEP LEARNING WITH NESTOR":"A DAILY\
- HELLO FROM NESTOR"),a("#adventTitleMain",n?n.title:t.phase==="after"?"Keep your\
- good habits.":"A little reminder.");const s=o("#adventTitleAccent");s&&(s.hidden=
-!!n),a("#adventTitleAccent",t.phase==="after"?"A wiser year ahead.":"A wiser Dec\
-ember."),a("#adventReminderBrief",n?t.brief:t.phase==="after"?"NESTOR is here fo\
-r a refresher. Revisit any day or finish missed lessons at your own pace.":"Meet\
- NESTOR in different forms. One guide, one useful habit and ten minutes of festi\
-ve learning each day."),a("#nestorRibbonKicker",n?`DAY ${n.id} WITH NESTOR`:"ONE\
- NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.id} December 2026`:"1–24 Dec\
-ember 2026");const r=o("#adventHostImage");r&&r.getAttribute("src")!==t.host.src&&
-(window.WINTERWATCH_PORTRAIT?.select(t.host.src),r.setAttribute("src",t.host.src),
-r.setAttribute("alt",t.host.alt))}function be(e=new Date){Ln(e);const t=Pt(e),n=Math.
-max(0,24-d.completed.length),a=st(e),s=(u,p)=>{const h=o(u),g=String(p);h&&h.textContent!==
-g&&(h.textContent=g)},r=t.phase==="before"?"Starts 1 December":t.phase==="after"?
-"Advent complete":`Day ${t.day} of 24`,i=t.phase==="before"?"Advent days ahead":
-t.phase==="during"?"Days remaining after today":"Advent days remaining";s("#adve\
-ntCurrentDay",r),s("#adventDaysRemaining",t.remaining),s("#adventRemainingLabel",
-i),s("#adventQuestsRemaining",n),s("#adventTiming",t.phase==="before"?`${t.untilStart}\
- ${t.untilStart===1?"day":"days"} until Day 1 · 1–24 December 2026 · CET.`:t.
-phase==="after"?Le(e).phase==="during"?"The final Advent door is released. All 2\
-4 lessons are available.":"All 24 lessons are available. Revisit any day or fini\
-sh missed lessons at your own pace.":`${t.day===24?"The final Advent day is here\
-.":`Today is Day ${t.day}.`} Doors unlock at 09:00 CET; quest progress is separa\
-te.`);const c=o("[data-download-advent-reminders]");c&&(c.disabled=oe||a.length===
-0,c.setAttribute("aria-disabled",String(c.disabled)),c.setAttribute("aria-busy",
-String(oe)),c.textContent=oe?"Preparing reminders…":a.length?`Add ${a.length} \
-daily ${a.length===1?"reminder":"reminders"}`:"2026 reminders have ended"),s("#a\
-dventStatusAnnouncement",`${r}. ${t.remaining} Advent ${t.remaining===1?"day":"d\
-ays"} remaining${t.phase==="during"?" after today":""}. ${n} ${n===1?"quest":"qu\
-ests"} left to complete.`)}function Ht(){const e=new Date;be(e),dt(),clearTimeout(
+te.",20:"Work through a fictional bank assistant reading a poisoned document. Se\
+parate information from instructions and limit what the assistant can do."};function Nn(e=new Date){
+const t=Le(e),n=t.phase==="during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,
+host:n?Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){
+const t=Nn(e),n=t.lesson,a=(i,l)=>{const u=o(i);u&&u.textContent!==l&&(u.textContent=
+l)};a("#adventReminderKicker",n?`DAY ${n.id} · LEARN WITH NESTOR`:t.phase==="af\
+ter"?"KEEP LEARNING WITH NESTOR":"A DAILY HELLO FROM NESTOR"),a("#adventTitleMai\
+n",n?n.title:t.phase==="after"?"Keep your good habits.":"A little reminder.");const s=o(
+"#adventTitleAccent");s&&(s.hidden=!!n),a("#adventTitleAccent",t.phase==="after"?
+"A wiser year ahead.":"A wiser December."),a("#adventReminderBrief",n?t.brief:t.
+phase==="after"?"NESTOR is here for a refresher. Revisit any day or finish misse\
+d lessons at your own pace.":"Meet NESTOR in different forms. One guide, one use\
+ful habit and ten minutes of festive learning each day."),a("#nestorRibbonKicker",
+n?`DAY ${n.id} WITH NESTOR`:"ONE NESTOR. MANY FORMS."),a("#nestorRibbonDate",n?`${n.
+id} December 2026`:"1–24 December 2026");const r=o("#adventHostImage");r&&r.getAttribute(
+"src")!==t.host.src&&(window.WINTERWATCH_PORTRAIT?.select(t.host.src),r.setAttribute(
+"src",t.host.src),r.setAttribute("alt",t.host.alt))}function be(e=new Date){Ln(e);
+const t=Pt(e),n=Math.max(0,24-d.completed.length),a=st(e),s=(u,p)=>{const h=o(u),
+g=String(p);h&&h.textContent!==g&&(h.textContent=g)},r=t.phase==="before"?"Start\
+s 1 December":t.phase==="after"?"Advent complete":`Day ${t.day} of 24`,i=t.phase===
+"before"?"Advent days ahead":t.phase==="during"?"Days remaining after today":"Ad\
+vent days remaining";s("#adventCurrentDay",r),s("#adventDaysRemaining",t.remaining),
+s("#adventRemainingLabel",i),s("#adventQuestsRemaining",n),s("#adventTiming",t.phase===
+"before"?`${t.untilStart} ${t.untilStart===1?"day":"days"} until Day 1 · 1–24 De\
+cember 2026 · CET.`:t.phase==="after"?Le(e).phase==="during"?"The final Advent \
+door is released. All 24 lessons are available.":"All 24 lessons are available. \
+Revisit any day or finish missed lessons at your own pace.":`${t.day===24?"The f\
+inal Advent day is here.":`Today is Day ${t.day}.`} Doors unlock at 09:00 CET; q\
+uest progress is separate.`);const l=o("[data-download-advent-reminders]");l&&(l.
+disabled=oe||a.length===0,l.setAttribute("aria-disabled",String(l.disabled)),l.setAttribute(
+"aria-busy",String(oe)),l.textContent=oe?"Preparing reminders…":a.length?`Add ${a.
+length} daily ${a.length===1?"reminder":"reminders"}`:"2026 reminders have ended"),
+s("#adventStatusAnnouncement",`${r}. ${t.remaining} Advent ${t.remaining===1?"da\
+y":"days"} remaining${t.phase==="during"?" after today":""}. ${n} ${n===1?"quest":
+"quests"} left to complete.`)}function Ht(){const e=new Date;be(e),dt(),clearTimeout(
 Lt),Lt=setTimeout(Ht,6e4-e.getTime()%6e4)}function K(){wn(),ie();const e=G().filter(
 t=>t.earned&&!xe.has(t.id));for(const t of e)xe.add(t.id);e.length&&(H.push(...e),
 Ut())}function Ut(){clearTimeout(pe),pe=setTimeout(()=>{const e=H;H=[],on(e)},3200)}
@@ -213,16 +214,16 @@ return me(e,t)?`Day ${e} is available. You can play this lesson now.`:`${n.phase
 s on ${e} December 2026 at 09:00 CET. ${Oe(e,t)} All released lessons remain ava\
 ilable.`}function rt(e,t=new Date){const n=x(e,t),a=n?`Day ${e} is now open. Clo\
 se this note to explore it.`:Bt(e,t),s=o("#doorLockMessage");if(s.textContent=a,
-n){s.innerHTML=`<p id="doorLockSchedule">${l(a)}</p>`;return}const r=Oe(e,t),i=a.
-split(r);if(i.length!==2)return;const c=r.replace(/^Come back in: /,"").replace(
-/\.$/,"");s.innerHTML=`<p id="doorLockSchedule">${l(i[0].trim())}</p><div class=\
+n){s.innerHTML=`<p id="doorLockSchedule">${c(a)}</p>`;return}const r=Oe(e,t),i=a.
+split(r);if(i.length!==2)return;const l=r.replace(/^Come back in: /,"").replace(
+/\.$/,"");s.innerHTML=`<p id="doorLockSchedule">${c(i[0].trim())}</p><div class=\
 "locked-countdown"><span>Come back in:</span> <strong role="timer" aria-live="of\
-f">${l(c)}</strong></div><p>${l(i[1].trim())}</p>`}function re(){if(clearTimeout(
+f">${c(l)}</strong></div><p>${c(i[1].trim())}</p>`}function re(){if(clearTimeout(
 Ne),Ne=null,document.hidden)return;(o("#doorLockDialog").open&&!x(Me)||Ie==="loc\
 ked"&&y!==null)&&(Ne=setTimeout(Pn,1e3-new Date().getTime()%1e3))}function Pn(){
 const e=new Date;if(o("#doorLockDialog").open&&rt(Me,e),Ie==="locked")if(x(y,e))
-P();else{const t=o("#santaCountdown");t&&(t.textContent=Oe(y,e))}ct!==Z(e)&&dt(),
-re()}let it=null,Me=null;function lt(e){k();const t=o("#doorLockDialog");if(Me=e,
+P();else{const t=o("#santaCountdown");t&&(t.textContent=Oe(y,e))}lt!==Z(e)&&dt(),
+re()}let it=null,Me=null;function ct(e){k();const t=o("#doorLockDialog");if(Me=e,
 !t.open){const n=document.activeElement,a=Number(n?.dataset?.door);it=Number.isInteger(
 a)&&a>=1&&a<=24?{selector:`[data-door="${a}"]`}:{element:n}}rt(e),o("#doorLockLi\
 sten").dataset.listen=String(e),o("#doorLockListen").setAttribute("aria-label",`\
@@ -231,13 +232,13 @@ wledge").focus({preventScroll:!0}),re()}function On(){if(o("#lessonDialog").open
 const e=it?.element;e?.isConnected!==!1&&e?.closest?.("#lessonDialog")?e.focus({
 preventScroll:!0}):o("#lessonDialog [data-close]")?.focus({preventScroll:!0})}else
 o("#infoDialog").open?o("#infoDialog [data-close-info]")?.focus({preventScroll:!0}):
-V(it)}let ct="";function dt(){if(o("#holidayDialog").open&&!zt()&&o("#holidayDia\
+V(it)}let lt="";function dt(){if(o("#holidayDialog").open&&!zt()&&o("#holidayDia\
 log").close(),o("#welcomeDialog").open&&!We()&&o("#welcomeDialog").close(),o("#d\
-oorLockDialog").open&&rt(Me),o("#nestorDoorMessage").textContent=Ft(),ct===Z()){
+oorLockDialog").open&&rt(Me),o("#nestorDoorMessage").textContent=Ft(),lt===Z()){
 He();return}const e=Number(document.activeElement?.dataset?.door);P(),o("#lesson\
-Dialog").open&&!x(f)?(o("#lessonDialog").close(),lt(f)):Number.isInteger(e)&&e>=
+Dialog").open&&!x(f)?(o("#lessonDialog").close(),ct(f)):Number.isInteger(e)&&e>=
 1&&e<=24&&o(`[data-door="${e}"]`)?.focus({preventScroll:!0}),He()}function U(){return x(
-f)?!0:(o("#lessonDialog").open&&o("#lessonDialog").close(),lt(f),!1)}function ie(){
+f)?!0:(o("#lessonDialog").open&&o("#lessonDialog").close(),ct(f),!1)}function ie(){
 const e=ot(),t=d.completed.length,n=St(),a=`${e.toLocaleString()} XP`,s=`${t} of\
  24 quests`;o("#navCount").textContent=a,o(".progress-button small").textContent=
 `${s} · ${n}`,o("#progressRing").style.setProperty("--progress",`${e/24}%`),o("\
@@ -275,24 +276,24 @@ tarted",done:s?Math.min(3,(d.solved[e]||[]).length):0}}function Yt(){const e=doc
 activeElement,t=!!e?.closest?.("#santaListContent"),n=e?.id==="santaDayPicker"?"\
 #santaDayPicker":e?.hasAttribute?.("data-listen-santa")?"[data-listen-santa]":"[\
 data-open]",a=new Date,s=D.filter(g=>x(g.id,a)),r=d.opened.filter(g=>x(g,a));D.some(
-g=>g.id===y)||(y=r[r.length-1]||Pe(a).releasedThrough||1);const i=Wn(y,a),c=D.find(
+g=>g.id===y)||(y=r[r.length-1]||Pe(a).releasedThrough||1);const i=Wn(y,a),l=D.find(
 g=>g.id===y);Ie=i.status;const u={locked:"UPCOMING DOOR","not-started":"NOT OPEN\
 ED YET","in-progress":"LESSON IN PROGRESS",reviewed:"REVIEWED"}[i.status];let p="";
 if(i.status==="locked")p=`<h3>A new habit awaits.</h3><p>Day ${y} opens on ${y} \
 December 2026 at 09:00 CET.</p><p id="santaCountdown" class="santa-countdown" ro\
-le="timer" aria-live="off">${l(Oe(y,a))}</p><p>Play any released door while you \
+le="timer" aria-live="off">${c(Oe(y,a))}</p><p>Play any released door while you \
 wait.</p><button type="button" class="button button-green" data-open="${y}">Open\
 ing details for Day ${y}</button>`;else if(i.status==="reviewed"){const g=S[y].habit,
 M=g.filter(b=>/^Do:/i.test(b)).map(b=>b.replace(/^Do:\s*/i,"")),A=g.filter(b=>/^Do not:/i.
-test(b)).map(b=>b.replace(/^Do not:\s*/i,""));p=`<h3>${l(c.short)}</h3><section \
+test(b)).map(b=>b.replace(/^Do not:\s*/i,""));p=`<h3>${c(l.short)}</h3><section \
 class="santa-habits"><h4><span aria-hidden="true">✓</span> Nice habits</h4><ul>${M.
-map(b=>`<li>${l(b)}</li>`).join("")}</ul><h4><span aria-hidden="true">×</span> N\
-aughty traps</h4><ul>${A.map(b=>`<li>${l(b)}</li>`).join("")}</ul></section><p c\
+map(b=>`<li>${c(b)}</li>`).join("")}</ul><h4><span aria-hidden="true">×</span> N\
+aughty traps</h4><ul>${A.map(b=>`<li>${c(b)}</li>`).join("")}</ul></section><p c\
 lass="santa-signoff">Even Santa verifies twice.</p><button type="button" class="\
 button button-green" data-open="${y}">Revisit Day ${y}</button>`}else{const g=i.
-status==="in-progress";p=`<h3>${l(c.short)}</h3>${g?`<p class="santa-progress">${i.
+status==="in-progress";p=`<h3>${c(l.short)}</h3>${g?`<p class="santa-progress">${i.
 done} of 3 decisions complete</p><progress max="3" value="${i.done}" aria-label=\
-"Day ${y} decisions complete">${i.done} of 3</progress><p>${l(E==="saved"?"Your \
+"Day ${y} decisions complete">${i.done} of 3</progress><p>${c(E==="saved"?"Your \
 progress is saved on this device.":Ct())}</p>`:"<p>This door is still ready for \
 you. Open it whenever you’re ready.</p>"}<div class="santa-waiting"><h4>Your h\
 abit recap is waiting.</h4><p>Finish the lesson to reveal its Nice habits and Na\
@@ -303,7 +304,7 @@ DayPicker" data-santa-select>${D.map(g=>`<option value="${g.id}" ${g.id===y?"sel
 ected":""}>Day ${g.id} · ${x(g.id,a)?d.completed.includes(g.id)?"reviewed":d.opened.
 includes(g.id)?"in progress":"ready":"upcoming"}</option>`).join("")}</select></\
 label><p class="santa-day"><span aria-hidden="true">${String(y).padStart(2,"0")}\
-</span> Day ${y} · ${l(u)}</p>${p}<button type="button" class="santa-listen" da\
+</span> Day ${y} · ${c(u)}</p>${p}<button type="button" class="santa-listen" da\
 ta-listen-santa data-listen="${y}" aria-label="Listen to Day ${y}" aria-pressed=\
 "false">${ke("Listen")}</button>`;for(const g of W("[data-chalet-day]"))g.classList.
 toggle("is-santa-selected",Number(g.dataset.chaletDay)===y);const h=o("#santaDay\
@@ -317,23 +318,23 @@ a,s]of Object.entries(Un(e))){const r=o(`[data-category="${a}"] [data-category-c
 ount]`);r&&(r.textContent=a==="all"?String(s):`(${s})`)}const t=Pe();y===null&&(y=
 d.opened.filter(a=>x(a)).slice(-1)[0]||t.releasedThrough||1);const n=e.filter(a=>nt===
 "all"||a.category===nt);o("#doorsGrid").innerHTML=n.map(a=>{const s=x(a.id),r=!s,
-i=s&&d.opened.includes(a.id),c=s&&d.completed.includes(a.id),u=t.phase==="during"&&
+i=s&&d.opened.includes(a.id),l=s&&d.completed.includes(a.id),u=t.phase==="during"&&
 t.day===a.id,p=d.audience==="everyone"?S[a.id]?.role||"Upcoming door":`${d.audience}\
- perspective`,h=c?"completed":r?"upcoming":u?"today":i?"opened":"available",g=c?
+ perspective`,h=l?"completed":r?"upcoming":u?"today":i?"opened":"available",g=l?
 d.readings.includes(a.id)?"Reviewed · source bonus earned":"Reviewed · lesson c\
-omplete":"Opened · lesson to finish",M=`Opens ${a.id} Dec · 09:00 CET`,A=c?"Re\
+omplete":"Opened · lesson to finish",M=`Opens ${a.id} Dec · 09:00 CET`,A=l?"Re\
 viewed":i?"In progress":r?"Upcoming":u?"Today’s door":"Ready to open",b=r?Bt(a.
-id):i||c?`${g}. ${p}.`:"Open this lesson.",Ra=String(a.id).padStart(2,"0"),fn=`t\
+id):i||l?`${g}. ${p}.`:"Open this lesson.",Ra=String(a.id).padStart(2,"0"),fn=`t\
 one-${(a.id-1)%8}`;return`<div class="door-card ${fn}${a.id===y?" is-santa-selec\
 ted":""}${r?" is-upcoming":""}" data-chalet-day="${a.id}">
-        <button class="advent-door ${fn}${i||c?" is-unwrapped":""}${u&&!c?" is-t\
+        <button class="advent-door ${fn}${i||l?" is-unwrapped":""}${u&&!l?" is-t\
 oday":""}${r?" is-upcoming":""}" data-door="${a.id}" data-door-status="${h}" typ\
 e="button"
-          aria-label="Day ${a.id}: ${l(a.short)}. ${l(b)}" title="${l(r?M:a.title)}\
+          aria-label="Day ${a.id}: ${c(a.short)}. ${c(b)}" title="${c(r?M:a.title)}\
 "${r?' aria-disabled="true"':""}>
           <span class="chalet-door-number">${Ra}</span>
-          <span class="chalet-door-title">${l(a.short)}</span>
-          <span class="chalet-door-state">${c?'<span aria-hidden="true">✓</span>\
+          <span class="chalet-door-title">${c(a.short)}</span>
+          <span class="chalet-door-state">${l?'<span aria-hidden="true">✓</span>\
  ':""}${A}</span>
         </button>
         <button type="button" class="door-listen" data-listen="${a.id}" aria-lab\
@@ -343,10 +344,10 @@ textContent=`${n.length} lessons shown`,o("#modeLabel").textContent=t.phase==="b
 efore"?"A daily December tradition.":t.phase==="during"?`Day ${t.day} of 24 · da\
 ily unlock at 09:00 CET.`:"All 24 lessons are available.",o("#modeDetail").textContent=
 "Released lessons stay available. A new door opens at 09:00 CET.",o("#nestorDoor\
-Message").textContent=Ft(),o("#contextFilter").value=d.context,ct=Z(),W("[data-a\
+Message").textContent=Ft(),o("#contextFilter").value=d.context,lt=Z(),W("[data-a\
 udience]").forEach(a=>{const s=a.dataset.audience===d.audience;a.classList.toggle(
 "active",s),a.setAttribute("aria-pressed",s)})}function J(e){if(k(),!D.find(s=>s.
-id===e))return;if(y=e,Yt(),!x(e)){lt(e),!o("#lessonDialog").open&&/^#day=/.test(
+id===e))return;if(y=e,Yt(),!x(e)){ct(e),!o("#lessonDialog").open&&/^#day=/.test(
 location.hash)&&history.replaceState(null,"","#calendar");return}o("#lessonDialo\
 g").open||(Qe=xt()),o("#welcomeDialog").open&&o("#welcomeDialog").close(),o("#ho\
 lidayDialog").open&&ut==="christmas"&&o("#holidayDialog").close(),he(!1);const n=d.
@@ -376,14 +377,14 @@ opened.includes(1)&&!d.completed.includes(1)&&_t()}}function Q(){queueMicrotask(
 He)}function Yn(e){return typeof e=="string"&&/^assets\/lessons\/[a-z0-9-]+\.webp$/.
 test(e)?e:""}function B(e){const t=mn[e.id],n=t&&bn[t.artwork];return n&&Yn(n.src)?
 {...t,...n}:null}function Gn(e){const t=B(e);return t?`<figure class="lesson-vis\
-ual"><div class="lesson-visual-image"><img src="${l(t.src)}" alt="${l(t.alt)}" w\
+ual"><div class="lesson-visual-image"><img src="${c(t.src)}" alt="${c(t.alt)}" w\
 idth="1536" height="1024" decoding="async"><span class="artwork-label">ILLUSTRAT\
 IVE ARTWORK</span></div><figcaption><div class="lab-kicker">SEE THE LESSON</div>\
-<p class="visual-caption">${l(t.caption)}</p><dl>${[["The risk",t.risk],["The si\
-gnal",t.signal],["Your action",t.action]].map(([n,a])=>`<div><dt>${n}</dt><dd>${l(
+<p class="visual-caption">${c(t.caption)}</p><dl>${[["The risk",t.risk],["The si\
+gnal",t.signal],["Your action",t.action]].map(([n,a])=>`<div><dt>${n}</dt><dd>${c(
 a)}</dd></div>`).join("")}</dl><small>AI-generated concept scene, not an inciden\
 t photograph.</small></figcaption></figure>`:""}function jn(e){const t=B(e);return t?
-`<div class="illustrated-card-hint"><img src="${l(t.src)}" alt="${l(t.alt)}" wid\
+`<div class="illustrated-card-hint"><img src="${c(t.src)}" alt="${c(t.alt)}" wid\
 th="93" height="62" loading="lazy"><span>Your lesson illustration is included in\
  both card formats.<small>Square: 1080 × 1080 · Status: 1080 × 1920 · labelled A\
 I-generated.</small></span></div>`:""}const qn=Math.floor(Math.random()*4294967296)||
@@ -397,65 +398,65 @@ const r=!n&&d.solved[e]?.includes(t);_[a]={selected:[],order:s.kind==="order"?Vn
 s.items.length,e*97+t*19):[],habits:s.kind==="habits"?s.cards.map(i=>null):[],hint:!1,
 response:null,result:r?{correct:!0,earned:0,revisit:!0}:null}}return _[a]}function zn(e){
 return`<div class="framework-notes"><span>CONNECT THE LESSON</span>${S[e.id].frameworks.
-map(t=>`<div><b>${m(t.source,t.code)}</b><p>${l(t.why)}</p></div>`).join("")}</d\
+map(t=>`<div><b>${m(t.source,t.code)}</b><p>${c(t.why)}</p></div>`).join("")}</d\
 iv>`}function _n(e,t){if(!t.result)return"";{const n=t.result,a=n.correct?'<butt\
 on class="button button-green" data-next-stage>Continue →</button>':'<button c\
 lass="button button-green" data-retry-step>Try again →</button>';return`<div c\
-lass="decision-feedback" role="status" tabindex="-1"><p>${l(n.feedback||(n.correct?
+lass="decision-feedback" role="status" tabindex="-1"><p>${c(n.feedback||(n.correct?
 "Decision completed.":"Try again."))}</p>${a}</div>`}}function Xn(e){const t=S[e.
 id],n=B(e),a=d.completed.includes(e.id),s=d.readings.includes(e.id),r=`<div clas\
 s="game-stage-track" aria-label="Daily decision progress">${t.steps.map((A,b)=>`\
 <button data-stage="${b}" ${b>v.firstUnsolved(d,e.id)?"disabled":""} class="${d.
 solved[e.id]?.includes(b)?"solved":""} ${w===b?"current":""}"><span>${d.solved[e.
-id]?.includes(b)?"✦":String(b+1).padStart(2,"0")}</span><small>${l(["Understan\
+id]?.includes(b)?"✦":String(b+1).padStart(2,"0")}</span><small>${c(["Understan\
 d","Decide","Protect"][b])}</small></button>`).join("")}<div><b>${ve(e.id)}</b><\
-small>/100 XP</small></div></div>`,i=`<div class="game-cover">${n?`<img src="${l(
-n.src)}" alt="${l(n.alt)}" width="400" height="267" decoding="async">`:""}<div><\
-span class="game-role">${l(t.role)}</span><p>${l(t.setup)}</p><small>Illustrativ\
+small>/100 XP</small></div></div>`,i=`<div class="game-cover">${n?`<img src="${c(
+n.src)}" alt="${c(n.alt)}" width="400" height="267" decoding="async">`:""}<div><\
+span class="game-role">${c(t.role)}</span><p>${c(t.setup)}</p><small>Illustrativ\
 e choices with feedback · source facts in the case file</small></div></div>`;if(w>=
 3&&a)return`${r}<section class="day-reward" data-day-reward tabindex="-1"><div c\
 lass="reward-wreath" aria-hidden="true"><span>✦</span><i></i><i></i><i></i></div\
 ><div class="lab-kicker">DAY ${e.id} PROTECTED · ${s?"100":"80"} XP</div><h3>Yo\
-u made the decisions.<br>Now make the habit stick.</h3><p>${l(e.takeaway)}</p><d\
-iv class="reward-habits">${t.habit.map(A=>`<p>${l(A)}</p>`).join("")}</div><div \
+u made the decisions.<br>Now make the habit stick.</h3><p>${c(e.takeaway)}</p><d\
+iv class="reward-habits">${t.habit.map(A=>`<p>${c(A)}</p>`).join("")}</div><div \
 class="reward-buttons"><button class="button button-green" data-tab="sources">${s?
 "Revisit your source bonus":"Unwrap the reading bonus · +20 XP"} →</button><but\
 ton class="button button-soft" data-replay-day>Replay decisions</button></div><b\
 utton class="subtle-button" data-celebrate="day">Replay the celebration ✧</butto\
-n></section>${zn(e)}`;const c=Math.min(w,2),u=t.steps[c],p=Y(e.id,c),h=!!p.result;
+n></section>${zn(e)}`;const l=Math.min(w,2),u=t.steps[l],p=Y(e.id,l),h=!!p.result;
 let g="";const M={select:"Check my decision",order:"Check the sequence",habits:"\
 Check my habits"}[u.kind];return u.kind==="choice"&&(g=`<div class="decision-opt\
-ions">${Xt(u,e.id*13+c*7).map((A,b)=>`<button data-game-choice="${A}" ${h?"disab\
+ions">${Xt(u,e.id*13+l*7).map((A,b)=>`<button data-game-choice="${A}" ${h?"disab\
 led":""} class="${h&&p.response===A?"chosen":""}"><span>${String.fromCharCode(65+
-b)}</span><span class="decision-option-text">${l(u.options[A].text)}</span><i ar\
+b)}</span><span class="decision-option-text">${c(u.options[A].text)}</span><i ar\
 ia-hidden="true">↗</i></button>`).join("")}</div>`),u.kind==="select"&&(g=`<p \
 class="interaction-hint">Choose every useful option, then check your decision.</\
-p><div class="evidence-options">${Ue(u.options.length,e.id*13+c*7).map(A=>`<butt\
+p><div class="evidence-options">${Ue(u.options.length,e.id*13+l*7).map(A=>`<butt\
 on role="checkbox" aria-checked="${p.selected.includes(A)}" data-evidence-option\
-="${A}" ${h?"disabled":""}><span>${p.selected.includes(A)?"✓":"+"}</span>${l(u.
+="${A}" ${h?"disabled":""}><span>${p.selected.includes(A)?"✓":"+"}</span>${c(u.
 options[A].text)}</button>`).join("")}</div>`),u.kind==="order"&&(g=`<p class="i\
 nteraction-hint">Move the cards into sequence. The arrow controls also work with\
  a keyboard.</p><ol class="sequence-cards">${p.order.map((A,b)=>`<li><span class\
-="sequence-position">${b+1}</span><p>${l(u.items[A].text)}</p><div><button data-\
+="sequence-position">${b+1}</span><p>${c(u.items[A].text)}</p><div><button data-\
 order-from="${b}" data-order-direction="-1" ${h||b===0?"disabled":""} aria-label\
 ="Move item ${b+1} up">↑</button><button data-order-from="${b}" data-order-dir\
 ection="1" ${h||b===p.order.length-1?"disabled":""} aria-label="Move item ${b+1}\
  down">↓</button></div></li>`).join("")}</ol>`),u.kind==="habits"&&(g=`<p clas\
 s="interaction-hint">Mark each move as a habit to do or a habit to avoid.</p><di\
-v class="habit-round">${Ue(u.cards.length,e.id*71+c*29).map(A=>{const b=u.cards[A];
-return`<div><p>${l(b.text)}</p><div role="group" aria-label="${l(b.text)}"><butt\
+v class="habit-round">${Ue(u.cards.length,e.id*71+l*29).map(A=>{const b=u.cards[A];
+return`<div><p>${c(b.text)}</p><div role="group" aria-label="${c(b.text)}"><butt\
 on data-habit-index="${A}" data-habit-value="do" aria-pressed="${p.habits[A]===!0}\
 " ${h?"disabled":""}>Do ✓</button><button data-habit-index="${A}" data-habit-v\
 alue="avoid" aria-pressed="${p.habits[A]===!1}" ${h?"disabled":""}>Do not ×</but\
 ton></div></div>`}).join("")}</div>`),`${r}${i}<section class="decision-round"><\
-div class="decision-kicker"><span>DECISION ${c+1} OF 3</span><b>${d.solved[e.id]?.
-includes(c)?"20 XP earned":"20 XP to discover"}</b></div><h3 tabindex="-1" data-\
-decision-title>${l(u.title)}</h3><p>${l(u.body)}</p>${g}${h?"":`<div class="deci\
+div class="decision-kicker"><span>DECISION ${l+1} OF 3</span><b>${d.solved[e.id]?.
+includes(l)?"20 XP earned":"20 XP to discover"}</b></div><h3 tabindex="-1" data-\
+decision-title>${c(u.title)}</h3><p>${c(u.body)}</p>${g}${h?"":`<div class="deci\
 sion-actions">${M?`<button type="button" class="button button-green check-decisi\
-on" data-check-step>${l(M)} →</button>`:""}<button type="button" class="clue-b\
+on" data-check-step>${c(M)} →</button>`:""}<button type="button" class="clue-b\
 utton" data-game-hint aria-expanded="${!!p.hint}" aria-controls="gameClue">${p.hint?
 "Hide the clue":"A little clue?"} ✧</button></div><div class="game-clue" id="gam\
-eClue" ${p.hint?"":"hidden"}>${l(u.hint)}</div>`}${_n(u,p)}${window.WINTERWATCH_GRADER?
+eClue" ${p.hint?"":"hidden"}>${c(u.hint)}</div>`}${_n(u,p)}${window.WINTERWATCH_GRADER?
 "":'<p role="status">Answer checking is unavailable in this view. You can explor\
 e the questions, briefing and playbook.</p>'}</section><p class="game-reassuranc\
 e">Try, learn and try again. A wrong answer does not remove earned points.</p>`}
@@ -470,9 +471,9 @@ result)return;const s=n.kind==="choice"?e:n.kind==="select"?a.selected:n.kind===
 n.options.length))){if(n.kind==="habits"&&s.some(r=>typeof r!="boolean")){$("Cla\
 ssify each habit before checking.");return}if(n.kind==="select"&&!s.length){$("C\
 hoose the evidence you would use.");return}a.response=Array.isArray(s)?[...s]:s;
-{if(a.pending)return;a.pending=!0;const r=w,i=L,c=await Zt(t.id,r,a.response);if(a.
-pending=!1,!c||f!==t.id||w!==r||L!==i||!U()||_[t.id+"-"+r]!==a)return;a.result={
-...v.recordStep(d,t.id,r,c.correct),feedback:c.feedback}}a.result.completed&&v.recordLearningDay(
+{if(a.pending)return;a.pending=!0;const r=w,i=L,l=await Zt(t.id,r,a.response);if(a.
+pending=!1,!l||f!==t.id||w!==r||L!==i||!U()||_[t.id+"-"+r]!==a)return;a.result={
+...v.recordStep(d,t.id,r,l.correct),feedback:l.feedback}}a.result.completed&&v.recordLearningDay(
 d,Z()),K(),I(),P(),o(".decision-feedback")?.focus({preventScroll:!0}),a.result.completed?
 gt("day"):a.result.earned&&$(`+${a.result.earned} XP · Decision unlocked.`)}}function Zn(){
 U()&&(w=Math.min(3,w+1),I(),o("#lessonDialog").scrollTop=0,w===3?o("[data-day-re\
@@ -482,13 +483,13 @@ return`<section class="reading-quest ${a?"reading-won":""}"><div class="reading-
 quest-top"><span class="reading-book" aria-hidden="true">▱</span><div><div class\
 ="lab-kicker">THE EVIDENCE BONUS · 20 XP</div><h3>${a?"One source. A little mor\
 e wisdom.":"Go one layer deeper."}</h3></div><b>${a?"✓ UNLOCKED":"+20 XP"}</b>\
-</div><p>${l(t.locator)} · ${m(t.source,"Open the primary source")}</p>${n.excerpt?
-`<blockquote>“${l(n.excerpt)}”<cite>${l(n.excerptAt||n.org)}</cite></blockqu\
-ote>`:""}<p class="reading-question">${l(t.question)}</p><div class="reading-opt\
+</div><p>${c(t.locator)} · ${m(t.source,"Open the primary source")}</p>${n.excerpt?
+`<blockquote>“${c(n.excerpt)}”<cite>${c(n.excerptAt||n.org)}</cite></blockqu\
+ote>`:""}<p class="reading-question">${c(t.question)}</p><div class="reading-opt\
 ions">${Xt(t,e.id*43).map(s=>`<button data-reading-answer="${s}" ${a?"disabled":
-""} class="">${l(t.options[s].text)}</button>`).join("")}</div><div class="readi\
-ng-feedback" role="status" tabindex="-1">${a?"✦ Evidence bonus earned. "+l(X||
-"Reading completed."):X?l(X):"Read, connect the evidence and choose the best ans\
+""} class="">${c(t.options[s].text)}</button>`).join("")}</div><div class="readi\
+ng-feedback" role="status" tabindex="-1">${a?"✦ Evidence bonus earned. "+c(X||
+"Reading completed."):X?c(X):"Read, connect the evidence and choose the best ans\
 wer. Points reward the answer, not a claim that an external page was read."}</di\
 v>${a?'<button class="subtle-button" data-celebrate="reading">Replay the reading\
  celebration ✧</button>':""}</section>`}async function Jn(e){const t=D.find(s=>s.
@@ -498,7 +499,7 @@ X=r.feedback}a.earned&&(K(),P()),I(),o(".reading-feedback")?.focus({preventScrol
 a.earned&&gt("reading")}function gt(e,t=!1){if(!["day","reading"].includes(e)||(H.
 length&&Ut(),$(t?"Celebration replayed · your earned points stay the same.":e===
 "day"?`Day ${f} complete · ${ve(f)} XP earned.`:"Evidence bonus unlocked · +20 \
-XP."),ce()))return;const n=document.createElement("div");n.className=`celebratio\
+XP."),le()))return;const n=document.createElement("div");n.className=`celebratio\
 n-layer ${e==="reading"?"reading-celebration":"day-celebration"}`,n.setAttribute(
 "aria-hidden","true"),n.innerHTML=`<div class="celebration-emblem">${e==="readin\
 g"?"▱":"✦"}<span>${e==="reading"?"A LITTLE MORE WISDOM":"DAY "+f+" PROTECTED"}\
@@ -508,8 +509,8 @@ s*37%90}%;--size:${14+s%4*7}px;--delay:${s%6*45}ms">${s%3===0?"✧":s%3===1?"❄
 onDialog").open?o("#lessonDialog"):document.body).append(n),setTimeout(()=>n.remove(),
 e==="reading"?2e3:2600)}function Qn(e){const t=S[e.id].legal||[];return t.length?
 `<div class="legal-brief"><div class="lab-kicker">FROM THE RULE TO THE DECISION<\
-/div>${t.map(n=>`<article><b>${m(n.source,n.article)}</b><blockquote>“${l(n.excerpt)}\
-”</blockquote><p>${l(n.meaning)}</p></article>`).join("")}<small>Short excerpt\
+/div>${t.map(n=>`<article><b>${m(n.source,n.article)}</b><blockquote>“${c(n.excerpt)}\
+”</blockquote><p>${c(n.meaning)}</p></article>`).join("")}<small>Short excerpt\
 s need the full article, legal role, national context and current application da\
 te.</small></div>`:""}function ea(){return'<section class="jurisdiction-atlas" a\
 ria-label="Country training profiles"><div class="atlas-heading"><div><div class\
@@ -529,36 +530,36 @@ te below and confirm the responsible authority, entity and sector. Your choice s
 tays in this page; it does not detect your location.</p></div><label class="coun\
 try-select">Country for this exercise <select data-country-select><option value=\
 "" disabled ${d.country?"":"selected"}>Select your country…</option>${Te.map(t=>`\
-<option value="${t.id}" ${t.id===d.country?"selected":""}>${l(t.name)}</option>`).
+<option value="${t.id}" ${t.id===d.country?"selected":""}>${c(t.name)}</option>`).
 join("")}</select></label><details class="country-atlas-inline" ${e?"open":""}><\
 summary>About the eight detailed country profiles</summary>${ea()}</details>`}function bt(){
 const e=Te.find(n=>n.id===d.country),t=de.find(n=>n.id===d.country);return e?`<s\
 ection class="country-card"><p class="country-selection-status" role="status">Sh\
-owing contact routes for <b>${l(e.name)}</b>.</p><h3>Match the issue to the resp\
-onsible party.</h3>${t?"":`<p>This edition has no detailed NIS2 profile for ${l(
+owing contact routes for <b>${c(e.name)}</b>.</p><h3>Match the issue to the resp\
+onsible party.</h3>${t?"":`<p>This edition has no detailed NIS2 profile for ${c(
 e.name)}. Use the official directories below to find its current authorities; no\
  national commencement or deadline is assumed.</p>`}<div class="stakeholder-card\
 s"><article><b>Cyber incident · national CSIRT / competent authority</b><p>${t?
-`${l(t.authority)}. <a href="${l(Ee(t.report))}" target="_blank" rel="noopener n\
-oreferrer">${l(t.reportLabel)} ↗</a>`:`${m("csirts","Open the national CSIRT d\
-irectory")} and find ${l(e.name)}`}. Confirm the designated reporting channel, s\
+`${c(t.authority)}. <a href="${c(Ee(t.report))}" target="_blank" rel="noopener n\
+oreferrer">${c(t.reportLabel)} ↗</a>`:`${m("csirts","Open the national CSIRT d\
+irectory")} and find ${c(e.name)}`}. Confirm the designated reporting channel, s\
 ignificance threshold and entity scope.</p></article><article><b>Personal-data b\
-reach · competent DPA</b><p>${t?`<a href="${l(Ee(t.privacy))}" target="_blank" \
-rel="noopener noreferrer">${l(t.privacyLabel)} ↗</a>`:`${m("dpas","Open the ED\
-PB authority directory")} and find ${l(e.name)}`}. Confirm competence for the co\
+reach · competent DPA</b><p>${t?`<a href="${c(Ee(t.privacy))}" target="_blank" \
+rel="noopener noreferrer">${c(t.privacyLabel)} ↗</a>`:`${m("dpas","Open the ED\
+PB authority directory")} and find ${c(e.name)}`}. Confirm competence for the co\
 ntroller and any cross-border processing; a processor informs its controller.</p\
 ></article><article><b>Financial services · sector authority</b><p>Covered finan\
 cial entities use their competent authority’s DORA process${t?.financial?` · <\
-a href="${l(Ee(t.financial))}" target="_blank" rel="noopener noreferrer">${l(t.financialLabel)}\
+a href="${c(Ee(t.financial))}" target="_blank" rel="noopener noreferrer">${c(t.financialLabel)}\
  ↗</a>`:""}. Confirm the entity’s supervisor and current reporting procedure.<\
 /p></article><article><b>Connected product · manufacturer reporting</b><p>Applic\
 able manufacturers follow the ${m("cra","CRA Single Reporting Platform guidance")}\
 . Assess the product role and reporting trigger separately.</p></article><articl\
 e><b>AI issue · designated national authority</b><p>${m("aiNational","Open AI A\
-ct national resources")} and select ${l(e.name)}. Check the AI use, operator rol\
+ct national resources")} and select ${c(e.name)}. Check the AI use, operator rol\
 e and current competent authority.</p></article><article><b>Suspected crime · na\
 tional police</b><p>${m("police","Find national cybercrime reporting routes")} f\
-or ${l(e.name)}. Europol’s directory points to national routes; it is not a publ\
+or ${c(e.name)}. Europol’s directory points to national routes; it is not a publ\
 ic incident-reporting desk.</p></article></div><p class="source-note">Country se\
 lection does not decide entity scope, DPA competence or every applicable reporti\
 ng duty. More than one route may apply. Confirm recipients from official sources\
@@ -567,11 +568,11 @@ ard"><h3>Choose a country to view contact routes.</h3><p>No jurisdiction is assu
 med. For a cross-border organisation, involve privacy / legal to establish the c\
 ompetent authorities.</p></section>'}function Jt(){const e=de.find(t=>t.id===d.country);
 return e?`${bt()}<section class="country-card"><div class="country-card-heading"\
-><span>${l(e.status)}</span><h3>${l(e.name)} · NIS2 profile</h3>${e.effective?`\
+><span>${c(e.status)}</span><h3>${c(e.name)} · NIS2 profile</h3>${e.effective?`\
 <p>National NIS2 commencement: <b>${vt(e.effective)}</b></p>`:"<p>Check for a cu\
-rrent enacted NIS2 commencement date in the official sources.</p>"}</div><p>${l(
+rrent enacted NIS2 commencement date in the official sources.</p>"}</div><p>${c(
 e.note)}</p>${e.milestones.length?`<div class="national-milestones">${e.milestones.
-map(t=>`<div><time>${vt(t.date)}</time><b>${l(t.name)}</b><p>${l(t.detail)} ${m(
+map(t=>`<div><time>${vt(t.date)}</time><b>${c(t.name)}</b><p>${c(t.detail)} ${m(
 t.source,"Source")}</p></div>`).join("")}</div>`:""}<p class="source-note">${m(e.
 source,"Read the national source")}. Verify current scope, enactment and later c\
 hanges before relying on these dates.</p></section>`:bt()}function ta(e){const t=B(
@@ -580,7 +581,7 @@ EV. 3 · CSF 2.0</div><h3>Follow the incident. Keep learning.</h3><p>Detect, Res
 ond and Recover describe incident handling. Govern, Identify and Protect support\
  preparation; improvement feeds every part. These are connected functions, not s\
 ix mandatory steps in a line.</p><div class="process-cards"><article><b>01 · DET\
-ECT</b><p>${l(t?.signal||"Connect relevant identity, service and data signals.")}\
+ECT</b><p>${c(t?.signal||"Connect relevant identity, service and data signals.")}\
 </p></article><article><b>02 · RESPOND</b><p>Scope the impact, preserve evidence\
 , contain affected authority and coordinate the right stakeholders.</p></article\
 ><article><b>03 · RECOVER</b><p>Restore a trusted, tested workflow; monitor it a\
@@ -599,19 +600,19 @@ e">Facts and assistance can be shared before the root cause is final. Use secure
 function aa(e){return R==="play"||R==="mission"?Xn(e):R==="briefing"?`<button ty\
 pe="button" class="briefing-listen" data-listen-panel aria-pressed="false">${ke(
 "Listen to this briefing")}</button>${Gn(e)}<div class="briefing-layout"><div><h\
-3>What happened?</h3><p>${l(e.summary)}</p><h4>What went wrong or could go wrong\
-?</h4><p>${l(e.failure)}</p><p class="source-note">Evidence: ${e.sources.slice(0,
+3>What happened?</h3><p>${c(e.summary)}</p><h4>What went wrong or could go wrong\
+?</h4><p>${c(e.failure)}</p><p class="source-note">Evidence: ${e.sources.slice(0,
 2).map(t=>m(t,N[t].org)).join(" · ")}. Operational actions below are training r\
 ecommendations.</p></div><aside class="takeaway"><div class="eyebrow">YOUR TAKEA\
-WAY</div><h3>${l(e.takeaway)}</h3><p>Small actions, shared across teams. Earn up\
+WAY</div><h3>${c(e.takeaway)}</h3><p>Small actions, shared across teams. Earn up\
  to <b>100 XP</b> with this lesson.</p><button class="mission-link" data-tab="pl\
 ay">Play the decisions →</button></aside></div><div class="lens-switch" role="gr\
 oup" aria-label="Choose lesson perspective">${["technical","business","operation\
 s"].map(t=>`<button data-lens="${t}" class="${t===z?"active":""}" aria-pressed="${t===
 z}">${t[0].toUpperCase()+t.slice(1)}</button>`).join("")}</div><div class="lens-\
-card"><b>FOR ${l(z.toUpperCase())} TEAMS</b><p>${l(e.lenses[z])}</p></div>`:R===
+card"><b>FOR ${c(z.toUpperCase())} TEAMS</b><p>${c(e.lenses[z])}</p></div>`:R===
 "timeline"?`<h3>The moments that matter.</h3><ol class="timeline">${e.timeline.map(
-([t,n])=>`<li><time>${l(t)}</time><p>${l(n)}</p></li>`).join("")}</ol><div class\
+([t,n])=>`<li><time>${c(t)}</time><p>${c(n)}</p></li>`).join("")}</ol><div class\
 ="fact-callout">${/fictional/i.test(e.kind)?"This is an invented training scenar\
 io.":e.kind.includes("workshop")||e.kind.includes("practice")||e.kind.includes("\
 Everyday")?"Workflow moments and verified source dates are distinguished above.":
@@ -620,21 +621,21 @@ div>`:R==="lab"?`<div class="lab-kicker">CONFIGURE · OBSERVE · VALIDATE</div><
 >Make the control testable.</h3><p>Tool-agnostic recipe for your SIEM, identity,\
  endpoint, network or governance workflow. Field names below are illustrative; m\
 ap them to your own telemetry and permissions.</p><ol class="config-list">${e.steps.
-map(t=>`<li>${l(t)}</li>`).join("")}</ol><div class="code-header"><span>ILLUSTRA\
+map(t=>`<li>${c(t)}</li>`).join("")}</ol><div class="code-header"><span>ILLUSTRA\
 TIVE LOGIC · NOT A DROP-IN RULE</span><button class="copy-button" data-copy-rule\
->Copy</button></div><pre class="code-block">${l(e.logic)}</pre>${e.hunt?`<h4>${l(
-e.hunt.title)}</h4><p>${l(e.hunt.setup)}</p><div class="code-header"><span>READ-\
+>Copy</button></div><pre class="code-block">${c(e.logic)}</pre>${e.hunt?`<h4>${c(
+e.hunt.title)}</h4><p>${c(e.hunt.setup)}</p><div class="code-header"><span>READ-\
 ONLY KQL · TUNE BEFORE ALERTING</span><button class="copy-button" data-copy-hunt\
->Copy</button></div><pre class="code-block">${l(e.hunt.code)}</pre>`:""}<div cla\
-ss="lab-meta"><div><h4>Safe validation</h4><p>${l(e.test)}</p></div><div><h4>Tun\
-ing & visibility limits</h4><p>${l(e.noise)}</p></div></div><div class="fact-cal\
+>Copy</button></div><pre class="code-block">${c(e.hunt.code)}</pre>`:""}<div cla\
+ss="lab-meta"><div><h4>Safe validation</h4><p>${c(e.test)}</p></div><div><h4>Tun\
+ing & visibility limits</h4><p>${c(e.noise)}</p></div></div><div class="fact-cal\
 lout lab-callout">Use written authorisation, agreed scope and synthetic data. Va\
 lidate telemetry and thresholds before enabling blocking. Product-specific deplo\
 yment steps must follow current vendor documentation.</div>`:R==="playbook"?`${ta(
 e)}${na(e)}<h3>A calm plan for a difficult moment.</h3><p>Adapt the sequence to \
 your incident severity and safety needs. Record times, decisions, evidence and u\
 nknowns.</p><ol class="playbook-list">${e.response.map(t=>{const[n,...a]=t.split(
-" · ");return`<li><b>${l(n)}</b><p>${l(a.join(" · "))}</p></li>`}).join("")}</\
+" · ");return`<li><b>${c(n)}</b><p>${c(a.join(" · "))}</p></li>`}).join("")}</\
 ol><div class="response-footer"><p>Consider customer / supplier contracts, data \
 protection, sector rules and criminal reporting separately.</p><div class="playb\
 ook-downloads"><button class="button button-green" data-download-playbook>Downlo\
@@ -645,15 +646,15 @@ eporting>Authority routes & reporting clocks →</button>`:`${Kn(e)}${Qn(e)}<h3>
 Read more. Make the connection.</h3><p>Primary sources and official guidance. Di\
 stinguish reported evidence, provider assessments, legal duties and our training\
  recommendations.</p><ul class="source-list">${e.sources.map(t=>{const n=N[t];return`\
-<li>${m(t)}<small>${l(n.org)} · ${l(n.kind)}</small>${n.excerpt?`<blockquote>“${l(
-n.excerpt)}”<cite>${l(n.excerptAt||n.org)}</cite></blockquote>`:""}<p><b>Read \
-& reflect:</b> ${l(n.activity)}</p></li>`}).join("")}</ul><p class="source-note"\
+<li>${m(t)}<small>${c(n.org)} · ${c(n.kind)}</small>${n.excerpt?`<blockquote>“${c(
+n.excerpt)}”<cite>${c(n.excerptAt||n.org)}</cite></blockquote>`:""}<p><b>Read \
+& reflect:</b> ${c(n.activity)}</p></li>`}).join("")}</ul><p class="source-note"\
 >ISO excerpts come only from public overview pages; the licensed standards are n\
 eeded for exact requirements. Legal scope, national procedures and later changes\
  need checking for an actual organisation.</p><div class="share-box"><div class=\
 "lab-kicker">GOOD IDEAS ARE BETTER SHARED</div><h3>Send a little wisdom.</h3>${jn(
 e)}<label class="share-label" for="shareDraft">Public lesson post</label><textar\
-ea id="shareDraft" rows="7" readonly autocomplete="off" spellcheck="false">${l(Be(
+ea id="shareDraft" rows="7" readonly autocomplete="off" spellcheck="false">${c(Be(
 e))}</textarea><div class="share-actions"><button class="button button-green" da\
 ta-linkedin>in &nbsp; LinkedIn ↗</button><button data-copy-post>Copy post</butto\
 n><button data-card="square">Square card ↓</button><button data-card="status">St\
@@ -662,14 +663,14 @@ rce-note">Sharing uses public lesson content only. The post is copied first, the
 n LinkedIn opens this public lesson. If a popup is blocked, use the link below. \
 Edit it in your social app. Source and social platforms handle visits under thei\
 r own privacy terms. Nothing posts automatically.</p><p class="source-note"><a h\
-ref="${l(Qt(e))}" target="_blank" rel="noopener noreferrer">Open LinkedIn after \
+ref="${c(Qt(e))}" target="_blank" rel="noopener noreferrer">Open LinkedIn after \
 copying the post ↗</a></p></div>`}function ve(e){return v.dayXp(d,e)}function I(){
 k();const e=D.find(n=>n.id===f);if(!e||!U())return;const t=d.completed.includes(
 e.id);o("#lessonContent").innerHTML=`<p class="sr-only" data-dialog-status role=\
 "status" aria-live="polite"></p><div class="modal-heading"><button class="close-\
 dialog" data-close aria-label="Close lesson">×</button><div class="modal-topline\
-">DAY ${String(e.id).padStart(2,"0")} / 24 <span>·</span> ${l(at[e.category].toUpperCase())}\
-<span class="status-badge">${l(e.kind)}</span></div><h2 id="lessonTitle">${l(e.title)}\
+">DAY ${String(e.id).padStart(2,"0")} / 24 <span>·</span> ${c(at[e.category].toUpperCase())}\
+<span class="status-badge">${c(e.kind)}</span></div><h2 id="lessonTitle">${c(e.title)}\
 </h2><div class="lesson-access-tools"><button type="button" data-listen-panel ar\
 ia-pressed="false">${ke("Listen")}</button><button type="button" data-accessibil\
 ity aria-label="Accessibility" aria-haspopup="dialog" aria-controls="accessibili\
@@ -679,7 +680,7 @@ nejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="1
 0"/><circle cx="12" cy="7" r="1" fill="currentColor"/><path d="m7 10 5 1 5-1m-5 \
 1v5m0-2-3 4m3-4 3 4"/></svg><span class="accessibility-label">Accessibility</spa\
 n></button></div><p class="listen-status" data-listen-status role="status" aria-\
-live="polite"></p><p>${l(e.takeaway)} <span class="lesson-duration">${e.minutes}\
+live="polite"></p><p>${c(e.takeaway)} <span class="lesson-duration">${e.minutes}\
  min · ${ve(e.id)} / 100 XP</span></p>${e.id===24?'<button type="button" class=\
 "holiday-replay" data-holiday-greeting>Nestor’s holiday hello</button>':""}</d\
 iv><div class="lesson-tabs" role="tablist" aria-label="Lesson sections">${[["pla\
@@ -787,35 +788,35 @@ src,new Promise(n=>{const a=new Image;a.decoding="async",a.onload=()=>n(a),a.one
 ()=>{je.delete(t.src),n(null)},a.src=t.src})),je.get(t.src)):Promise.resolve(null)}
 function ia(e,t,n){const a=[];let s="";for(const r of String(t).split(/\s+/)){const i=s?
 s+" "+r:r;s&&e.measureText(i).width>n?(a.push(s),s=r):s=i}return s&&a.push(s),a}
-function O(e,t,n,{size:a=24,minSize:s=16,family:r="Arial",color:i="#e8e5ce",spacing:c=1.25}={}){
-let u=a,p;do{if(e.font=`${u}px ${r}`,p=ia(e,t,n.w),p.length*u*c<=n.h||u<=s)break;
-u-=1}while(u>=s);const h=Math.max(1,Math.floor(n.h/(u*c)));if(p.length>h){p=p.slice(
+function O(e,t,n,{size:a=24,minSize:s=16,family:r="Arial",color:i="#e8e5ce",spacing:l=1.25}={}){
+let u=a,p;do{if(e.font=`${u}px ${r}`,p=ia(e,t,n.w),p.length*u*l<=n.h||u<=s)break;
+u-=1}while(u>=s);const h=Math.max(1,Math.floor(n.h/(u*l)));if(p.length>h){p=p.slice(
 0,h);let g=p[h-1];for(;g&&e.measureText(g+"…").width>n.w;)g=g.slice(0,-1);p[h-
 1]=g+"…"}e.fillStyle=i,e.textBaseline="top",p.forEach((g,M)=>e.fillText(g,n.x,
-n.y+M*u*c))}function la(e,t,n){const a=Math.min(n.w/t.naturalWidth,n.h/t.naturalHeight),
+n.y+M*u*l))}function ca(e,t,n){const a=Math.min(n.w/t.naturalWidth,n.h/t.naturalHeight),
 s=t.naturalWidth*a,r=t.naturalHeight*a;e.drawImage(t,n.x+(n.w-s)/2,n.y+(n.h-r)/2,
-s,r)}function nn(e,t,n,a,{size:s=18,color:r="#c9d2bc",tracking:i=6,family:c="Ari\
-al"}={}){e.font=`${s}px ${c}`,e.fillStyle=r,e.textBaseline="top";let u=n;for(const p of t)
-e.fillText(p,u,a),u+=e.measureText(p).width+i}function ca(e){return e==="status"?
+s,r)}function nn(e,t,n,a,{size:s=18,color:r="#c9d2bc",tracking:i=6,family:l="Ari\
+al"}={}){e.font=`${s}px ${l}`,e.fillStyle=r,e.textBaseline="top";let u=n;for(const p of t)
+e.fillText(p,u,a),u+=e.measureText(p).width+i}function la(e){return e==="status"?
 {height:1920,headerY:103,subY:150,dayY:252,title:{x:90,y:340,w:900,h:245},image:{
 x:80,y:650,w:920,h:615},creditY:1290,takeawayLabelY:1344,takeaway:{x:95,y:1380,w:890,
 h:180},actionLabelY:1598,action:{x:95,y:1630,w:890,h:83},source:{x:95,y:1725,w:890,
 h:50},reviewY:1780,tagsY:1843}:{height:1080,headerY:73,subY:117,dayY:188,title:{
 x:80,y:250,w:920,h:154},image:{x:80,y:425,w:470,h:315},creditY:756,takeawayLabelY:443,
 takeaway:{x:585,y:481,w:415,h:245},actionLabelY:794,action:{x:80,y:822,w:920,h:55},
-source:{x:80,y:885,w:920,h:43},reviewY:937,tagsY:1003}}async function da(e,t){const n=ca(
+source:{x:80,y:885,w:920,h:43},reviewY:937,tagsY:1003}}async function da(e,t){const n=la(
 t),a=B(e),s=await tn(e);if(a&&!s)return null;const r=document.createElement("can\
 vas");r.width=1080,r.height=n.height;const i=r.getContext("2d");if(!i)return null;
-i.fillStyle="#163c31",i.fillRect(0,0,1080,r.height);const c=i.createRadialGradient(
-920,r.height*.8,5,500,r.height*.5,1e3);c.addColorStop(0,"#31523c"),c.addColorStop(
-1,"#12372e"),i.fillStyle=c,i.fillRect(0,0,1080,r.height),i.strokeStyle="#b6a06b",
+i.fillStyle="#163c31",i.fillRect(0,0,1080,r.height);const l=i.createRadialGradient(
+920,r.height*.8,5,500,r.height*.5,1e3);l.addColorStop(0,"#31523c"),l.addColorStop(
+1,"#12372e"),i.fillStyle=l,i.fillRect(0,0,1080,r.height),i.strokeStyle="#b6a06b",
 i.lineWidth=2,i.strokeRect(38,38,1004,r.height-76),i.strokeRect(48,48,984,r.height-
 96);const u=t==="status"?90:80;nn(i,"✳ WINTERWATCH",u,n.headerY,{size:26,color:"\
 #bda16a",tracking:8}),nn(i,"A CYBER & AI ADVENT",u,n.subY,{size:18,color:"#c9d2b\
 c",tracking:6}),O(i,`DAY ${String(e.id).padStart(2,"0")} / 24     ·     ${at[e.
 category].toUpperCase()}`,{x:u,y:n.dayY,w:920,h:35},{size:22,minSize:18,color:"#\
 c3a56c"}),O(i,e.title,n.title,{size:t==="status"?80:58,minSize:t==="status"?58:42,
-family:"Georgia",color:"#f5eedc",spacing:1.12}),s&&la(i,s,n.image),O(i,"AI-gener\
+family:"Georgia",color:"#f5eedc",spacing:1.12}),s&&ca(i,s,n.image),O(i,"AI-gener\
 ated concept · not incident evidence",{x:n.image.x,y:n.creditY,w:920,h:26},{size:t===
 "status"?15:14,minSize:13,color:"#b9c9aa"}),O(i,"THE TAKEAWAY",{x:n.takeaway.x,y:n.
 takeawayLabelY,w:n.takeaway.w,h:25},{size:14,minSize:13,color:"#c5ad71"}),O(i,e.
@@ -835,13 +836,13 @@ n,e);if(!a){$("Card export could not complete. Copy the post instead.");return}c
 if(t&&navigator.canShare?.({files:[s]}))try{await navigator.share({files:[s],title:n.
 title,text:Be(n)});return}catch(r){if(r.name==="AbortError")return}Ge(a,s.name),
 $(e==="status"?"1080 × 1920 status card downloaded.":"1080 × 1080 social card d\
-ownloaded.")}function le(e,t,n){k(),o("#infoDialog").open||(et=xt()),he(!1),C="",
+ownloaded.")}function ce(e,t,n){k(),o("#infoDialog").open||(et=xt()),he(!1),C="",
 o("#lessonDialog").open&&o("#lessonDialog").close(),o("#infoContent").innerHTML=
 `<p class="sr-only" data-dialog-status role="status" aria-live="polite"></p><div\
  class="modal-heading"><button class="close-dialog" data-close-info aria-label="\
 Close panel">×</button><div class="eyebrow">THE WINTERWATCH FIELD NOTES</div><h2\
- id="infoTitle">${l(e)}</h2><p>${l(t)}</p></div><div class="guide-content">${n}<\
-/div>`,o("#infoDialog").showModal(),o("#infoDialog").scrollTop=0}function ua(){le(
+ id="infoTitle">${c(e)}</h2><p>${c(t)}</p></div><div class="guide-content">${n}<\
+/div>`,o("#infoDialog").showModal(),o("#infoDialog").scrollTop=0}function ua(){ce(
 "Learn by making the decision.","Three decisions, one useful habit, and an evide\
 nce bonus behind every pair of doors.",'<div class="guide-game-loop"><article><s\
 pan>01 · ENTER THE STORY</span><h3>Take a role.</h3><p>Become a customer, suppli\
@@ -868,13 +869,13 @@ k and let you retry. Replaying a won round never adds duplicate points. Progress
 owser storage is available. They are learning rewards, not proof of compliance o\
 r professional certification.</p><div class="guide-actions"><button class="butto\
 n button-green" data-progress>View progress</button><button class="button button\
--soft" data-dates>Countries, dates & duties →</button></div>')}function an(){le(
+-soft" data-dates>Countries, dates & duties →</button></div>')}function an(){ce(
 "Dates and duties, in context.","EU milestones and eight national NIS2 profiles.",
 `<p>Choose a country, then check the entity, sector, role and current source. En\
 acted law, phased duty, proposal and voluntary framework are different kinds of \
 information.</p>${ft(!0)}${Jt()}<h3>The EU milestones.</h3><div class="milestone\
--list">${At.map(e=>`<article><time>${vt(e.date)}</time><div><b>${l(e.name)}</b><\
-p>${l(e.detail)} ${m(e.source,"Official source")}</p></div></article>`).join("")}\
+-list">${At.map(e=>`<article><time>${vt(e.date)}</time><div><b>${c(e.name)}</b><\
+p>${c(e.detail)} ${m(e.source,"Official source")}</p></div></article>`).join("")}\
 </div><p class="source-note">The AI dates follow the current amended Commission \
 timeline. GDPR, DORA and applicable national cyber duties can already apply; a l\
 ater AI or product milestone is not a general grace period.</p><h3>Match the ins\
@@ -899,7 +900,7 @@ e=>e.id===d.country)?"Download EU + selected-country milestones":"Download EU mi
 lestones"} ↓</button><button class="subtle-button" data-open="17">Play the dates\
  challenge →</button></div>`),C="dates"}function vt(e){return new Intl.DateTimeFormat(
 "en-GB",{timeZone:"Etc/GMT-1",day:"2-digit",month:"short",year:"numeric"}).format(
-new Date(e+"T12:00:00Z"))}function sn(){le("The right people. The right clock.",
+new Date(e+"T12:00:00Z"))}function sn(){ce("The right people. The right clock.",
 "Training reference · reporting duties can overlap and depend on scope.",`${ft(
 !0)}${Jt()}<h3>Preserve evidence. Involve the incident lead early.</h3><p>Record\
  awareness and classification times, facts, affected services, known impact, unc\
@@ -979,17 +980,17 @@ t and source bonus",earned:e.length===24&&d.readings.length===24,icon:"♜",art:
 gift"}]}function on(e,t=!1){const n=e.filter(p=>G().some(h=>h.id===p.id&&h.earned));
 if(!n.length||(H=H.filter(p=>!n.some(h=>h.id===p.id)),H.length||clearTimeout(pe),
 $(`${t?"Badge celebration replayed":"Badge unlocked"}: ${n.map(p=>p.name).join("\
-, ")}.`),ce()))return;const a=document.createElement("div");a.className="celebra\
+, ")}.`),le()))return;const a=document.createElement("div");a.className="celebra\
 tion-layer badge-celebration",a.setAttribute("aria-hidden","true");const s=document.
 createElement("div");s.className="badge-reward";const r=document.createElement("\
 span");r.className="badge-reward-symbol",r.textContent=n[0].icon,s.append(r);const i=document.
 createElement("strong");i.textContent=t?"YOUR MILESTONE":"MILESTONE UNLOCKED",s.
-append(i);const c=document.createElement("h3");c.textContent=n[0].name,s.append(
-c);const u=document.createElement("p");u.textContent=n.length>1?`Plus ${n.length-
+append(i);const l=document.createElement("h3");l.textContent=n[0].name,s.append(
+l);const u=document.createElement("p");u.textContent=n.length>1?`Plus ${n.length-
 1} more milestone${n.length>2?"s":""}. Find them in Your progress.`:n[0].desc,s.
 append(u),a.append(s),W(".celebration-layer").forEach(p=>p.remove()),(o("#lesson\
 Dialog").open?o("#lessonDialog"):o("#infoDialog").open?o("#infoDialog"):document.
-body).append(a),setTimeout(()=>a.remove(),2600)}function rn(){le("Your progress.",
+body).append(a),setTimeout(()=>a.remove(),2600)}function rn(){ce("Your progress.",
 St(),`<div class="progress-stats"><div class="progress-stat"><strong>${ot().toLocaleString()}\
 </strong><span>of 2,400 XP</span></div><div class="progress-stat"><strong>${d.completed.
 length}<small>/24</small></strong><span>quests complete</span></div><div class="\
@@ -1005,14 +1006,14 @@ ntelpiece of milestones.</h3><p>${G().filter(e=>e.earned).length} of ${G().lengt
  badges unlocked. ${E==="unavailable"?"Browser storage must be available to keep\
  earned badges.":"Milestones stay earned when you return."}</p><div class="badge\
 s-grid">${G().map(e=>`<article class="badge ${e.earned?"earned":""}"><span class\
-="badge-art" aria-hidden="true">${Mn(e.art)}</span><b>${l(e.name)}</b><small>${e.
-earned?"Unlocked · ":"Not yet earned · "}${l(e.desc)}</small>${e.earned?`<butt\
+="badge-art" aria-hidden="true">${Mn(e.art)}</span><b>${c(e.name)}</b><small>${e.
+earned?"Unlocked · ":"Not yet earned · "}${c(e.desc)}</small>${e.earned?`<butt\
 on class="subtle-button" data-badge-celebrate="${e.id}" aria-label="Replay celeb\
-ration for ${l(e.name)}">Celebrate again ✦</button>`:""}</article>`).join("")}\
+ration for ${c(e.name)}">Celebrate again ✦</button>`:""}</article>`).join("")}\
 </div><h3>Choose your next discovery.</h3><div class="completion-list">${D.map(e=>`\
 <button class="${d.completed.includes(e.id)?"done":""}" data-open="${e.id}"><spa\
-n>${String(e.id).padStart(2,"0")}</span>${l(e.short)}<small>${ve(e.id)} XP</smal\
-l></button>`).join("")}</div><p class="source-note">${l(Ct())} Download a backup\
+n>${String(e.id).padStart(2,"0")}</span>${c(e.short)}<small>${ve(e.id)} XP</smal\
+l></button>`).join("")}</div><p class="source-note">${c(Ct())} Download a backup\
  to move progress to another device. Restore opens the file in this browser and \
 combines its progress with yours.</p><div class="guide-actions progress-close-ac\
 tions"><button type="button" class="button button-soft" data-download-progress ${d.
@@ -1021,13 +1022,13 @@ ss="button button-soft" data-restore-progress>Restore progress</button><input ty
 pe="file" accept=".json,application/json" id="progressBackupFile" hidden><button\
  type="button" class="button button-green" data-close-info>Close progress</butto\
 n></div>`),C="progress",o("#infoDialog [data-close-info]")?.setAttribute("aria-l\
-abel","Close progress")}function pa(){le("Reset all your progress?","This cannot\
+abel","Close progress")}function pa(){ce("Reset all your progress?","This cannot\
  be undone.",'<p>This clears saved quests, XP, reading bonuses, badges and strea\
 ks from this browser.</p><div class="guide-actions reset-confirm-actions"><butto\
 n type="button" class="button button-soft" data-cancel-reset>Cancel</button><but\
 ton type="button" class="button button-green" data-confirm-reset>Yes, reset my p\
 rogress</button></div>'),C="reset-confirm",o("#infoDialog [data-cancel-reset]")?.
-focus({preventScroll:!0})}function ha(){le("A little wonder. A useful habit.","C\
+focus({preventScroll:!0})}function ha(){ce("A little wonder. A useful habit.","C\
 ybersecurity, AI and privacy belong to everyone who builds, leads or keeps thing\
 s running.",`
       <h3>Contact and feedback</h3><p>For content corrections and accessibility \
@@ -1068,17 +1069,17 @@ interwatch-${d.country}-${r.date}-${s}@calendar.local`,"DTSTAMP:20261106T000000Z
 slice(0,10).replaceAll("-","")}`,`SUMMARY:${t(r.scope+" · "+r.name)}`,`DESCRIPT\
 ION:${t(r.detail+" Confirm the applicable entity, cohort, role and current law. \
 This is a learning milestone, not an organisation-specific deadline. "+N[r.source].
-url)}`,"END:VEVENT")}return e.push("END:VCALENDAR"),ln(e)}function ln(e){const t=new TextEncoder;
-return e.map(a=>{if(/^[\x20-\x7e]*$/.test(a)){const c=[a.slice(0,74)];for(let u=74;u<
-a.length;u+=73)c.push(" "+a.slice(u,u+73));return c.join(`\r
-`)}let s="",r="",i=0;for(const c of a){const u=t.encode(c).length;i+u>74&&(s+=r+
+url)}`,"END:VEVENT")}return e.push("END:VCALENDAR"),cn(e)}function cn(e){const t=new TextEncoder;
+return e.map(a=>{if(/^[\x20-\x7e]*$/.test(a)){const l=[a.slice(0,74)];for(let u=74;u<
+a.length;u+=73)l.push(" "+a.slice(u,u+73));return l.join(`\r
+`)}let s="",r="",i=0;for(const l of a){const u=t.encode(l).length;i+u>74&&(s+=r+
 `\r
- `,r="",i=1),r+=c,i+=u}return s+r}).join(`\r
+ `,r="",i=1),r+=l,i+=u}return s+r}).join(`\r
 `)+`\r
 `}function wt(e){return e?.type==="image/jpeg"&&typeof e.data=="string"&&e.data.
 length>0&&e.data.length<=14e3&&e.data.length%4===0&&/^[A-Za-z0-9+/]+={0,2}$/.test(
-e.data)}const cn="Make three practical decisions with NESTOR, then choose a habi\
-t to practise.";function fa(e,t=null){const n=String(e.id).padStart(2,"0"),a=l(e.
+e.data)}const ln="Make three practical decisions with NESTOR, then choose a habi\
+t to practise.";function fa(e,t=null){const n=String(e.id).padStart(2,"0"),a=c(e.
 short),s=wt(t)?`<p style="margin:18px 0 5px"><img src="data:image/jpeg;base64,${t.
 data}" alt="" width="600" height="225" style="display:block;width:100%;height:au\
 to;border:0;border-radius:6px"></p>
@@ -1114,22 +1115,22 @@ on:underline">Open door ${e.id}</span>
 ft:4px solid #bfa26b;border-radius:5px">
           <p style="margin:0 0 4px;font-size:13px;font-weight:bold">YOUR DAILY C\
 HALLENGE</p>
-          <p style="margin:0">${cn}</p>
+          <p style="margin:0">${ln}</p>
         </div>
         <p style="margin:0 0 18px"><a href="${mt}" style="color:#173d31;text-dec\
 oration:underline">View the full Winterwatch calendar</a></p>
         ${s}
         <div style="border-top:1px solid #cbd7c2;padding-top:12px;font-size:12px\
 ">
-          <p style="margin:0 0 6px">${l(ae)}</p>
+          <p style="margin:0 0 6px">${c(ae)}</p>
           <a href="${ge}" style="color:#173d31;text-decoration:underline">Learn \
 more about AR-in-a-Box</a>
         </div>
       </div>
     </div>`}function ba(e,t,n=600){const a=document.createElement("canvas");a.width=
 n,a.height=Math.round(n*.375);const s=a.getContext("2d");if(!s)return null;s.scale(
-n/600,n/600);const r=t.naturalWidth||t.width,i=t.naturalHeight||t.height,c=Math.
-max(600/r,225/i),u=r*c,p=i*c;s.fillStyle="#173d31",s.fillRect(0,0,600,225),s.drawImage(
+n/600,n/600);const r=t.naturalWidth||t.width,i=t.naturalHeight||t.height,l=Math.
+max(600/r,225/i),u=r*l,p=i*l;s.fillStyle="#173d31",s.fillRect(0,0,600,225),s.drawImage(
 t,600-u,(225-p)/2,u,p);const h=s.createLinearGradient(0,0,600,0);return h.addColorStop(
 0,"#12352b"),h.addColorStop(.66,"#12352bf5"),h.addColorStop(.84,"#12352b80"),h.addColorStop(
 1,"#12352b00"),s.fillStyle=h,s.fillRect(0,0,600,225),s.fillStyle="#e8ca8e",s.fillRect(
@@ -1142,25 +1143,25 @@ size:29,minSize:22,family:"Georgia",color:"#fff8e6",spacing:1.12}),s.fillStyle="
 e);if(!a.length)return"";const s=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//ENI\
 SA ARCH-AHWG//Winterwatch Advent 2026//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",
 "X-WR-CALNAME:Winterwatch Advent 2026","X-WR-TIMEZONE:CET"];for(const r of a){const i=String(
-r.id).padStart(2,"0"),c=`202612${i}`,u=t.get(r.id),p=Fe(r.id),h=[`Day ${r.id} wi\
+r.id).padStart(2,"0"),l=`202612${i}`,u=t.get(r.id),p=Fe(r.id),h=[`Day ${r.id} wi\
 th Nestor · ${r.short}`,`Open door ${r.id}: ${p}
-Full Winterwatch calendar: ${mt}`,`${r.id} December 2026 · 09:00–09:10 CET. ${cn}`,
+Full Winterwatch calendar: ${mt}`,`${r.id} December 2026 · 09:00–09:10 CET. ${ln}`,
 ...wt(u)?["AI-assisted conceptual illustration; not incident evidence."]:[],`${ae}\
 
 Learn more about AR-in-a-Box: ${ge}`].join(`
 
 `);s.push("BEGIN:VEVENT",`UID:winterwatch-arch-ahwg-2026-day-${i}@calendar.local`,
-"DTSTAMP:20261127T000000Z",`DTSTART:${c}T080000Z`,`DTEND:${c}T081000Z`,`SUMMARY:${n(
+"DTSTAMP:20261127T000000Z",`DTSTART:${l}T080000Z`,`DTEND:${l}T081000Z`,`SUMMARY:${n(
 `Winterwatch with Nestor · Day ${r.id}: ${r.short}`)}`,`URL:${p}`,`DESCRIPTION:${n(
 h)}`),wt(u)&&s.push(`IMAGE;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg;ENCODING=BASE64;V\
 ALUE=BINARY:${u.data}`),s.push(`X-ALT-DESC;FMTTYPE=text/html:${n(fa(r,u))}`,"TRA\
 NSP:TRANSPARENT","STATUS:CONFIRMED","SEQUENCE:7","BEGIN:VALARM","ACTION:DISPLAY",
 "TRIGGER:PT0M",`DESCRIPTION:${n(`Winterwatch door ${r.id}: ${r.short}`)}`,"END:V\
-ALARM","END:VEVENT")}return s.push("END:VCALENDAR"),ln(s)}const qe=new Map;async function ya(e){
+ALARM","END:VEVENT")}return s.push("END:VCALENDAR"),cn(s)}const qe=new Map;async function ya(e){
 const t=B(e);if(!t)return null;const n=`${e.id}:${t.src}:${e.short}`;qe.has(n)||
 qe.set(n,(async()=>{let s;try{const r=await Promise.race([tn(e),new Promise(i=>{
-s=setTimeout(()=>i(null),8e3)})]);if(!r)return null;for(const i of[600,480]){const c=ba(
-e,r,i);if(!c)return null;for(const u of[.82,.7,.56,.42]){const p=c.toDataURL("im\
+s=setTimeout(()=>i(null),8e3)})]);if(!r)return null;for(const i of[600,480]){const l=ba(
+e,r,i);if(!l)return null;for(const u of[.82,.7,.56,.42]){const p=l.toDataURL("im\
 age/jpeg",u);if(p.startsWith("data:image/jpeg;base64,")&&p.length-23<=14e3)return{
 type:"image/jpeg",data:p.slice(23)}}}return null}catch{return null}finally{clearTimeout(
 s)}})());const a=await qe.get(n);return a||qe.delete(n),a}async function va(){if(oe)
@@ -1176,12 +1177,12 @@ ones downloaded. Review applicability before adding them.":"EU milestones downlo
 aded. This country has no detailed national milestone profile in this edition.")}
 const $t=window.WINTERWATCH_DISPLAY;let{textSize:Ve,highContrast:ze,easierReading:_e,
 pauseAnimations:Xe}=$t.read(),dn=null,$e=0,Ze="",un=null;const $a={advent:"the d\
-aily welcome",welcome:"the welcome message",holiday:"the holiday message"},ce=()=>Xe||
+aily welcome",welcome:"the welcome message",holiday:"the holiday message"},le=()=>Xe||
 window.matchMedia("(prefers-reduced-motion: reduce)").matches;function ke(e){return`\
 <svg class="control-icon speaker-icon" viewBox="0 0 24 24" fill="none" stroke="c\
 urrentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" a\
 ria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M\
-15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>${l(e)}</span>`}function pn(e,t){
+15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>${c(e)}</span>`}function pn(e,t){
 const n=e.hasAttribute("data-listen-panel")&&e.classList.contains("briefing-list\
 en");if(e.setAttribute("aria-pressed",String(t)),e.innerHTML=ke(t?"Stop listenin\
 g":n?"Listen to this briefing":"Listen"),e.hasAttribute("data-listen-message")){
@@ -1202,8 +1203,8 @@ if(s.nodeType!==1||s.matches(n))return;const r=window.getComputedStyle(s);if(r.d
 `),s.tagName==="BR")t.push(`
 `);else if(s.tagName==="SELECT")t.push(s.selectedOptions[0]?.textContent||"");else if(s.
 tagName==="TEXTAREA")s.readOnly&&t.push(s.value);else if(s.tagName==="DETAILS"&&
-!s.open){const c=s.querySelector(":scope > summary");c&&a(c)}else for(const c of s.
-childNodes)a(c);i&&t.push(`
+!s.open){const l=s.querySelector(":scope > summary");l&&a(l)}else for(const l of s.
+childNodes)a(l);i&&t.push(`
 `)}for(const s of e)s&&(a(s),t.push(`
 `));return t.join("").split(/\n+/).map(s=>s.replace(/\s+/g," ").trim()).filter(Boolean).
 join(`
@@ -1213,18 +1214,18 @@ getVoices().filter(r=>r.localService===!0&&/^en([-_]|$)/i.test(r.lang)&&!n.test(
 r.name)).sort((r,i)=>a(i)-a(r))[0]}catch{return}}function Aa(e){const n=[],a=typeof Intl.
 Segmenter=="function"?new Intl.Segmenter("en",{granularity:"sentence"}):null;for(const s of e.
 split(/\n+/)){const r=s.trim().replace(/\s+·\s+/g,". ");if(!r)continue;const i=a?
-Array.from(a.segment(r),c=>c.segment):[r];for(let c of i){for(c=c.trim(),/[.!?…;:,][”’"')\]]*$/.
-test(c)||(c+=".");c.length>180;){const h=[...c.slice(0,180).matchAll(/[,;:]\s/g)].
-at(-1),g=c.lastIndexOf(" ",180),M=h&&h.index>=180/2?h.index+1:g>0?g:180;n.push(c.
-slice(0,M)),c=c.slice(M).trimStart()}c&&n.push(c)}}return n}function De(e,t,n){if(Ze===
+Array.from(a.segment(r),l=>l.segment):[r];for(let l of i){for(l=l.trim(),/[.!?…;:,][”’"')\]]*$/.
+test(l)||(l+=".");l.length>180;){const h=[...l.slice(0,180).matchAll(/[,;:]\s/g)].
+at(-1),g=l.lastIndexOf(" ",180),M=h&&h.index>=180/2?h.index+1:g>0?g:180;n.push(l.
+slice(0,M)),l=l.slice(M).trimStart()}l&&n.push(l)}}return n}function De(e,t,n){if(Ze===
 t){k();return}k(),Ae(n,"");const a=window.speechSynthesis,s=window.SpeechSynthesisUtterance;
 if(!a||typeof s!="function"){Ae(n,"Read aloud is not available in this browser. \
 You can use your device’s screen reader.");return}const r=ka(a);if(!r){Ae(n,"N\
 o English device voice is ready. Enable an English offline voice in your device \
 settings, then try Listen again.");return}const i=Aa(e);if(!i.length)return;Ze=t,
-pn(n,!0);const c=$e,u=()=>{if(c!==$e)return;const p=i.shift();if(!p){k();return}
+pn(n,!0);const l=$e,u=()=>{if(l!==$e)return;const p=i.shift();if(!p){k();return}
 const h=new s(p);un=h,h.voice=r,h.lang=r.lang,h.rate=.88,h.pitch=.96,h.volume=.9,
-h.onend=()=>{c===$e&&u()},h.onerror=()=>{c===$e&&(k(),Ae(n,"Your device could no\
+h.onend=()=>{l===$e&&u()},h.onerror=()=>{l===$e&&(k(),Ae(n,"Your device could no\
 t read this text. Please try again or use a screen reader."))};try{a.speak(h)}catch{
 k(),Ae(n,"Read aloud is unavailable on this device.")}};u()}function Da(e,t){if(t.
 id==="doorLockListen"){De(ee(o(".door-lock-banner")),"lock-"+e,t);return}const n=o(
@@ -1239,16 +1240,16 @@ alog .holiday-copy"));De(n,"message-"+t,e)}function j(e=!1){const t={textSize:Ve
 highContrast:ze,easierReading:_e,pauseAnimations:Xe};$t.apply(t,window.matchMedia(
 "(prefers-reduced-motion: reduce)").matches),e===!0&&$t.save(t),o("#accessTextSi\
 ze").value=Ve,o("#accessContrast").checked=ze,o("#accessReading").checked=_e,o("\
-#accessMotion").checked=ce(),o("#accessMotion").disabled=window.matchMedia("(pre\
+#accessMotion").checked=le(),o("#accessMotion").disabled=window.matchMedia("(pre\
 fers-reduced-motion: reduce)").matches,Ke()}function Ca(){k(),Ve="normal",ze=!1,
-_e=!1,Xe=!1,d.ambience=!0,j(!0),o("#accessibilityStatus").textContent=ce()?"Acce\
+_e=!1,Xe=!1,d.ambience=!0,j(!0),o("#accessibilityStatus").textContent=le()?"Acce\
 ssibility settings reset. Your device’s reduced-motion preference keeps animatio\
 ns paused.":"Accessibility settings reset. Animations are allowed again."}function xa(){
 k();const e=o("#accessibilityDialog");e.open||(dn={element:document.activeElement},
 j(),e.showModal(),o("#accessibilityClose").focus({preventScroll:!0}))}function kt(){
 const e=o(".hero")?.getBoundingClientRect();e&&Number.isFinite(e.height)&&e.height>
 0&&o("#snow").style.setProperty("--snow-distance",`${e.height+40}px`)}function Ke(){
-const e=d.ambience&&!ce();document.body.classList.toggle("pause-animations",ce()),
+const e=d.ambience&&!le();document.body.classList.toggle("pause-animations",le()),
 o(".hero").classList.toggle("paused",!e),o("#snow").classList.toggle("paused",!e),
 o("#snow").hidden=!e,o("#ambienceButton").setAttribute("aria-pressed",String(e)),
 o("#ambienceText").textContent=e?"Snow on":"Still & cosy",o("#ambienceIcon").textContent=
@@ -1343,7 +1344,7 @@ kFeedback").textContent=t.dataset.clockAnswer==="right"?"✓ Correct: 9 November
 026 at 10:00 CET. Assess and report without undue delay; do not wait for the ref\
 erence limit.":"Try again. Add 72 hours to the awareness time; the forensic repo\
 rt does not start this clock.";return}t.id==="ambienceButton"&&(d.ambience=!d.ambience,
-K(),Ke())}});function hn(e,t=!1){const n=Te.find(c=>c.id===e);if(!n)return;const a=n.
+K(),Ke())}});function hn(e,t=!1){const n=Te.find(l=>l.id===e);if(!n)return;const a=n.
 id,s=o("#lessonDialog").open?o("#lessonDialog"):o("#infoDialog").open?o("#infoDi\
 alog"):document,r=!!o(".country-atlas-inline",s)?.open;d.country=a,K(),o("#lesso\
 nDialog").open?I():C==="dates"?an():C==="reporting"&&sn(),r&&o(".country-atlas-i\
