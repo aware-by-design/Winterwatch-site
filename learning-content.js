@@ -1113,4 +1113,59 @@ bh+FpWkngTC3j39jnbihlglZ/VsG4TODTmJqNFnDfPLJeHqUq/1xbqjE/3Zj6fnH"]}},"frameworks
 cessive functionality, permissions and autonomy."},{"code":"NIST · Detect / Resp\
 ond / Recover","source":"nistIR","why":"Link the AI event to the ordinary incide\
 nt process."}],"habit":["Do: keep financial authorisation independent of generat\
-ed text.","Do not: let retrieved documents grant new tool permissions."]}};
+ed text.","Do not: let retrieved documents grant new tool permissions."]},"21":{
+"role":"Privacy customer · service provider","contexts":["customer","supplier",
+"work","home"],"setup":"The ICO’s 2025 enforcement findings about 23andMe descri\
+be authentication, monitoring and investigation weaknesses around a 2023 attack.\
+ The case concerns UK GDPR; the lessons also help explain EU privacy safeguards.",
+"steps":[{"kind":"select","title":"Choose the warning signs to connect","body":"\
+What matters beyond failed-login counts?","hint":"A weak signal may become stron\
+g when connected to others.","options":[{"text":"Earlier unauthorised-activity r\
+eports and data-sale claims."},{"text":"Only a count of failed logins, excluding\
+ successful unusual access and data downloads."},{"text":"Successful unusual acc\
+ess and sensitive-data downloads."}],"sealed":{"salt":"5JGDjKuV4X9F+nfcrb/R6A==",
+"boxes":["nVaoLwsStIoNkBuWmWYBOEhPF2lIbG1dKaXqCcHaXi2+U94yrgrZSxhvPC3nxuumn5sB70\
+A3abP1pM+WHpd8Q/N1DEszyhKUjFDavxeICYNh8J9xkINL8HGGJwm00DVLjV5XEZtuvFFLkp2nvmowwu\
+0PBKUCcymwsFODUfUjmPeCIU4xnGLNq4K3K3psoqdD1Q3GlyE2RO9hdSNOyAPCm5+qCVAQbJXu+FoWGw\
+=="]}},{"kind":"order","title":"Follow the published case sequence","body":"Put \
+the broad milestones in order.","hint":"Keep the attack, discovery and enforceme\
+nt timelines separate.","items":[{"text":"A full investigation begins later in 2\
+023."},{"text":"Credential attacks begin during 2023."},{"text":"Earlier unautho\
+rised activity and a data-theft claim receive limited treatment."},{"text":"The \
+regulator announces its enforcement outcome in June 2025."}],"sealed":{"salt":"9\
+MMznApXeNovwJs1oExU0Q==","boxes":["F3CW0YGSKTwz18xijKfpJFpFuZTiSv/KniHyaJICZHalc\
+KqLiFUeG5s0JehehXDkcttCs/hAy34P1QnBAAGKkthTHgdohoOWlUUefqTSAS+Cubz3uGLUf6oq0LuzD\
+mjN7bBi540Vjt7bmGRb9D+Y+O1zgIgqDcyufggOAhQCjiAbMz44IDIM45g3pxsLLgXVbZ7ACSQGVU9aA\
+M4="]}},{"kind":"choice","title":"What should a provider tell people?","body":"T\
+he investigation is still adding detail.","hint":"Make communication useful to t\
+he person affected.","options":[{"text":"Provide accurate, useful information ab\
+out affected data, consequences and protective steps."},{"text":"State that noth\
+ing sensitive was affected before checking."},{"text":"Wait for the complete for\
+ensic report before issuing any protective guidance to affected people."}],"seal\
+ed":{"salt":"ks0CBkzP81EHIUIVXrNQwQ==","boxes":["B3ESf184l2U9HhHkm1CDfDkRt349SpD\
+EygxiXbEi7TnSDQMjDFkCbp3KtKa289qMoJQw9ewN94Zyo7It9XiHA4cJor1JW0brW1qwQbuT5Hbao97\
+UTBU0NdzOkEDJzFSb7aQyvM7QKkIMef3YgZmcjNp/eIVpQ7wlsbEVxjv21giuT1bQICGUynkLaB2fWQN\
+mNmOrOvQJlgb6tGHfHwEdpfq5PNscYR12L1nOxQ==","G1ybdJyyExoQSCiWVDVAGEwr/UnUFOk10OCq\
+JH+SgPSNV1W8vI/M38wsrb+hnBI5eP9jk8cO6zNkNCj9ZulilWGhhW+/ItsRtsafdRivtkoGipCinRgk\
+O4w1/wha0Tx7V8TTKwlsgzcFKkuWEzjuSKgbf6x9QasxjMsr54sBPTrQttmRXdxOuRGAjbcJ+7L4cXso\
+J0fvgAZCUPxo+4QzXS9lQkT8WuudKBdcag==","V7+vAMoswiJQ92cZXFMLStxJCHvAwn5SSspqAq9uN\
+bApuFVphGII+5tjCDDdMolxhGgmWmdm+QEcJZ7mXGeOPfsfnz0ylglPb01N6miS3uYcjtdzWlhoi76X6\
+a0nE5Bff9bKuJaHE69D9QXCWy8hGJ8qrSmzSeiifHMecKg/L1hkLvUAFbh5s6xoHU4AXf6Yr4DgmdxTF\
+ZfzoGTs1SiK6Nor7DjDihXgowTicw=="]}}],"reading":{"question":"Which lesson follows\
+ from the regulator’s findings?","source":"ico","locator":"Summary of contrave\
+ntions and response findings","options":[{"text":"A privacy notice can replace t\
+echnical safeguards."},{"text":"Authentication, access controls, monitoring and \
+investigation all matter."},{"text":"Only customers are responsible for provider\
+ safeguards."}],"sealed":{"salt":"0UEWNQ3Z06CZNCdj9U77Yw==","boxes":["CMMAmCMfxa\
+b4W0VezwRRSEbm7M7Oq71TSNBb4dcLu6ZiR3DHeeTvi0YDo86TaGD38sMCbqN/uZ3GEqMV8J/wujgHJm\
+qHtSBjx2EbZYGdYlwRhjF9gxZ0KqPCnNRj2OOZ4UO+v2vcwxvVK8CyBC08Kkp5iFfnKw==","YtroYZb\
+quhVQFDBMfqORTpM8U4qf4ud+udIdyK6Ru6oIB+naP+aW+WwjQIpbhF+FHipRlxccV3hD9RB0LHhH0s5\
+L8XMF7vtmxuSvFAUKIDYSPOFxec0j2jwJMFjL0cUP40K2j+qYyljXXxDyhiiddtTwzrqkVg==","eMqr\
+UdlZsysp0oM9qTMdHuYR+lVyZY9W/cDFLDjVIvVG7xGdjpdGzmqfsHOgsfDw/UUyROW1sCdT5Xy8MVbD\
+oP3cuh5Mb0rbJ+Xvy3lji22rNgMGo2veb6QTrqmAat74FwxIndCP5dsQNFdTHwii0S0wJbog6g=="]}},
+"frameworks":[{"code":"Privacy security and breach communication","source":"gdpr",
+"why":"Distinguish the UK enforcement case from the EU rules used for comparison\
+."},{"code":"NIST · Detect / Respond / Improve","source":"nistIR","why":"Connec\
+t warning signs and improve the escalation process."}],"habit":["Do: take sensit\
+ive-data warning signs seriously.","Do not: equate an attractive service with pr\
+oportionate safeguards."]}};

@@ -98,4 +98,8 @@ afely."},"20":{"artwork":"agent-boundary","caption":"A bank-document summariser 
 needs a narrow data and tool boundary, with independent payment authorisation.",
 "risk":"Untrusted content reaches excessive tool authority.","signal":"Unexpecte\
 d tools or cross-customer data access.","action":"Reduce functionality, permissi\
-ons and autonomy."}};
+ons and autonomy."},"21":{"artwork":"privacy","caption":"Sensitive information n\
+eeds proportionate safeguards and a decisive response to warning signs.","risk":"\
+Account takeover exposes sensitive records.","signal":"Unusual successful access\
+ or credential attacks.","action":"Investigate early with security and privacy o\
+wners."}};
