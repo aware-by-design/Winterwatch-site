@@ -1168,4 +1168,67 @@ oP3cuh5Mb0rbJ+Xvy3lji22rNgMGo2veb6QTrqmAat74FwxIndCP5dsQNFdTHwii0S0wJbog6g=="]}}
 ."},{"code":"NIST · Detect / Respond / Improve","source":"nistIR","why":"Connec\
 t warning signs and improve the escalation process."}],"habit":["Do: take sensit\
 ive-data warning signs seriously.","Do not: equate an attractive service with pr\
-oportionate safeguards."]}};
+oportionate safeguards."]},"22":{"role":"Incident lead · customer and supplier l\
+iaison","contexts":["customer","supplier","work","finance"],"setup":"An incident\
+ may affect service continuity and personal data. Your customer, supplier, natio\
+nal CSIRT, regulator and police have different roles. A colleague suggests rehea\
+rsing by submitting a fictional live report.","steps":[{"kind":"choice","title":"\
+Choose the stakeholder plan","body":"Which approach keeps the routes clear?","hi\
+nt":"Separate assistance, legal duties and business communication.","options":[{
+"text":"A police report always replaces every regulatory notification."},{"text":"\
+Involve incident, operations, privacy / legal and supplier owners; assess each e\
+xternal route."},{"text":"Notify only the supplier account manager and assume th\
+eir internal escalation reaches every stakeholder."}],"sealed":{"salt":"Vw3sY5cU\
+UjQkTDMijb4Ugg==","boxes":["yqTw0qiafMY/WzmBPXE5iowOKNKuX+F7vnYC5nNeoIQfqDPlKK+5\
+y3Q1GrJxU8Sv3LrFOY9fH/InD0WhyaFS7vcDFtGyP7pdtbrlvsYIxLj9WZOlINipZgkSo9AJi1cFnASX\
+idaz/adFtDFul8Jqn5p7JMQ5bYrIunQYbeb0DsxNTYC5f2RH3Ge3U5HnARr/5R63gmOVimZNBP1e8u2D\
+UZJFfuGK85bMqguF8MiZow==","1EnekqRJhXHWgryrKhgAnZqG2C9cTY7WFzubERbAw6izU6siBFzk1\
+LJRTNBHpFAajKb8r2xOpmvsAM9nBxjAqMN1Ma28yfLfk80qeKDbP0JQtDx6kZMFG8J+XFClYLEHUR1qJ\
+A8dOE/eY75MdqSRJRVkts+4zIFLGuliJJNRKz651PFamJk1evm+Xa8FP0H4wF4jgzouwoiLf8z3VkNZ8\
+PYRePvV7K4xD76G8G756A==","tmM5hPb+PbiIqg+OaTqaBnVdWdpzzen/ntGdgXduQLE0Oz+y5HzNjp\
+fHXz0s6L7WeHCDH9o5stnnGjAeNKuDjjOkJe89wAG1iGBtAF/3ecl5EzazZUKCZMeNWkuXla9Iqtt8D4\
+RTGK6EkZ5M4ujaYJqVMfCkIFKw5T6p2ooE74OwXBtP0MpCB9YOSye3ySm2XIcvS8Jh6WNSL0PYnfYJ+1\
+fOiHTJLg9DHfu4LoTz8Q=="]}},{"kind":"select","title":"Prepare a first useful hand\
+off","body":"Choose what belongs in an approved incident update.","hint":"Give t\
+he recipient enough to act without creating another exposure.","options":[{"text":"\
+Awareness time, affected services, known impact and current containment."},{"tex\
+t":"Clear unknowns, a contact and the assistance requested."},{"text":"Unnecessa\
+ry secrets and unrelated personal records."},{"text":"Wait for the final root ca\
+use before involving the owners of a currently affected supplier service."}],"se\
+aled":{"salt":"py3irI9MActHUfmEtB9Djg==","boxes":["M01Iqiybn3tcw5OvVRsFjyg3hImGy\
+oXHTg+cZpgULQ+9YyP1EodbB8wbLsQj9h7zPTMo0bm4Z+QrF9dQzSb9tInc6yTnUwiyeA2ArZD9hCdrm\
+d5TjMPUlWdDGIqNvpLTxyg0I9EV58wH2MxG40Bjtgh1d+RS2lkuKvx5GpDwnY3tZeJNz1HtQhq72TtOj\
+mtULv19466hr/uaOkEQu/FYw4L+reGIPgpyvHwi4w=="]}},{"kind":"choice","title":"Choose\
+ the safe rehearsal","body":"How should an authority exercise be handled?","hint":"\
+Authorisation and scope also apply to the response drill.","options":[{"text":"A\
+gree participation and an exercise channel, or use a labelled draft without subm\
+ission."},{"text":"Send a realistic exercise report through the live authority p\
+ortal without agreeing an exercise process."},{"text":"Test a supplier’s product\
+ion systems because you buy its service."}],"sealed":{"salt":"MqL1/KV7yw9X44cU0S\
+mwzQ==","boxes":["Tz6FUvr+FsH/sI+VMi7V3BvEBpHxDmJ6tTI5VKt85XAmyw6/hiVGd70lQbR12d\
+4NQ1bp3ddYiXyfWqu3xxpMFsYMWCD4B+zZkOsoEAcX9TcWCdQhYvhYNwl5Cr/VgDFduQOTZhj9bLOSO/\
+NvchcgKLrBTo0AdiXSnq20Tbip96PBy/ard2WZUeSRHhWwI8T7wumr5/UHdshmVCAVj7dCiGnvzkZYg/\
+zgsZU9/1hsKw==","6bGVM1HVgXuC4eQbwQonU6q99D69n01b2PWE1cXgnhbn+Utf1+Pi8B3aJUExifK\
+65XOZzKIcxgtVy43/A9htsZ3Ws1dohbBEc5p5cv5xQxilP/LVY1BfbJeMnkd1FwinSb+735ezTNQjumi\
+/NxqFFJS8kpc1NCW9SfJ3ylk6lz6t0pzN3ZJidBSmGc7kMOhULU98+zSuVUtq5NlHNMUdT0slGNcs6dY\
+8IVbshR2gNQ==","fEl3WPF1V96l357TY1XVxUafc3HT2iIcECKL6bY9j/JatMOO3S9JC+CF6O9QkPlI\
+ormXGN6NX/XHeIeLBmRmYf1qgKLBfnafR0JLDwa9g7VZk9cV2Dxa30+Qt0fN8FYE8GhU8cYxyR27kFLD\
+IIBpkiA0ZvjOIOqx4/1hOU5k9C61mNBbeho/M5FWaSH4Av+6f4gvw3rn4awkR43IZw7/eVPHZqdtmW9a\
+dK3BhwsHTw=="]}}],"reading":{"question":"Who can authorise a security test?","so\
+urce":"vdp","locator":"Authorisation and scope sections","options":[{"text":"A p\
+arty with authority over the explicitly agreed target and methods."},{"text":"An\
+y supplier sales representative for every sub-supplier."},{"text":"Anyone who ca\
+n find the site online."}],"sealed":{"salt":"gC7YwEWcSDNEIEjZkprQGA==","boxes":[
+"V/s/gtTWuV5pnWKD4L1VXZw2g9ZlxaV//g+F27hrc4+8YoaEn9gUaNIPQkdmszbB06KjhuA1IPcQ40V\
+G7Rtx/MZnxzDgj6EuNVnoDXTh3pkt1ojSgmL6Df4P0w5iD7lyE5fGblXT0YcgSn9+qVdhW7pJtmQGXer\
+BXDmdmqyxIw+s+tZD1NBGA28Oud3Kvvg93arSbI4MPmY=","BXWsZ3qATYjRt5P1jzthEUOrknoib9P+\
+ZniOc8tumIcxEY8wNGl9KLUTNmmbFgubeNbySiInPrdoCxwkpFJmvjPtzFhi7D8SWn8BkxAGWPkuZBaD\
+B+Mi3A+ENfroucZJHBmZZfiacHKfQmzIFR/BjguIA1GE4BxVA+bDs9yqRNQp4+fUPWNZ9WUvjNx1a0nS\
+CWFjmGiXvj8=","AHUwHx3yG5lDJDY+Ma+quyX2l8tgEI5DmysDE0jkW/R882YKgO9Ju038vyysrux7J\
+ZIyHKhwtNgLerKilaP15wp1yecMXuFFehIiq7OPbKmKqCvrCCq1wPtVZJFbUTEXFrruSyDT+POGIATit\
+QVethwxFmON7kh7RO/SqsCPoqo7GQnI4p/J3b3X7dlsucymesr7f9/uBKM="]}},"frameworks":[{"\
+code":"NIST · Respond / communications","source":"nistIR","why":"Coordinate sta\
+keholders and preserve an accountable record."},{"code":"GDPR / NIS2 / DORA / CR\
+A routes","source":"nis","why":"Assess applicable regimes separately and use ver\
+ified channels."}],"habit":["Do: keep verified contacts and agreed reporting pro\
+cedures.","Do not: send a fictional exercise as a real incident."]}};

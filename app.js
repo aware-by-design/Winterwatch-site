@@ -152,7 +152,9 @@ gning in from permission to view a record and choose a responsible reporting rou
 te.",20:"Work through a fictional bank assistant reading a poisoned document. Se\
 parate information from instructions and limit what the assistant can do.",21:"C\
 onnect warning signs around sensitive data. Explore a published case and practis\
-e choosing an accountable escalation and a useful provider update."};function Nn(e=new Date){
+e choosing an accountable escalation and a useful provider update.",22:"Prepare \
+an incident handoff before it is needed. Match stakeholders to their roles and c\
+hoose a rehearsal with clear scope and authorisation."};function Nn(e=new Date){
 const t=Le(e),n=t.phase==="during"?D.find(a=>a.id===t.day):null;return{...t,lesson:n,
 host:n?Wt[(n.id-1)%Wt.length]:Rn,brief:n?In[n.id]||n.takeaway:""}}function Ln(e=new Date){
 const t=Nn(e),n=t.lesson,a=(i,l)=>{const u=o(i);u&&u.textContent!==l&&(u.textContent=

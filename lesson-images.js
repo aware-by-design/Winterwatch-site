@@ -102,4 +102,7 @@ ons and autonomy."},"21":{"artwork":"privacy","caption":"Sensitive information n
 eeds proportionate safeguards and a decisive response to warning signs.","risk":"\
 Account takeover exposes sensitive records.","signal":"Unusual successful access\
  or credential attacks.","action":"Investigate early with security and privacy o\
-wners."}};
+wners."},"22":{"artwork":"response","caption":"Agree the route and the rules bef\
+ore a drill. A practice message must not become a false live report.","risk":"Wr\
+ong recipient or unauthorised testing.","signal":"Unclear scope, permission or e\
+xercise channel.","action":"Use written authorisation and labelled drafts."}};
