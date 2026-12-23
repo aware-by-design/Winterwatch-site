@@ -105,4 +105,8 @@ Account takeover exposes sensitive records.","signal":"Unusual successful access
 wners."},"22":{"artwork":"response","caption":"Agree the route and the rules bef\
 ore a drill. A practice message must not become a false live report.","risk":"Wr\
 ong recipient or unauthorised testing.","signal":"Unclear scope, permission or e\
-xercise channel.","action":"Use written authorisation and labelled drafts."}};
+xercise channel.","action":"Use written authorisation and labelled drafts."},"23":{
+"artwork":"response","caption":"Threat intelligence earns its value when a team \
+turns it into an owned coverage check.","risk":"Relevant advice never becomes a \
+control.","signal":"An advisory matches assets or supplier dependencies.","actio\
+n":"Assign, mitigate, validate and share appropriately."}};

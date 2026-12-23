@@ -1231,4 +1231,57 @@ code":"NIST · Respond / communications","source":"nistIR","why":"Coordinate sta
 keholders and preserve an accountable record."},{"code":"GDPR / NIS2 / DORA / CR\
 A routes","source":"nis","why":"Assess applicable regimes separately and use ver\
 ified channels."}],"habit":["Do: keep verified contacts and agreed reporting pro\
-cedures.","Do not: send a fictional exercise as a real incident."]}};
+cedures.","Do not: send a fictional exercise as a real incident."]},"23":{"role":"\
+Threat-intelligence consumer · customer and supplier","contexts":["customer","s\
+upplier","work"],"setup":"A refrigeration advisory reaches your organisation. Yo\
+u have three suppliers and an incomplete asset inventory. The headline is dramat\
+ic; local relevance is still unknown.","steps":[{"kind":"select","title":"Turn i\
+ntelligence into a coverage check","body":"Which questions should you answer?","\
+hint":"Connect source, exposure and an owned control.","options":[{"text":"Treat\
+ the number of subscribed feeds as proof that the relevant attack paths are moni\
+tored."},{"text":"Which controls, telemetry and response owners cover the behavi\
+our?"},{"text":"Which products, versions and supplier paths match our environmen\
+t?"}],"sealed":{"salt":"7YqS6xlXYd0cLI8X3Jpn5Q==","boxes":["jQ8PER+GmZsruDNyjhIN\
+ze+Jei2VXbLTHS1941jBNu6OdRKvHyAe3/U4DkO37A7Bi6i1sIIrntkwz22MhKrzDTxhcaELJkuC2jBB\
+LPnllIzK3py/DqqsCeV5q5W+iYSviJG5hqae27lILMD8MqjMVUkTcfdC9x33ozDGVoiP9T3j5FN7hxjE\
+YvakL2zCDtJRyIxRRMFkwK7MlT6946Au50Wia2pJkp8+Yx8BPw=="]}},{"kind":"choice","title":"\
+No indicator matches. What now?","body":"Your logs also have a visibility gap.",
+"hint":"Distinguish missing evidence from reassuring evidence.","options":[{"tex\
+t":"Declare every system clean."},{"text":"Keep blocking an indicator forever wi\
+thout review."},{"text":"Record the gap and assess behaviour and exposure; absen\
+ce of a match is not proof of safety."}],"sealed":{"salt":"gvZa9Vki+X8hSyRFT2YrG\
+Q==","boxes":["5sypLnCOuSWIQHgQspkUwyRMyLbrtnvpZbs8VNJLPhlITPPqBg8RHAw/7ZnrmG/Lt\
+N463x7xvem34XGYAmragZ+Gq9u6YJbvkP/fZSRmh/q8ov1hLIyLltf0gIlB5efmUJeYYLg67k3TsP8we\
+nYXS/+/HyS+yE0I8YQ0s6qTHk8TdwBo","teGSS0usbEjcU/16PRbousDrH8tsvOvACLAEvQ4pcC0mlG\
+PX6LjVqwkPjG0h1QeCjMSL6+TQVo8WML5tV3R8zp5tq1lb8LUmmHcp6HQa0wjDJoH8zZQexo+xWOIAzJ\
+Uns2jpft+CMnV3uX5/gc3PqHTe9mmaKl4e99GTrbxvS7oqt7Tg","IBZ2dybemrJr9z7xJ8EfH6kdyqs\
+3QxPHZCe3w6Pzzqg1zI+jU4nNwEv0EsZLhxA6Z6KQy1/V1vX8jL426UaqRnJ72hGvVWFj5Q/RpbFoLHh\
+mv8C0nhFiDQ93AjZsjhHfVCrRrzt8LiN54J8g2w5CLOQRZ3D9cCz+BI284J4OoEMwpdmv"]}},{"kind":"\
+choice","title":"Share the useful finding","body":"A supplier sends information \
+labelled TLP:AMBER+STRICT.","hint":"Read the handling label before forwarding.",
+"options":[{"text":"Assume all customers are automatically included."},{"text":"\
+Keep it within the recipient organisation unless the source permits wider sharin\
+g."},{"text":"Publish the full note on social media."}],"sealed":{"salt":"82p/ca\
+0rHyrwuujsXthytg==","boxes":["mvzWEKOthDedFZusH9AWGNXo+/NsauR9lOqH8PhE35+S3/d0ff\
+z/yITfQXnoVwoiSIjKtYp+1j8xxktvWe8/FeZsG/0PYom1vadfOf7NM07dW1fSeX2dJyH6lHJEj72f8I\
+gZ81/W3ezRF/GdntD4nMPnjnQd9Vm0m5CTf+wAdPMa","sGrqCEsgNY1m7t7EL4NhumKnGw+Ahx1P0PE\
+rRmDOBsnKfs5LNiR9lRHOd2j4+GcCACs1EsA/E09S39mcN6dzAY1YsrRrzAxIWxvBD9g6oErlW4LayLL\
+GPYbB1V7k3uhImg5HnxgDRKn39tQWEA2DfKBNZtrya2wOFdnUyeWX9erT","3AnABzHH8Iq64YvVCpCQ\
+ArfYYxvCHkIEizeagq1/t91tDods4LxhIoRCz0Sh6KeT/+6D19XMwdfmxxMxoaxUXhAEzE7ZX37TTd18\
+wgNvOJz3srh9VWTR8IxRSpJzzbVcME83qjpePUjoVy4B9PVkl7+w0pl/0ymJ8CNZXiEIa8GP"]}}],"r\
+eading":{"question":"What is the default AMBER+STRICT boundary?","source":"tlp",
+"locator":"TLP:AMBER and AMBER+STRICT definitions","options":[{"text":"Any publi\
+c social channel."},{"text":"Every business contact of the recipient."},{"text":"\
+The recipient organisation only."}],"sealed":{"salt":"i9Aamb+sI8RJma8I6/tzLw==",
+"boxes":["h6Tg3lwhH2IeV92kDhqPdkJLyM8pDwVxpomdnLyf8zD1J5GFpg6cThF0HCtlkyJYGIV8rq\
+DFbe+nJRH7HT0nP9ydGYonjEBLj181meaQGhAOJ0EmhW4BiK3LZr+z5GudMncT2aZfNBygW5s=","0bC\
+m9iVdJHuJFrIs3E7BfDCZG1nFpglzChmiGdTrN9vCmnNuHjoat6z4GmSWGko2S/DdJObfIsI8d5RQgCl\
+wFFEbAHGNm3SFWGIR7DT36RqQqot4jJYhAzF3xzl3lr/2u713neqvLo7mQ2w=","QP+brjRRteUdUhdG\
+6ZObcyQGWn0tY/F1uiKE5w48Tzk/JVMAeMy/WArPiGlwAW6N7xFBlrVV6j2bTkN4nThOMYZOneiLeSkU\
+nBEMMzShBvrKKDCRJFqtv7gzWAmsGf90riHBCXMBtQ2FTg4="]}},"frameworks":[{"code":"ENIS\
+A · source-led exposure assessment","source":"enisa","why":"Use public advisori\
+es to check real systems and dependencies."},{"code":"NIST CSF · Govern / Identi\
+fy / Detect","source":"csf","why":"Assign ownership and verify coverage."},{"cod\
+e":"FIRST TLP 2.0","source":"tlp","why":"Share information within the source’s h\
+andling boundary."}],"habit":["Do: validate relevance and record an action owner\
+.","Do not: mistake feed volume for resilience."]}};
