@@ -1284,4 +1284,57 @@ es to check real systems and dependencies."},{"code":"NIST CSF · Govern / Ident
 fy / Detect","source":"csf","why":"Assign ownership and verify coverage."},{"cod\
 e":"FIRST TLP 2.0","source":"tlp","why":"Share information within the source’s h\
 andling boundary."}],"habit":["Do: validate relevance and record an action owner\
-.","Do not: mistake feed volume for resilience."]}};
+.","Do not: mistake feed volume for resilience."]},"24":{"role":"Everyone · wint\
+er guardian finale","contexts":["home","work","customer","supplier","finance"],"\
+setup":"You have three ordinary decisions left: a family voice message, a new wo\
+rk assistant and a supplier alert. Protect the people and services around you us\
+ing what you learned this December.","steps":[{"kind":"habits","title":"Everyday\
+ resilience round","body":"Classify the next moves.","hint":"Use the same strong\
+ habits across different settings.","cards":[{"text":"Ask a supplier for useful \
+incident facts through agreed contacts."},{"text":"Check support and updates bef\
+ore connecting a new home device."},{"text":"Give an unfamiliar AI tool access t\
+o every work account to save time."},{"text":"Verify an urgent family payment re\
+quest through an established contact."}],"sealed":{"salt":"LQLt2CXG+WVB2rea5OQYt\
+Q==","boxes":["EnpuMBlxIU0VrUPpoZ4uaMSwyk+bTWKsfixBumxORsBL6NtJ2p4hVVMhRt6Lu93Dl\
+ap80iBgLgcBUCPUNVqrcCmXdBO7U8lxTa7XCrxXxei+5bjU+OwTILX7dYYmn57runlNJ2lYO2wNSFyTR\
+YQswK1op72YrHh+HdOZ71n8LgKzOH1U"]}},{"kind":"select","title":"Choose what a cust\
+omer should expect","body":"Select useful evidence and commitments.","hint":"Ask\
+ for evidence that helps you make a decision.","options":[{"text":"A usable reco\
+very / exit route and accountable contacts."},{"text":"Clear roles, support, dat\
+a use, access and incident assistance."},{"text":"Treat certification as suffici\
+ent assurance for every later service or sub-supplier change."}],"sealed":{"salt":"\
+5LrDBe2lg1IvM9g/BX2n2Q==","boxes":["PaTvx+CBPP275dG7uCsy3oI9ayXKzQmBMQeJPcsWqtuf\
+BlLXZ8Ii+CWkpoxiqQIcgLC31lywDJp2LXsEwIQR5yjwhAaq3HLzSa2D7aRgP7H2aGPv+krW2ZDDUfV2\
+5io75bJ+WIinwQyhlsMh1K/vWH8u+K133fART1PhjrgEwXRzUf1XPTXlBGX+cl/MK2ZeJNcAItFUfqLe\
+35JB+AZYBengMgwdUTzppVxGPQ=="]}},{"kind":"choice","title":"Keep learning after t\
+he calendar","body":"What is the strongest next habit?","hint":"Choose a useful \
+action you can repeat.","options":[{"text":"Forward every headline without check\
+ing it."},{"text":"Use one relevant source, apply one owned improvement and veri\
+fy its effect."},{"text":"Use the earned badge as sufficient assurance that the \
+organisation’s controls are effective."}],"sealed":{"salt":"siQaNAM3W8xr+NBAM+\
+BoWA==","boxes":["Iu7rBdSMYnLz6j/px1vjW+tHiNvxqWTf34xHtp5itFBI5aPpsL2599HHeOQTUR\
+YQIwEb6+eyfLGvvzBf3hNWHQS2ubVsLiLD4llDK0OkltwvVmT4vnbUjtXtoolP5a75TmdVPfdpCfkKnZ\
+cStoPYqk57dxXUY58zqRgO62TJG4Tg7YrJuSCG8HY0ymNsbDsjMhJxWqrlcfDONkNqwXgvjzhI+Y9Y",
+"oNaK7RXg5IAZw44HUstqyAbTw81BP8gf4UlwbEO8r/fBUNbUlr4NCiRwrUftj8mG7dYoSq/j7mTa/Fl\
+f7beqTlycXIncetVrH1A0rwRd9anMpIjaXah29d4uuoAXxiqRTO+tS/p3qcDNySpJmAZFFgmrZ8xUevC\
+3wxXDwdViSoVBP/hGZ55aPuxSJL+XTsVw6xbmzSoylyPiqTNHK1H7WJUB5tPu","NOCmiYydhyP9ongQ\
+9NogplgaNGxrQgCJpp7EB566x3FVeGT5r9ib1P3clZoHln9zFR9P0J8Ij7ZW1bAf7O0TPIEP8sFBZ07s\
+2OFJK6+remiS2DJMo4d/wXAkVVzHZeXbqWPQxwKEpN0xn4qI97hOA//R765+8/MK4Ow6g+xWU21HyfKh\
+xfbxYfV8vmFJxjog3UtMgp2Z+R93I1oZRmJTEBx+uGQJ"]}}],"reading":{"question":"How do \
+the CSF functions support incident response?","source":"nistIR","locator":"Prepa\
+ration, incident handling and improvement","options":[{"text":"Detect / Respond \
+/ Recover are supported by preparation and continuous improvement."},{"text":"Ev\
+ery incident must pass through six departments in a fixed sequence."},{"text":"L\
+earning ends as soon as service returns."}],"sealed":{"salt":"+5sauC1xhTiqlRcpSD\
+/xQA==","boxes":["Fd+3qjppwsjAb7Dj0fJvQaqwt6gqotNC9gQdQxFGq3lcJ8iGwKU31i247orlqJ\
+cZhrTuA1Gz6UtlBEXCHD7fP/cveNCxYQny/3EMx5+NAO5JZnj0MRp8tq4+8tiMv5hEWtAvRd1IX2c2NQ\
+IXXATPwWUzaSq3SQH1AcJzjxeXE98CA4Zs","VuBo3Ar8sJ3JE1k3HMOK311Xd0bn09ZcXBGHncR6h4W\
+Uucvuxai1t+WqhsoVJszZL9sFjkF//SZQDA/KMUCo808wiKt6oUJOnsNG8+8gaDPbj+wMAWPD9ImKKf1\
+zB2NbvkHY27lTbe7bCEBWG2/hTvCp/yLmBf+T696DGdNBjZ70U7Ov","5ebHZPFB4lbUaYFjnTz7EcfD\
+k7oswegDJ0buJwSlZdChTdRk5oLabTOURZqSYuueI8WnCM5ivhUDffk7wLUPPUc0Aw6bebn8Lljja+25\
+h23JpQ/E7Tcym3qZM5ua25NSLwx1Hgl42QmNZM/yVUoqjFsK6vny2oRcnZ25ivuog3dT/20r"]}},"fr\
+ameworks":[{"code":"NIST CSF / SP 800-61r3","source":"nistIR","why":"Carry learn\
+ing back into preparation, detection and recovery."},{"code":"NIST AI RMF","sour\
+ce":"rmf","why":"Manage the AI system and its human decisions throughout its lif\
+ecycle."}],"habit":["Do: make one verified improvement and share responsibly.","\
+Do not: stop learning when the last door opens."]}};

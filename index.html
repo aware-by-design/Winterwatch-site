@@ -16,17 +16,17 @@
   <link rel="stylesheet" href="accessibility.css?v=7a3387e014aeb6bd">
   <link rel="stylesheet" href="country-map.css?v=9dab5c401b2aa820">
   <link rel="stylesheet" href="chalet.css?v=ff627952185b439b">
-  <link rel="stylesheet" href="tour.css?v=74709b3d2ab75171">
+  <link rel="stylesheet" href="tour.css?v=9f179fa565f41741">
   <link rel="icon" type="image/x-icon" sizes="16x16 24x24 32x32 48x48 64x64" href="assets/nestor-family.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/nestor-family-touch.png">
-  <script src="lessons.js?v=b3cf6c2109e8dae4" defer></script>
-  <script src="lesson-images.js?v=a6ff63e36439b649" defer></script>
-  <script src="learning-content.js?v=f43ec045f6bb797c" defer></script>
+  <script src="lessons.js?v=70d140e236e71bc7" defer></script>
+  <script src="lesson-images.js?v=0b7efe187cb7dea9" defer></script>
+  <script src="learning-content.js?v=f28f5921b03aecb6" defer></script>
   <script src="learning-content-more.js?v=595a0bf602ac47a6" defer></script>
   <script src="country-guidance.js?v=8b2a01068f6ded84" defer></script>
   <script src="game-engine.js?v=ce191526eb13dbf4" defer></script>
   <script src="display-settings.js?v=9a93ffec2ccf05fb" defer></script>
-  <script src="app.js?v=2d767769b4f745cc" defer></script>
+  <script src="app.js?v=05ca9729b41562ac" defer></script>
   <script src="country-map.js?v=53ee6a13b22cf4b4" defer></script>
 </head>
 <body>
@@ -104,6 +104,16 @@
         </div>
         <button type="button" class="button button-green" data-progress aria-haspopup="dialog" aria-controls="infoDialog">View progress</button>
       </section>
+      <aside class="feedback-invite" id="feedbackInvite" aria-labelledby="feedbackTitle" hidden>
+        <img src="assets/nestor-family-holidays.webp" alt="The NESTOR family by the Christmas tree" width="1200" height="800" loading="lazy">
+        <div>
+          <h3 id="feedbackTitle">NESTOR needs your input!</h3>
+          <p>Which door stayed with you? Tell us what to keep or change next year.</p>
+          <p class="feedback-hint">Saved a draft? Use the same browser and device to resume within seven days.</p>
+        </div>
+        <a class="button button-green" href="https://winterwatch-feedback-2026.violet-swift-3479.chatgpt.site/" target="_blank" rel="noopener noreferrer" aria-describedby="feedbackDestination">Start or resume the survey</a>
+        <small id="feedbackDestination">Opens in a new tab. Your calendar progress stays here.</small>
+      </aside>
       <div class="chalet-layout">
         <div class="chalet-stage" id="chaletStage">
           <img class="chalet-roof" src="assets/winterwatch-chalet-header.webp?v=939c3d9879705ef9" width="1536" height="380" alt="" fetchpriority="low" decoding="async">

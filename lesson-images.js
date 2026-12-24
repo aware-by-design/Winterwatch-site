@@ -109,4 +109,9 @@ xercise channel.","action":"Use written authorisation and labelled drafts."},"23
 "artwork":"response","caption":"Threat intelligence earns its value when a team \
 turns it into an owned coverage check.","risk":"Relevant advice never becomes a \
 control.","signal":"An advisory matches assets or supplier dependencies.","actio\
-n":"Assign, mitigate, validate and share appropriately."}};
+n":"Assign, mitigate, validate and share appropriately."},"24":{"artwork":"respo\
+nse","caption":"The same habits protect family, colleagues, customers and suppli\
+ers. Put them to work one decision at a time.","risk":"Urgency changes money, da\
+ta or access without verification.","signal":"A request departs from the establi\
+shed trusted process.","action":"Pause, verify and use the right incident handof\
+f."}};
